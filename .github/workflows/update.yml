@@ -1,18 +1,15 @@
 name: Update data and pages
 
+# Self-restarting loop: every round refreshes the data, rebuilds the pages, waits, and starts the next round itself.
+# The hourly schedule is only a safety net that restarts the loop if it ever stops.
 on:
   schedule:
-    - cron: "*/20 * * * *"     # stored headlines and pages every 20 minutes (live headlines come from /api/news)
-    - cron: "11 */3 * * *"    # people, photos, page views and yesterday's spikes every three hours
+    - cron: "7 * * * *"
   workflow_dispatch:
-    inputs:
-      people:
-        description: "Refresh people, photos and page views too"
-        type: boolean
-        default: true
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: update
@@ -21,24 +18,28 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Is the big refresh due? (people, photos, page views - every 3 hours)
+        id: due
+        run: |
+          node -e 'const fs=require("fs");let due=true;try{const d=JSON.parse(fs.readFileSync("data/people.json","utf8"));due=(Date.now()-new Date(d.updated))>3*3600e3}catch(e){}console.log("people="+due)' >> "$GITHUB_OUTPUT"
       - name: People, photos, page views (Wikipedia, Wikidata, Wikimedia Commons)
-        if: github.event.schedule == '11 */3 * * *' || inputs.people || hashFiles('data/people.json') == ''
+        if: steps.due.outputs.people == 'true'
         run: node scripts/fetch-people.mjs
         continue-on-error: true
-      - name: Why people are trending (GDELT) - wide refresh
-        if: github.event.schedule == '11 */3 * * *' || inputs.people
+      - name: Why people are trending - wide refresh
+        if: steps.due.outputs.people == 'true'
         run: node scripts/fetch-why.mjs 40
         continue-on-error: true
         timeout-minutes: 8
-      - name: Why people are trending (GDELT) - top names
-        if: github.event.schedule != '11 */3 * * *' && !inputs.people
-        run: node scripts/fetch-why.mjs 12
+      - name: Why people are trending - top names
+        if: steps.due.outputs.people != 'true'
+        run: node scripts/fetch-why.mjs 15
         continue-on-error: true
         timeout-minutes: 4
       - name: Headlines (RSS)
@@ -52,3 +53,10 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then echo "No changes"; else git commit -q -m "Update data and pages" && git pull --rebase -q && git push; fi
+      - name: Wait, then start the next round
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 660
+          gh workflow run update.yml --repo "$GITHUB_REPOSITORY" --ref main
