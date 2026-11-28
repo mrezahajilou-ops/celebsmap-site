@@ -2,7 +2,7 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 
 // Set to true to let search engines index the site (needs a complete imprint first).
-const LIVE = false;
+const LIVE = true;
 const SITE = "https://celebsmap.com";
 
 const people = JSON.parse(await readFile("data/people.json", "utf8").catch(() => '{"people":[]}'));
@@ -204,7 +204,7 @@ await simple("/report/", "Report a photo or a story", "Ask CelebsMap to remove o
 await simple("/privacy/", "Privacy", "What data CelebsMap processes.", "Privacy", "",
   `<div class="prose"><p>CelebsMap sets no tracking cookies and loads no third-party fonts or scripts. The site is delivered through Cloudflare, which processes your IP address to serve pages and protect against abuse.</p><p><b>Ratings.</b> When you rate a person, we store the rating and a one-way hash of your IP address for 30 days so the same visitor cannot rate the same person twice. The hash cannot be turned back into an IP address. Your browser also remembers your own rating locally.</p><p><b>Links.</b> Headlines open the publisher's website, which has its own privacy policy.</p><p>Contact: <a href="mailto:contact@celebsmap.com">contact@celebsmap.com</a></p></div>`, { noindex: true });
 await simple("/impressum/", "Imprint", "Imprint.", "Imprint", "",
-  `<div class="prose"><p>[OPERATOR NAME]<br>[POSTAL ADDRESS]</p><p>Email: contact@celebsmap.com</p><p>Responsible for content under § 18 (2) MStV: [NAME, ADDRESS]</p></div>`, { noindex: true });
+  `<div class="prose"><h2>Angaben gemäß § 5 DDG</h2><p>Mohammad Reza Hajilou<br>Deutschland<br>Postanschrift auf Anfrage per E-Mail</p><h2>Kontakt</h2><p>E-Mail: <a href="mailto:contact@celebsmap.com">contact@celebsmap.com</a></p><h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2><p>Mohammad Reza Hajilou, Anschrift wie oben</p><h2>Hinweis zu den Inhalten</h2><p>CelebsMap zeigt öffentlich verfügbare Daten aus den jeweils angegebenen Quellen (u. a. Wikidata, Wikimedia Foundation, Wikimedia Commons). Nachrichten werden nur als Schlagzeile mit Link zur Originalquelle angezeigt. Für die Inhalte verlinkter Seiten sind ausschließlich deren Betreiber verantwortlich. Werden uns Fehler oder Rechtsverletzungen bekannt, korrigieren bzw. entfernen wir die Inhalte umgehend.</p><h2>Verbraucherstreitbeilegung</h2><p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p><h2>Legal notice (English)</h2><p>CelebsMap is run by Mohammad Reza Hajilou, Germany (postal address on request by email). Contact: <a href="mailto:contact@celebsmap.com">contact@celebsmap.com</a>. Data are shown with their sources; news appears only as headlines linking to the original publisher.</p></div>`, { noindex: true });
 
 // ---------- Data files, sitemap ----------
 await writeFile("data/search.json", JSON.stringify(P.map(p => [p.name, p.slug, CAT[p.cat].label])));

@@ -2,7 +2,6 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: SAMEORIGIN
-  X-Robots-Tag: noindex
 
 /data/*
   Cache-Control: no-cache
@@ -15,3 +14,9 @@
 
 /img/*
   Cache-Control: public, max-age=604800
+
+/api/*
+  X-Robots-Tag: noindex
+
+/data/*
+  X-Robots-Tag: noindex
