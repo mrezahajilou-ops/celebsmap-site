@@ -1,5 +1,6 @@
 // Static site builder for CelebsMap. Reads data/people.json and data/news.json, writes every page.
 import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { createHash } from "node:crypto";
 
 // Set to true to let search engines index the site (needs a complete imprint first).
 const LIVE = true;
@@ -14,6 +15,8 @@ for (const p of people.people) { if (!(p.prev >= 20000)) p.trend = null; else if
 const P = people.people, current = P.filter(p => !p.stale), bySlug = Object.fromEntries(P.map(p => [p.slug, p]));
 if (!current.length) { console.log("no people data yet, nothing to build"); process.exit(0); }
 
+// Asset version: changes whenever the scripts or styles change, so browsers never keep an old copy.
+const VER = createHash("sha1").update(await readFile("assets/app.js")).update(await readFile("assets/style.css")).update(await readFile("assets/map.js")).digest("hex").slice(0, 8);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const num = (n) => n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + "M" : n >= 1e3 ? Math.round(n / 1e3) + "k" : String(n);
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -44,7 +47,7 @@ ${LIVE && !noindex ? "" : '<meta name="robots" content="noindex">\n'}<link rel="
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="${SITE}${path}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/vendor/fonts.css">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v=${VER}">
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>\n` : ""}</head>
 <body>
 <header class="top"><div class="wrap bar">
@@ -59,7 +62,7 @@ ${body}
 <span>© CelebsMap</span><a href="/photo-credits/">Photo credits &amp; licences</a><a href="/how-it-works/">How rankings work</a><a href="/report/">Report a photo or a story</a><a href="/privacy/">Privacy</a><a href="/impressum/">Imprint</a>
 <p>Page-view data: Wikimedia Foundation. Facts: Wikidata (CC0). Headlines link to the outlets that published them. Updated ${niceDate(people.updated.slice(0, 10))}.</p>
 </div></footer>
-<script src="/assets/app.js" defer></script>
+<script src="/assets/app.js?v=${VER}" defer></script>
 </body>
 </html>
 `;
@@ -242,7 +245,7 @@ await simple("/star-of-the-month/", "Star of the month: chosen by fans", "The fa
   `<div id="fanstar" data-month="${monthName(new Date().toISOString().slice(0, 7))}" data-names='${esc(JSON.stringify(Object.fromEntries(living.map(p => [p.id, [p.name, p.slug, p.cat, initials(p.name), p.photo?.src || ""]]))))}'><p class="empty">Voting is open. Open any profile and rate with one to five stars; the highest-rated living person with at least five ratings takes the title.</p></div>
 <h2 style="margin-top:44px">Most searched by month</h2><p class="hint">The most looked-up name of each month. This measures attention only.</p><div class="pgrid">${Object.entries(hall).sort((a, b) => b[0].localeCompare(a[0])).filter(([, s]) => bySlug[s]).map(([m, s]) => `<a class="pcard" href="${url(bySlug[s])}">${face(bySlug[s], "md")}<b>${esc(bySlug[s].name)}${years(bySlug[s])}</b><small>${monthName(m)}</small></a>`).join("")}</div>`);
 await simple("/map/", "Where the stars come from: birthplace map", "A world map of where today's most searched celebrities were born.", "Where the stars come from", "Each dot is the birthplace of one tracked name. Tap a dot to open the profile.",
-  `<div id="map" class="mapbox"></div><p id="mapinfo" class="hint">Loading map…</p><script src="/vendor/d3.min.js" defer></script><script src="/vendor/topojson-client.min.js" defer></script><script src="/assets/map.js" defer></script>`);
+  `<div id="map" class="mapbox"></div><p id="mapinfo" class="hint">Loading map…</p><script src="/vendor/d3.min.js" defer></script><script src="/vendor/topojson-client.min.js" defer></script><script src="/assets/map.js?v=${VER}" defer></script>`);
 await simple("/photo-credits/", "Photo credits and licences", "Author and licence for every photo used on CelebsMap.", "Photo credits and licences", "Every photo on this site comes from Wikimedia Commons under a licence that permits reuse. Photos are resized; cards crop them to fit. Where the licence is CC BY-SA, our resized version is offered under the same licence.",
   `<ul class="credits">${P.filter(p => p.photo).map(p => `<li><a href="${url(p)}">${esc(p.name)}</a> — ${esc(p.photo.artist)}, ${p.photo.licenceUrl ? `<a href="${esc(p.photo.licenceUrl)}" rel="license noopener" target="_blank">${esc(p.photo.licence)}</a>` : esc(p.photo.licence)}, <a href="${esc(p.photo.page)}" rel="noopener" target="_blank">source</a></li>`).join("")}</ul>`);
 await simple("/how-it-works/", "How rankings work", "How CelebsMap ranks celebrities and where its data comes from.", "How rankings work", "",
