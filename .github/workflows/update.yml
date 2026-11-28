@@ -31,6 +31,16 @@ jobs:
         if: github.event.schedule == '11 */3 * * *' || inputs.people || hashFiles('data/people.json') == ''
         run: node scripts/fetch-people.mjs
         continue-on-error: true
+      - name: Why people are trending (GDELT) - wide refresh
+        if: github.event.schedule == '11 */3 * * *' || inputs.people
+        run: node scripts/fetch-why.mjs 40
+        continue-on-error: true
+        timeout-minutes: 8
+      - name: Why people are trending (GDELT) - top names
+        if: github.event.schedule != '11 */3 * * *' && !inputs.people
+        run: node scripts/fetch-why.mjs 12
+        continue-on-error: true
+        timeout-minutes: 4
       - name: Headlines (RSS)
         run: node scripts/fetch-news.mjs
         continue-on-error: true

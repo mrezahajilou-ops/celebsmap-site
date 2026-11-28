@@ -7,6 +7,7 @@ const SITE = "https://celebsmap.com";
 
 const people = JSON.parse(await readFile("data/people.json", "utf8").catch(() => '{"people":[]}'));
 const news = JSON.parse(await readFile("data/news.json", "utf8").catch(() => '{"items":[]}'));
+const whyData = JSON.parse(await readFile("data/why.json", "utf8").catch(() => "{}"));
 const hall = JSON.parse(await readFile("data/hall.json", "utf8").catch(() => "{}"));
 // Percentages against a near-zero base are noise, not news: drop them.
 for (const p of people.people) { if (!(p.prev >= 20000)) p.trend = null; else if (p.trend > 999) p.trend = 999; if (!(p.views >= 30000)) p.spike = null; else if (p.spike > 99) p.spike = 99; }
@@ -75,7 +76,8 @@ const rumorTabs = `<div class="tabs" role="group" aria-label="Filter rumors">${[
 // ---------- Home ----------
 const trending = current.filter(p => p.day).sort((a, b) => b.day - a.day);
 const dayLabel = people.day ? niceDate(people.day) : "yesterday";
-const why = (p) => { const it = news.items.find(i => i.p.includes(p.slug)); return it ? it.t : (p.occ[0] || CAT[p.cat].label); };
+const whyItems = (p) => { const a = whyData[p.slug]?.items || [], b = news.items.filter(i => i.p.includes(p.slug)).map(({ t, u, s, d }) => ({ t, u, s, d })), seen = new Set(); return [...a, ...b].filter(x => !seen.has(x.u) && seen.add(x.u)).slice(0, 6); };
+const why = (p) => whyItems(p)[0]?.t || p.occ[0] || CAT[p.cat].label;
 const trendRow = (p, i) => `<a class="row" href="${url(p)}"><span class="rk">${i + 1}</span>${face(p, "sm")}<span class="who"><b>${esc(p.name)}${years(p)}</b><small>${esc(why(p))}</small></span><span class="val">${num(p.day)}</span><span class="trend up">${p.spike && p.spike >= 1.2 ? "×" + p.spike : ""}</span></a>`;
 const items = news.items, rumors = items.filter(i => i.r), star = current[0];
 const lead = items.find(i => i.p.some(s => bySlug[s])) || items[0], leadP = lead && bySlug[lead.p.find(s => bySlug[s])];
@@ -93,7 +95,7 @@ await emit("/", page({
   desc: "Live celebrity news, a rumor radar with sources, the most searched and most loved stars, and a full profile with timeline for every name.",
   ld: { "@context": "https://schema.org", "@type": "WebSite", name: "CelebsMap", url: SITE },
   body: `
-${trending.length ? `<a class="now" id="live-now" href="${url(trending[0])}"><span class="pulse" aria-hidden="true"></span><b>Happening now</b><span>${esc(trending[0].name)}${trending[0].died ? ` (${trending[0].born.slice(0, 4)}–${trending[0].died.slice(0, 4)})` : ""} drew ${num(trending[0].day)} searches on ${dayLabel}${trending[0].spike >= 1.5 ? `, ${trending[0].spike} times the usual` : ""}.</span></a>` : ""}
+${trending.length ? `<a class="now" id="live-now" href="${url(trending[0])}"><span class="pulse" aria-hidden="true"></span><b>Happening now</b><span>${esc(trending[0].name)}${trending[0].died ? ` (${trending[0].born.slice(0, 4)}–${trending[0].died.slice(0, 4)})` : ""} drew ${num(trending[0].day)} searches on ${dayLabel}${trending[0].spike >= 1.5 ? `, ${trending[0].spike} times the usual` : ""}.${whyItems(trending[0])[0] ? ` Why: “${esc(whyItems(trending[0])[0].t)}”` : ""}</span></a>` : ""}
 <section class="hero">
 <div class="col-main">
 <h2 class="kicker">Latest news</h2>
@@ -129,10 +131,11 @@ ${Object.entries(CAT).map(([k, c]) => { const list = current.filter(p => p.cat =
 
 // ---------- Profiles ----------
 for (const p of P) {
+  const wi = whyItems(p);
   const mine = items.filter(i => i.p.includes(p.slug)), myNews = mine.filter(i => !i.r).slice(0, 8), myRumors = mine.filter(i => i.r).slice(0, 6);
   const s = p.series || [], max = Math.max(1, ...s.map(x => x[1])), peak = s.find(x => x[1] === max);
   const yrs = p.died ? `${p.born.slice(0, 4)}–${p.died.slice(0, 4)}` : null;
-  const occs = p.occ.length ? p.occ : [CAT[p.cat].label.toLowerCase()];
+  const occs = p.occ.length ? p.occ : [{ Film: "film and television figure", Music: "music figure", Sport: "sports figure", Media: "media figure" }[p.cat]];
   const list = (a) => a.length > 1 ? a.slice(0, -1).join(", ") + " and " + a[a.length - 1] : a[0];
   const about = [
     `${p.name} ${p.died ? "was" : "is"} ${/^[aeiou]/i.test(occs[0]) ? "an" : "a"} ${list(occs)}, born ${p.born.length === 4 ? "in " : "on "}${niceDate(p.born)}${p.place ? ` in ${p.place}` : ""}${p.died ? `, who died ${p.died.length === 4 ? "in " : "on "}${niceDate(p.died)}` : ""}.`,
@@ -161,6 +164,11 @@ for (const p of P) {
 <dl class="facts"><div><dt>Born</dt><dd>${niceDate(p.born)}</dd></div>${p.place ? `<div><dt>From</dt><dd>${esc(p.place)}</dd></div>` : ""}${p.country ? `<div><dt>Country</dt><dd>${esc(p.country)}</dd></div>` : ""}<div><dt>Known as</dt><dd>${esc(occs.slice(0, 2).join(" · "))}</dd></div></dl>
 <div class="rate" data-id="${p.id}"><div class="score"><b data-avg>–</b><small data-n>No ratings yet</small></div><div class="stars" role="group" aria-label="Rate ${esc(p.name)}">${[1, 2, 3, 4, 5].map(n => `<button type="button" data-star="${n}" aria-label="Rate ${n} out of 5"><svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg></button>`).join("")}</div><small data-msg>Tap a star to vote</small></div>
 </div>
+</section>
+<section class="why" data-why="${p.slug}"${wi.length || p.spike >= 1.5 ? "" : " hidden"}>
+<h2>Why ${esc(p.name)} is in the news</h2>
+<p class="hint">${p.day ? `${num(p.day)} people looked up ${esc(p.name)} on ${people.day ? niceDate(people.day) : "the last full day"}${p.spike >= 1.5 ? `, ${p.spike} times a normal day` : ""}. ` : ""}${wi.length ? "These are the latest headlines behind it." : "No clear headline yet; this box fills in as outlets report."}</p>
+<ul class="nlist" data-why-list>${wi.map(it => `<li class="nrow">${ext(it, "nt")}${esc(it.t)}</a><span class="meta">${esc(it.s)} · ${when(it.d)}</span></li>`).join("")}</ul>
 </section>
 ${s.length > 2 ? `<section><div class="shead"><h2>Attention over the last 12 months</h2><span class="hint">Monthly Wikipedia page views</span></div>
 <div class="chartbox"><div class="chart">${s.map(x => `<div class="cbar${x === peak ? " peak" : ""}"><span class="bv">${num(x[1])}</span><i style="height:${Math.max(3, Math.round(x[1] / max * 150))}px"></i><span class="bm">${MONTHS[+x[0].slice(5, 7) - 1].slice(0, 3)}</span></div>`).join("")}</div></div></section>` : ""}

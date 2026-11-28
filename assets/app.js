@@ -79,6 +79,17 @@
   };
   if (homeLead || person) { refresh(); setInterval(function () { if (!document.hidden) refresh(); }, 120000); }
 
+  // Why is this person in the news: fresh headlines for this one profile.
+  var whyBox = $("[data-why]");
+  if (whyBox) {
+    fetch("/api/why?p=" + whyBox.getAttribute("data-why")).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
+      if (!d.items || !d.items.length) return;
+      $("[data-why-list]", whyBox).innerHTML = d.items.map(function (it) { return '<li class="nrow">' + link(it, "nt") + '<span class="meta">' + esc(it.s) + " · " + rel(it.d) + "</span></li>"; }).join("");
+      var h = $(".hint", whyBox); if (/No clear headline yet/.test(h.textContent)) h.textContent = h.textContent.replace(/No clear headline yet.*/, "These are the latest headlines behind it.");
+      whyBox.hidden = false;
+    }).catch(function () {});
+  }
+
   // Ratings
   var mem = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
   var box = $(".rate");
