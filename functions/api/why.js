@@ -16,8 +16,10 @@ export async function onRequestGet({ request, env, waitUntil }) {
     const getJson = async (url) => { const r = await fetch(url, { headers: { "user-agent": "CelebsMapBot/1.0 (https://celebsmap.com)" }, signal: AbortSignal.timeout(7000) }); return JSON.parse(await r.text()); };
     items = await whyNews(getJson, faces[p][0]);
   } catch (e) {}
-  if (!items) { const stored = await asset("/data/why.json", {}); items = stored[p]?.items || []; }
-  const res = json({ items }, 200, "public, max-age=300, s-maxage=900");
+  const live = !!items;
+  if (!items || !items.length) { const stored = await asset("/data/why.json", {}); if (stored[p]?.items?.length) items = stored[p].items; else items = items || []; }
+  // A failed or empty live lookup is retried soon; a good one is kept for 15 minutes.
+  const res = json({ items, src: live ? "live" : "stored" }, 200, live && items.length ? "public, max-age=300, s-maxage=900" : "public, max-age=60, s-maxage=120");
   waitUntil(cache.put(key, res.clone()));
   return res;
 }
