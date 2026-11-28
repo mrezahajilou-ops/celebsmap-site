@@ -1,0 +1,9 @@
+# Cloudflare Pages configuration (source of truth for bindings).
+name = "celebsmap-site"
+pages_build_output_dir = "."
+compatibility_date = "2026-11-01"
+
+# Star ratings (functions/api/rate.js)
+[[kv_namespaces]]
+binding = "RATINGS"
+id = "d6cf2c03fe3e48168b55f6fcac5c4271"
