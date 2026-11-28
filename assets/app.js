@@ -42,7 +42,7 @@
   // Live news: pages are rebuilt on a schedule, but headlines come fresh from /api/news every two minutes.
   var COL = { Film: "#6C8CFF", Music: "#FF8A3C", Sport: "#3CCB8E", Media: "#C77DFF" }, ST = { Unconfirmed: "s-un", Confirmed: "s-ok", Denied: "s-no" };
   var rel = function (d) { var m = (Date.now() - new Date(d)) / 60000; return m < 60 ? Math.max(1, Math.round(m)) + " min ago" : m < 1440 ? Math.round(m / 60) + " h ago" : Math.round(m / 1440) + (Math.round(m / 1440) === 1 ? " day ago" : " days ago"); };
-  var faceHtml = function (f, cls) { return f[3] ? '<span class="face ' + cls + '"><img src="' + esc(f[3]) + '" alt="' + esc(f[0]) + '" loading="lazy"></span>' : '<span class="face mono ' + cls + '" style="background:' + COL[f[1]] + '" aria-hidden="true">' + esc(f[2]) + "</span>"; };
+  var faceHtml = function (f, cls) { return f[3] ? '<span class="face ' + cls + '"><img src="' + esc(cls === "sm" ? f[4] || f[3] : f[3]) + '" alt="' + esc(f[0]) + '" loading="lazy"></span>' : '<span class="face mono ' + cls + '" style="background:' + COL[f[1]] + '" aria-hidden="true">' + esc(f[2]) + "</span>"; };
   var link = function (it, cls) { return '<a class="' + cls + '" href="' + esc(it.u) + '" target="_blank" rel="noopener nofollow">' + esc(it.t) + "</a>"; };
   var chipsHtml = function (it, F) { return it.p.filter(function (s) { return F[s]; }).slice(0, 3).map(function (s) { return '<a class="chip" href="/star/' + s + '/">' + esc(F[s][0]) + "</a>"; }).join(""); };
   var newsRow = function (it, F) { var c = chipsHtml(it, F); return '<li class="nrow">' + link(it, "nt") + '<span class="meta">' + esc(it.s) + " · " + rel(it.d) + "</span>" + (c ? '<span class="chips">' + c + "</span>" : "") + "</li>"; };

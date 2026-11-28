@@ -22,22 +22,24 @@ const data = await collectPeople(getJson, { limit: 300, log: console.log });
 if (data.people.length < 80) { console.log("too few people, keeping the previous file"); process.exit(0); }
 
 // Copy each accepted photo (640 px wide) into img/. A failed download simply leaves the designed initials card.
-await mkdir("img", { recursive: true });
+await mkdir("img/s", { recursive: true });
+await mkdir("data", { recursive: true });
 const oldBySlug = Object.fromEntries(old.people.map(p => [p.slug, p]));
 let got = 0, kept = 0, failed = 0, i = 0;
+const extOf = (u) => (u.match(/\.(jpe?g|png|webp|gif)(?:$|\?)/i) || [, "jpg"])[1].toLowerCase().replace("jpeg", "jpg");
+async function save(from, to) {
+  const r = await fetch(from, { headers: { "user-agent": UA["user-agent"] }, signal: AbortSignal.timeout(30000) });
+  if (!r.ok || !/^image\//.test(r.headers.get("content-type") || "")) throw new Error("HTTP " + r.status);
+  await writeFile("." + to, Buffer.from(await r.arrayBuffer())); await sleep(120);
+}
 await Promise.all(Array.from({ length: 3 }, async () => {
   while (i < data.people.length) {
     const p = data.people[i++]; if (!p.photo) continue;
-    const ext = (p.photo.thumb.match(/\.(jpe?g|png|webp|gif)(?:$|\?)/i) || [, "jpg"])[1].toLowerCase().replace("jpeg", "jpg");
-    const src = `/img/${p.slug}.${ext}`, prev = oldBySlug[p.slug]?.photo;
+    const src = `/img/${p.slug}.${extOf(p.photo.thumb)}`, srcS = p.photo.thumbS ? `/img/s/${p.slug}.${extOf(p.photo.thumbS)}` : null, prev = oldBySlug[p.slug]?.photo;
     try {
-      if (prev?.file === p.photo.file && prev.src === src && await exists("." + src)) kept++;
-      else {
-        const r = await fetch(p.photo.thumb, { headers: { "user-agent": UA["user-agent"] }, signal: AbortSignal.timeout(30000) });
-        if (!r.ok || !/^image\//.test(r.headers.get("content-type") || "")) throw new Error("HTTP " + r.status);
-        await writeFile("." + src, Buffer.from(await r.arrayBuffer())); got++; await sleep(150);
-      }
-      p.photo.src = src; delete p.photo.thumb;
+      if (prev?.file === p.photo.file && prev.src === src && prev.srcS === srcS && await exists("." + src) && (!srcS || await exists("." + srcS))) kept++;
+      else { await save(p.photo.thumb, src); if (srcS) await save(p.photo.thumbS, srcS).catch(() => { p.photo.thumbS = null; }); got++; }
+      p.photo.src = src; p.photo.srcS = p.photo.thumbS ? srcS : src; delete p.photo.thumb; delete p.photo.thumbS;
     } catch (e) { failed++; delete p.photo; }
   }
 }));

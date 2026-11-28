@@ -20,7 +20,7 @@ const CAT = { Film: { c: "#6C8CFF", label: "Film & TV", path: "film" }, Music: {
 const initials = (n) => n.split(/\s+/).filter(w => /^\p{L}/u.test(w)).map(w => w[0]).slice(0, 2).join("").toUpperCase();
 const url = (p) => `/star/${p.slug}/`;
 const face = (p, cls = "") => p.photo
-  ? `<span class="face ${cls}"><img src="${p.photo.src}" alt="${esc(p.name)}" loading="lazy" width="${p.photo.w}" height="${p.photo.h}"></span>`
+  ? `<span class="face ${cls}"><img src="${cls === "sm" ? p.photo.srcS || p.photo.src : p.photo.src}" alt="${esc(p.name)}" loading="lazy" width="${p.photo.w}" height="${p.photo.h}"></span>`
   : `<span class="face mono ${cls}" style="background:${CAT[p.cat].c}" aria-hidden="true">${esc(initials(p.name))}</span>`;
 const trend = (p) => p.trend == null ? "" : `<span class="trend ${p.trend >= 0 ? "up" : "down"}">${p.trend >= 0 ? "▲" : "▼"} ${Math.abs(p.trend)}%</span>`;
 const when = (d) => `<time datetime="${d}" data-rel>${niceDate(d.slice(0, 10))}</time>`;
@@ -82,6 +82,7 @@ let basket = Object.entries(counts).sort((a, b) => b[1].length - a[1].length).sl
 const basketFallback = basket.length < 3;
 if (basketFallback) basket = current.slice(0, 6).map(p => ({ p, line: `${num(p.views)} page views in ${monthName(people.month)}`, n: 0 }));
 hall[people.month] = star.slug;
+await mkdir("data", { recursive: true });
 await writeFile("data/hall.json", JSON.stringify(hall, null, 1) + "\n");
 
 await emit("/", page({
@@ -113,7 +114,7 @@ ${trending.length ? `<section><div class="shead"><div><h2>Trending today</h2><p 
 
 <section class="three">
 <div><h2>Most searched</h2><p class="hint">Wikipedia page views, ${monthName(people.month)}.</p>${current.slice(0, 8).map(p => row(p, `<span class="val">${num(p.views)}</span>${trend(p)}`)).join("")}<a class="more" href="/rankings/">Full ranking →</a></div>
-<div><h2>Most loved</h2><p class="hint">Fan ratings this month, out of 5.</p><div id="loved" data-names='${esc(JSON.stringify(Object.fromEntries(current.slice(0, 300).map(p => [p.id, [p.name, p.slug, p.cat, initials(p.name), p.photo?.src || ""]]))))}'><p class="empty">No ratings yet this month. Open a profile and be the first to rate.</p>${current.slice(0, 4).map(p => row(p, `<span class="val dim">Rate →</span>`)).join("")}</div></div>
+<div><h2>Most loved</h2><p class="hint">Fan ratings this month, out of 5.</p><div id="loved" data-names='${esc(JSON.stringify(Object.fromEntries(current.slice(0, 300).map(p => [p.id, [p.name, p.slug, p.cat, initials(p.name), p.photo?.srcS || p.photo?.src || ""]]))))}'><p class="empty">No ratings yet this month. Open a profile and be the first to rate.</p>${current.slice(0, 4).map(p => row(p, `<span class="val dim">Rate →</span>`)).join("")}</div></div>
 <a class="month" href="${url(star)}"><span class="kick2">Star of the month · ${monthName(people.month)}</span>${face(star, "month")}<b>${esc(star.name)}</b><span>Most searched celebrity of the month with ${num(star.views)} page views.</span><span class="go">See the full profile →</span></a>
 </section>
 
@@ -205,7 +206,7 @@ await simple("/impressum/", "Imprint", "Imprint.", "Imprint", "",
 
 // ---------- Data files, sitemap ----------
 await writeFile("data/search.json", JSON.stringify(P.map(p => [p.name, p.slug, CAT[p.cat].label])));
-await writeFile("data/faces.json", JSON.stringify(Object.fromEntries(P.map(p => [p.slug, [p.name, p.cat, initials(p.name), p.photo?.src || ""]]))));
+await writeFile("data/faces.json", JSON.stringify(Object.fromEntries(P.map(p => [p.slug, [p.name, p.cat, initials(p.name), p.photo?.src || "", p.photo?.srcS || p.photo?.src || ""]]))));
 await writeFile("data/ids.json", JSON.stringify(P.map(p => p.id)));
 await writeFile("data/places.json", JSON.stringify(current.filter(p => p.ll).map(p => [p.name, p.slug, p.ll[0], p.ll[1], p.cat, p.place])));
 const indexable = out.filter(p => !["/privacy/", "/impressum/"].includes(p));
