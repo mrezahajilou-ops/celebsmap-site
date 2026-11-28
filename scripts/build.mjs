@@ -45,7 +45,7 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\
 <body>
 <header class="top"><div class="wrap bar">
 <a class="logo" href="/">CELEBS<span>MAP</span></a>
-<nav><a href="/news/">News</a><a href="/rumors/">Rumor Radar</a><a href="/rankings/">Rankings</a><a href="/map/">Map</a><a href="/star-of-the-month/">Star of the Month</a></nav>
+<nav><a href="/trending/">Trending</a><a href="/news/">News</a><a href="/rumors/">Rumor Radar</a><a href="/rankings/">Rankings</a><a href="/map/">Map</a><a href="/star-of-the-month/">Star of the Month</a></nav>
 <div class="search"><label class="sr" for="q">Search a celebrity</label><input id="q" type="search" placeholder="Search a celebrity" autocomplete="off"><div id="qres" class="qres" hidden></div></div>
 </div></header>
 <main class="wrap">
@@ -70,6 +70,10 @@ const rumorCard = (it) => `<article class="rumor" data-cat="${it.r.cat}"><div cl
 const rumorTabs = `<div class="tabs" role="group" aria-label="Filter rumors">${["All", "Personal", "Film", "Music", "Collabs"].map((t, i) => `<button type="button" data-tab="${t}" aria-pressed="${i === 0}">${t}</button>`).join("")}</div>`;
 
 // ---------- Home ----------
+const trending = current.filter(p => p.day).sort((a, b) => b.day - a.day);
+const dayLabel = people.day ? niceDate(people.day) : "yesterday";
+const why = (p) => { const it = news.items.find(i => i.p.includes(p.slug)); return it ? it.t : (p.occ[0] || CAT[p.cat].label); };
+const trendRow = (p, i) => `<a class="row" href="${url(p)}"><span class="rk">${i + 1}</span>${face(p, "sm")}<span class="who"><b>${esc(p.name)}</b><small>${esc(why(p))}</small></span><span class="val">${num(p.day)}</span><span class="trend up">${p.spike && p.spike >= 1.2 ? "×" + p.spike : ""}</span></a>`;
 const items = news.items, rumors = items.filter(i => i.r), star = current[0];
 const lead = items.find(i => i.p.some(s => bySlug[s])) || items[0], leadP = lead && bySlug[lead.p.find(s => bySlug[s])];
 const since = Date.now() - 48 * 36e5, counts = {};
@@ -85,23 +89,26 @@ await emit("/", page({
   desc: "Live celebrity news, a rumor radar with sources, the most searched and most loved stars, and a full profile with timeline for every name.",
   ld: { "@context": "https://schema.org", "@type": "WebSite", name: "CelebsMap", url: SITE },
   body: `
+${trending.length ? `<a class="now" id="live-now" href="${url(trending[0])}"><span class="pulse" aria-hidden="true"></span><b>Happening now</b><span>${esc(trending[0].name)} drew ${num(trending[0].day)} searches on ${dayLabel}${trending[0].spike >= 1.5 ? `, ${trending[0].spike} times the usual` : ""}.</span></a>` : ""}
 <section class="hero">
 <div class="col-main">
 <h2 class="kicker">Latest news</h2>
-${lead ? `<div class="lead">${leadP ? `<a href="${url(leadP)}" class="leadface">${face(leadP, "xl")}</a>` : ""}<div><div class="meta">${esc(lead.s)} · ${when(lead.d)}</div><h1>${ext(lead)}${esc(lead.t)}</a></h1><div class="chips">${chips(lead)}</div></div></div>` : "<p>News feeds are loading.</p>"}
-<ul class="nlist">${items.filter(i => i !== lead).slice(0, 7).map(newsRow).join("")}</ul>
+<div id="live-lead">${lead ? `<div class="lead">${leadP ? `<a href="${url(leadP)}" class="leadface">${face(leadP, "xl")}</a>` : ""}<div><div class="meta">${esc(lead.s)} · ${when(lead.d)}</div><h1>${ext(lead)}${esc(lead.t)}</a></h1><div class="chips">${chips(lead)}</div></div></div>` : "<p>News feeds are loading.</p>"}</div>
+<ul class="nlist" id="live-list">${items.filter(i => i !== lead).slice(0, 7).map(newsRow).join("")}</ul>
 <a class="more" href="/news/">All news →</a>
 </div>
 <aside class="panel">
 <h2 class="kicker">${basketFallback ? "Most searched right now" : "In the headlines now"}</h2>
 <p class="hint">${basketFallback ? "The names with the most searches this month." : "People with the most news in the last 48 hours."}</p>
-${basket.map(b => `<a class="brow" href="${url(b.p)}">${face(b.p, "sm")}<span class="who"><b>${esc(b.p.name)}</b><small>${esc(b.line)}</small></span>${b.n ? `<span class="count">${b.n} ${b.n === 1 ? "story" : "stories"}</span>` : ""}</a>`).join("")}
+<div id="live-basket"${basketFallback ? " data-fallback" : ""}>${basket.map(b => `<a class="brow" href="${url(b.p)}">${face(b.p, "sm")}<span class="who"><b>${esc(b.p.name)}</b><small>${esc(b.line)}</small></span>${b.n ? `<span class="count">${b.n} ${b.n === 1 ? "story" : "stories"}</span>` : ""}</a>`).join("")}</div>
 </aside>
 </section>
 
+${trending.length ? `<section><div class="shead"><div><h2>Trending today</h2><p class="hint">Who people looked up on ${dayLabel}, and the headline behind it. “×3” means three times that person's normal day.</p></div><a class="more" href="/trending/">All trending →</a></div><div class="two"><div>${trending.slice(0, 5).map(trendRow).join("")}</div><div>${trending.slice(5, 10).map((p, i) => trendRow(p, i + 5)).join("")}</div></div></section>` : ""}
+
 <section id="rumors">
 <div class="shead"><div><h2>Rumor Radar</h2><p class="hint">Reports from named outlets, each with a status. We link to the source and do not add claims of our own.</p></div>${rumorTabs}</div>
-${rumors.length ? `<div class="rgrid">${rumors.slice(0, 8).map(rumorCard).join("")}</div><p class="empty" data-empty hidden>Nothing in this category right now.</p><a class="more" href="/rumors/">All rumors →</a>` : `<p class="empty">No reports on the radar right now.</p>`}
+<div class="rgrid" id="live-rumors">${rumors.slice(0, 8).map(rumorCard).join("")}</div><p class="empty" data-empty${rumors.length ? " hidden" : ""}>Nothing in this category right now.</p><a class="more" href="/rumors/">All rumors →</a>
 </section>
 
 <section class="three">
@@ -144,7 +151,7 @@ for (const p of P) {
 <section class="phero">
 <figure>${face(p, "hero")}<figcaption>${p.photo ? `Photo: ${esc(p.photo.artist)} · ${p.photo.licenceUrl ? `<a href="${esc(p.photo.licenceUrl)}" rel="license noopener" target="_blank">${esc(p.photo.licence)}</a>` : esc(p.photo.licence)} · <a href="${esc(p.photo.page)}" rel="noopener" target="_blank">via Wikimedia Commons</a>${p.photo.w < p.photo.fullW ? " · resized" : ""}` : "No freely licensed photo available yet."}</figcaption></figure>
 <div class="pinfo">
-<div class="badges">${p.rank === 1 ? `<span class="badge hot">Star of the month · ${monthName(people.month)}</span>` : ""}${p.rank ? `<span class="badge">#${p.rank} most searched</span>` : ""}<span class="badge">${CAT[p.cat].label}</span></div>
+<div class="badges">${p.rank === 1 ? `<span class="badge hot">Star of the month · ${monthName(people.month)}</span>` : ""}${p.rank ? `<span class="badge">#${p.rank} most searched</span>` : ""}${p.spike >= 2 ? `<span class="badge hot">Trending · ×${p.spike} a normal day</span>` : ""}<span class="badge">${CAT[p.cat].label}</span></div>
 <h1>${esc(p.name)}${yrs ? ` <small>${yrs}</small>` : ""}</h1>
 <p class="tag">${esc(p.desc ? p.desc[0].toUpperCase() + p.desc.slice(1) : occs.join(", "))}</p>
 <dl class="facts"><div><dt>Born</dt><dd>${niceDate(p.born)}</dd></div>${p.place ? `<div><dt>From</dt><dd>${esc(p.place)}</dd></div>` : ""}${p.country ? `<div><dt>Country</dt><dd>${esc(p.country)}</dd></div>` : ""}<div><dt>Known as</dt><dd>${esc(occs.slice(0, 2).join(" · "))}</dd></div></dl>
@@ -156,8 +163,8 @@ ${s.length > 2 ? `<section><div class="shead"><h2>Attention over the last 12 mon
 <section class="pcols">
 <div class="col-main">
 <div><h2>About</h2>${about.map(t => `<p>${esc(t)}</p>`).join("")}<p class="hint">More: <a href="https://en.wikipedia.org/wiki/${esc(p.wiki)}" rel="noopener" target="_blank">Wikipedia article</a></p></div>
-<div><h2>Latest news</h2>${myNews.length ? `<ul class="nlist">${myNews.map(newsRow).join("")}</ul>` : `<p class="empty">No headlines about ${esc(p.name)} in the last three weeks.</p>`}</div>
-<div><h2>Rumors and reports</h2>${myRumors.length ? `<div class="rgrid one">${myRumors.map(rumorCard).join("")}</div>` : `<p class="empty">Nothing on the radar for ${esc(p.name)} right now.</p>`}</div>
+<div data-live-person="${p.slug}" data-name="${esc(p.name)}"><h2>Latest news</h2>${myNews.length ? `<ul class="nlist">${myNews.map(newsRow).join("")}</ul>` : `<p class="empty">No headlines about ${esc(p.name)} in the last three weeks.</p>`}</div>
+<div data-live-prumors><h2>Rumors and reports</h2>${myRumors.length ? `<div class="rgrid one">${myRumors.map(rumorCard).join("")}</div>` : `<p class="empty">Nothing on the radar for ${esc(p.name)} right now.</p>`}</div>
 ${p.works.length ? `<div><h2>Known for</h2><div class="tags">${p.works.map(w => `<span>${esc(w)}</span>`).join("")}</div></div>` : ""}
 </div>
 <aside><h2>Timeline</h2><ol class="tl">${tl.map(t => `<li${t.hot ? ' class="hot"' : ""}><b>${t.y}</b><span>${esc(t.t)}</span><small>${esc(t.n)}</small></li>`).join("")}</ol></aside>
@@ -171,6 +178,9 @@ const rising = current.filter(p => p.trend != null && p.views > 150000).sort((a,
 await simple("/rankings/", `Most searched celebrities, ${monthName(people.month)}`, `The ${Math.min(100, current.length)} most searched celebrities of ${monthName(people.month)}, ranked by Wikipedia page views, with the fastest risers.`, `Most searched celebrities · ${monthName(people.month)}`,
   "Ranked by how often each person's English Wikipedia article was opened during the month. The arrow compares with the month before.",
   `<div class="two"><div>${current.slice(0, 100).map(p => row(p, `<span class="val">${num(p.views)}</span>${trend(p)}`)).join("")}</div><div><h2>Fastest rising</h2>${rising.map(p => row(p, trend(p))).join("")}</div></div>`);
+await simple("/trending/", "Trending celebrities today", "The celebrities people are looking up right now, ranked by daily searches, with the news behind each spike.", `Trending · ${dayLabel}`,
+  "Ranked by English Wikipedia page views for the day. The multiplier compares the day with that person's own monthly average, so a big number means something just happened.",
+  `<div class="two"><div><h2>Most searched that day</h2>${trending.slice(0, 50).map(trendRow).join("")}</div><div><h2>Biggest spikes</h2>${trending.filter(p => p.spike).sort((a, b) => b.spike - a.spike).slice(0, 20).map(trendRow).join("")}</div></div>`);
 for (const [k, c] of Object.entries(CAT)) {
   const list = current.filter(p => p.cat === k);
   await simple(`/${c.path}/`, `${c.label}: most searched stars`, `The most searched ${c.label.toLowerCase()} names right now, with news, rumors and timelines for each.`, c.label, `${list.length} names, ordered by searches in ${monthName(people.month)}.`, `<div class="pgrid">${list.map(card).join("")}</div>`);
@@ -195,6 +205,7 @@ await simple("/impressum/", "Imprint", "Imprint.", "Imprint", "",
 
 // ---------- Data files, sitemap ----------
 await writeFile("data/search.json", JSON.stringify(P.map(p => [p.name, p.slug, CAT[p.cat].label])));
+await writeFile("data/faces.json", JSON.stringify(Object.fromEntries(P.map(p => [p.slug, [p.name, p.cat, initials(p.name), p.photo?.src || ""]]))));
 await writeFile("data/ids.json", JSON.stringify(P.map(p => p.id)));
 await writeFile("data/places.json", JSON.stringify(current.filter(p => p.ll).map(p => [p.name, p.slug, p.ll[0], p.ll[1], p.cat, p.place])));
 const indexable = out.filter(p => !["/privacy/", "/impressum/"].includes(p));

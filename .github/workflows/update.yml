@@ -2,8 +2,8 @@ name: Update data and pages
 
 on:
   schedule:
-    - cron: "41 */2 * * *"    # news and pages every two hours
-    - cron: "11 5 * * *"      # people, photos and page views once a day
+    - cron: "*/20 * * * *"     # stored headlines and pages every 20 minutes (live headlines come from /api/news)
+    - cron: "11 */3 * * *"    # people, photos, page views and yesterday's spikes every three hours
   workflow_dispatch:
     inputs:
       people:
@@ -28,7 +28,7 @@ jobs:
         with:
           node-version: 20
       - name: People, photos, page views (Wikipedia, Wikidata, Wikimedia Commons)
-        if: github.event.schedule == '11 5 * * *' || inputs.people || hashFiles('data/people.json') == ''
+        if: github.event.schedule == '11 */3 * * *' || inputs.people || hashFiles('data/people.json') == ''
         run: node scripts/fetch-people.mjs
         continue-on-error: true
       - name: Headlines (RSS)
