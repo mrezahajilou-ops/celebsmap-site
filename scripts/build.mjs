@@ -8,6 +8,8 @@ const SITE = "https://celebsmap.com";
 const people = JSON.parse(await readFile("data/people.json", "utf8").catch(() => '{"people":[]}'));
 const news = JSON.parse(await readFile("data/news.json", "utf8").catch(() => '{"items":[]}'));
 const hall = JSON.parse(await readFile("data/hall.json", "utf8").catch(() => "{}"));
+// Percentages against a near-zero base are noise, not news: drop them.
+for (const p of people.people) { if (!(p.prev >= 20000)) p.trend = null; else if (p.trend > 999) p.trend = 999; if (!(p.views >= 30000)) p.spike = null; else if (p.spike > 99) p.spike = 99; }
 const P = people.people, current = P.filter(p => !p.stale), bySlug = Object.fromEntries(P.map(p => [p.slug, p]));
 if (!current.length) { console.log("no people data yet, nothing to build"); process.exit(0); }
 
@@ -22,7 +24,7 @@ const url = (p) => `/star/${p.slug}/`;
 const face = (p, cls = "") => p.photo
   ? `<span class="face ${cls}"><img src="${cls === "sm" ? p.photo.srcS || p.photo.src : p.photo.src}" alt="${esc(p.name)}" loading="lazy" width="${p.photo.w}" height="${p.photo.h}"></span>`
   : `<span class="face mono ${cls}" style="background:${CAT[p.cat].c}" aria-hidden="true">${esc(initials(p.name))}</span>`;
-const trend = (p) => p.trend == null ? "" : `<span class="trend ${p.trend >= 0 ? "up" : "down"}">${p.trend >= 0 ? "▲" : "▼"} ${Math.abs(p.trend)}%</span>`;
+const trend = (p) => p.trend == null ? "" : `<span class="trend ${p.trend >= 0 ? "up" : "down"}">${p.trend >= 999 ? "▲ 10×+" : `${p.trend >= 0 ? "▲" : "▼"} ${Math.abs(p.trend)}%`}</span>`;
 const when = (d) => `<time datetime="${d}" data-rel>${niceDate(d.slice(0, 10))}</time>`;
 const ext = (it, cls = "") => `<a class="${cls}" href="${esc(it.u)}" target="_blank" rel="noopener nofollow">`;
 const chips = (it) => (it.p || []).filter(s => bySlug[s]).slice(0, 3).map(s => `<a class="chip" href="${url(bySlug[s])}">${esc(bySlug[s].name)}</a>`).join("");
@@ -135,7 +137,7 @@ for (const p of P) {
     `${p.name} ${p.died ? "was" : "is"} ${/^[aeiou]/i.test(occs[0]) ? "an" : "a"} ${list(occs)}, born ${p.born.length === 4 ? "in " : "on "}${niceDate(p.born)}${p.place ? ` in ${p.place}` : ""}${p.died ? `, who died ${p.died.length === 4 ? "in " : "on "}${niceDate(p.died)}` : ""}.`,
     p.works.length ? `${p.died ? "Best" : "Best"} known for ${list(p.works.slice(0, 5))}.` : "",
     p.awards.length ? `Honours on record include ${list([...new Set(p.awards.map(a => a.t))].slice(0, 4))}.` : "",
-    p.stale ? "" : `In ${monthName(people.month)} the Wikipedia article about ${p.name} was opened ${p.views.toLocaleString("en-US")} times, which puts ${p.name} at number ${p.rank} among the ${current.length} names CelebsMap tracks${p.trend != null ? `, ${p.trend >= 0 ? "up" : "down"} ${Math.abs(p.trend)}% on the month before` : ""}.`
+    p.stale ? "" : `In ${monthName(people.month)} the Wikipedia article about ${p.name} was opened ${p.views.toLocaleString("en-US")} times, which puts ${p.name} at number ${p.rank} among the ${current.length} names CelebsMap tracks${p.trend != null ? (p.trend >= 999 ? ", more than ten times the month before" : `, ${p.trend >= 0 ? "up" : "down"} ${Math.abs(p.trend)}% on the month before`) : ""}.`
   ].filter(Boolean);
   const tl = [];
   if (peak && !p.stale) tl.push({ y: peak[0].slice(0, 4), t: `Peak search month: ${monthName(peak[0])}`, n: `${num(max)} page views`, hot: true });
