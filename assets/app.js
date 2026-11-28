@@ -1,6 +1,7 @@
 // CelebsMap front-end: relative times, rumor filter, search, ratings. No third-party code.
 (function () {
   var $ = function (s, r) { return (r || document).querySelector(s); }, $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var mem = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
 
   // Relative times
@@ -54,8 +55,9 @@
       var items = d.items || [], F = d.faces || {}; if (!items.length) return;
       if (homeLead) {
         var lead = items.filter(function (i) { return i.p.some(function (s) { return F[s]; }); })[0] || items[0], ls = lead.p.filter(function (s) { return F[s]; })[0];
-        homeLead.innerHTML = '<div class="lead">' + (ls ? '<a href="/star/' + ls + '/" class="leadface">' + faceHtml(F[ls], "xl") + "</a>" : "") + '<div><div class="meta">' + esc(lead.s) + " · " + rel(lead.d) + "</div><h1>" + link(lead, "") + '</h1><div class="chips">' + chipsHtml(lead, F) + "</div></div></div>";
-        $("#live-list").innerHTML = items.filter(function (i) { return i !== lead; }).slice(0, 7).map(function (i) { return newsRow(i, F); }).join("");
+        homeLead.innerHTML = '<div class="lead">' + (ls ? '<a href="/star/' + ls + '/" class="leadface">' + faceHtml(F[ls], "xl") + "</a>" : "") + '<div><div class="meta">' + esc(lead.s) + " · " + rel(lead.d) + '</div><h2 class="leadh">' + link(lead, "") + '</h2><div class="chips">' + chipsHtml(lead, F) + "</div></div></div>";
+        var rest = items.filter(function (i) { return i !== lead; }).slice(0, 30).map(function (i) { return newsRow(i, F); }), ll = $("#live-list"), open = !!$(".morewrap:not([hidden])", ll);
+        ll.innerHTML = rest.slice(0, 10).join("") + (rest.length > 10 ? '<div class="morewrap"' + (open ? "" : " hidden") + ">" + rest.slice(10).join("") + '</div><button type="button" class="morebtn" data-more aria-expanded="' + open + '">' + (open ? "Show less" : "Show more") + "</button>" : "");
         var since = Date.now() - 48 * 36e5, cnt = {};
         items.forEach(function (i) { if (new Date(i.d) > since) i.p.forEach(function (s) { if (F[s]) (cnt[s] = cnt[s] || []).push(i); }); });
         var top = Object.keys(cnt).sort(function (a, b) { return cnt[b].length - cnt[a].length; }).slice(0, 6), basket = $("#live-basket");
@@ -90,8 +92,57 @@
     }).catch(function () {});
   }
 
+  // Show more / show less
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-more]"); if (!b) return;
+    var w = b.previousElementSibling; if (!w || !w.classList.contains("morewrap")) return;
+    w.hidden = !w.hidden; b.setAttribute("aria-expanded", !w.hidden); b.textContent = w.hidden ? "Show more" : "Show less";
+  });
+
+  // Higher or lower game
+  var game = $("#game");
+  if (game) {
+    fetch("/data/game.json").then(function (r) { return r.json(); }).then(function (G) {
+      if (!G || G.length < 12) return;
+      game.hidden = false;
+      var A = $("[data-a]", game), B = $("[data-b]", game), msg = $("[data-gmsg]", game), sEl = $("[data-streak]", game), bEl = $("[data-best]", game);
+      var streak = 0, best = +mem.get("hl-best") || 0, a, b, lock = false; bEl.textContent = best;
+      var fmt = function (n) { return n >= 1e6 ? (n / 1e6).toFixed(1) + "M" : Math.round(n / 1e3) + "k"; };
+      var pick = function (not) { var x; do { x = G[Math.floor(Math.random() * G.length)]; } while (x === not || (not && x[2] === not[2])); return x; };
+      var card = function (el, p, show) {
+        var f = p[3] ? '<span class="face"><img src="' + esc(p[3]) + '" alt="' + esc(p[0]) + '"></span>' : '<span class="face mono" style="background:' + COL[p[4]] + '" aria-hidden="true">' + esc(p[5]) + "</span>";
+        el.innerHTML = f + '<div class="ginfo"><b>' + esc(p[0]) + "</b><small>" + esc(p[6]) + "</small>" + (show ? '<span class="gval">' + fmt(p[2]) + " searches</span>" : '<div class="gbtns"><button type="button" data-g="hi">Higher</button><button type="button" data-g="lo">Lower</button></div>') + "</div>";
+      };
+      var round = function () { b = pick(a); card(A, a, true); card(B, b, false); lock = false; };
+      a = pick(null); round();
+      game.addEventListener("click", function (e) {
+        var btn = e.target.closest("[data-g]"); if (!btn || lock) return; lock = true;
+        var right = (btn.getAttribute("data-g") === "hi") === (b[2] > a[2]);
+        card(B, b, true);
+        if (right) { streak++; if (streak > best) { best = streak; mem.set("hl-best", best); } msg.className = "gmsg good"; msg.textContent = "Correct. " + b[0] + " had " + fmt(b[2]) + "."; }
+        else { msg.className = "gmsg bad"; msg.textContent = "Not this time. " + b[0] + " had " + fmt(b[2]) + ". Streak ended at " + streak + "."; streak = 0; }
+        sEl.textContent = streak; bEl.textContent = best;
+        setTimeout(function () { a = right ? b : pick(null); round(); }, 1700);
+      });
+    }).catch(function () {});
+  }
+
+  // Quick ratings on the homepage
+  $$(".qrate").forEach(function (q) {
+    var id = q.getAttribute("data-id"), m = $("[data-msg]", q.parentNode), stars = $$("[data-star]", q);
+    var paint = function (v) { stars.forEach(function (s) { s.classList.toggle("on", +s.getAttribute("data-star") <= v); }); };
+    var mine = +mem.get("r:" + id) || 0; if (mine) { paint(mine); m.textContent = "You rated " + mine + " / 5"; }
+    q.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-star]"); if (!b) return; var v = +b.getAttribute("data-star"); paint(v); m.textContent = "Saving…";
+      fetch("/api/rate", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ id: id, stars: v }) }).then(function (r) { return r.json().then(function (d) { return { ok: r.ok, status: r.status, d: d }; }); }).then(function (x) {
+        if (x.ok) { mem.set("r:" + id, v); mine = v; m.textContent = "You rated " + v + " / 5 · avg " + x.d.avg.toFixed(1); }
+        else if (x.status === 409) { paint(mine); m.textContent = "Already rated this month"; }
+        else { paint(mine); m.textContent = "Could not save"; }
+      }).catch(function () { paint(mine); m.textContent = "Could not save"; });
+    });
+  });
+
   // Ratings
-  var mem = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
   var box = $(".rate");
   if (box) {
     var id = box.getAttribute("data-id"), avg = $("[data-avg]", box), n = $("[data-n]", box), msg = $("[data-msg]", box), stars = $$("[data-star]", box);

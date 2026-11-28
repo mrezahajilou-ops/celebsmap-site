@@ -90,17 +90,36 @@ hall[people.month] = star.slug;
 await mkdir("data", { recursive: true });
 await writeFile("data/hall.json", JSON.stringify(hall, null, 1) + "\n");
 
+// "Show more": the first n items are visible, the rest open in place.
+const more = (arr, n, cls = "") => arr.length <= n ? arr.join("") : `${arr.slice(0, n).join("")}<div class="morewrap ${cls}" hidden>${arr.slice(n).join("")}</div><button type="button" class="morebtn" data-more aria-expanded="false">Show more</button>`;
+const tile = (p, i) => `<a class="tile" href="${url(p)}">${face(p, "tilef")}<span class="tinfo"><span class="trank">${i + 1}</span><b>${esc(p.name)}${years(p)}</b><small>${esc(why(p))}</small><span class="tnum">${num(p.day)} searches${p.spike >= 1.5 ? ` · ×${p.spike}` : ""}</span></span></a>`;
+const today = new Date(), dayKey = (d) => String(d.getUTCMonth() + 1).padStart(2, "0") + "-" + String(d.getUTCDate()).padStart(2, "0");
+const week = Array.from({ length: 7 }, (_, k) => dayKey(new Date(today.getTime() + k * 864e5)));
+const birthdays = current.filter(p => !p.died && p.born.length === 10 && week.includes(p.born.slice(5))).sort((x, y) => week.indexOf(x.born.slice(5)) - week.indexOf(y.born.slice(5)) || x.rank - y.rank).slice(0, 8);
+const bdayCard = (p) => { const k = week.indexOf(p.born.slice(5)), d = new Date(today.getTime() + k * 864e5), age = d.getUTCFullYear() - +p.born.slice(0, 4); return `<a class="pcard" href="${url(p)}">${face(p, "md")}<b>${esc(p.name)}</b><small>${k === 0 ? "Today" : `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]}`} · turns ${age}</small></a>`; };
+const risers = current.filter(p => p.trend != null && p.views > 150000 && !p.died).sort((x, y) => y.trend - x.trend).slice(0, 6);
+const yearAgo = new Date(today.getTime() - 365 * 864e5).toISOString().slice(0, 10);
+const remembered = current.filter(p => p.died && p.died.length === 10 && p.died >= yearAgo).sort((x, y) => y.died.localeCompare(x.died)).slice(0, 6);
+const byCountry = {}; for (const p of current) if (p.country) byCountry[p.country] = (byCountry[p.country] || 0) + 1;
+const countries = Object.entries(byCountry).sort((x, y) => y[1] - x[1]).slice(0, 8), cMax = countries[0]?.[1] || 1;
+const rateable = (trending.length ? trending : current).filter(p => !p.died).slice(0, 8);
+const starsBtns = [1, 2, 3, 4, 5].map(n => `<button type="button" data-star="${n}" aria-label="Rate ${n} out of 5"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg></button>`).join("");
+await writeFile("data/game.json", JSON.stringify(current.filter(p => p.views >= 30000).slice(0, 160).map(p => [p.name, p.slug, p.views, p.photo?.src || "", p.cat, initials(p.name), p.occ[0] || CAT[p.cat].label])));
+
 await emit("/", page({
-  path: "/", title: "CelebsMap — who the world is searching for: celebrity news, rankings and timelines",
-  desc: "Live celebrity news, a rumor radar with sources, the most searched and most loved stars, and a full profile with timeline for every name.",
+  path: "/", title: "CelebsMap — who the world is searching for today, and why",
+  desc: "See which celebrities people are looking up right now and the news behind it: live headlines, a rumor radar with sources, rankings, fan ratings and a timeline for every name.",
   ld: { "@context": "https://schema.org", "@type": "WebSite", name: "CelebsMap", url: SITE },
   body: `
 ${trending.length ? `<a class="now" id="live-now" href="${url(trending[0])}"><span class="pulse" aria-hidden="true"></span><b>Happening now</b><span>${esc(trending[0].name)}${trending[0].died ? ` (${trending[0].born.slice(0, 4)}–${trending[0].died.slice(0, 4)})` : ""} drew ${num(trending[0].day)} searches on ${dayLabel}${trending[0].spike >= 1.5 ? `, ${trending[0].spike} times the usual` : ""}.${whyItems(trending[0])[0] ? ` Why: “${esc(whyItems(trending[0])[0].t)}”` : ""}</span></a>` : ""}
+
+${trending.length >= 5 ? `<section class="spot"><div class="shead"><div><h1 class="h1">Who everyone is looking up</h1><p class="hint wide">The five most searched names on ${dayLabel}, with the headline behind each one.</p></div><a class="more" href="/trending/">All trending →</a></div><div class="tiles">${trending.slice(0, 5).map(tile).join("")}</div></section>` : ""}
+
 <section class="hero">
 <div class="col-main">
 <h2 class="kicker">Latest news</h2>
-<div id="live-lead">${lead ? `<div class="lead">${leadP ? `<a href="${url(leadP)}" class="leadface">${face(leadP, "xl")}</a>` : ""}<div><div class="meta">${esc(lead.s)} · ${when(lead.d)}</div><h1>${ext(lead)}${esc(lead.t)}</a></h1><div class="chips">${chips(lead)}</div></div></div>` : "<p>News feeds are loading.</p>"}</div>
-<ul class="nlist" id="live-list">${items.filter(i => i !== lead).slice(0, 7).map(newsRow).join("")}</ul>
+<div id="live-lead">${lead ? `<div class="lead">${leadP ? `<a href="${url(leadP)}" class="leadface">${face(leadP, "xl")}</a>` : ""}<div><div class="meta">${esc(lead.s)} · ${when(lead.d)}</div><h2 class="leadh">${ext(lead)}${esc(lead.t)}</a></h2><div class="chips">${chips(lead)}</div></div></div>` : "<p>News feeds are loading.</p>"}</div>
+<ul class="nlist" id="live-list">${more(items.filter(i => i !== lead).slice(0, 30).map(newsRow), 10)}</ul>
 <a class="more" href="/news/">All news →</a>
 </div>
 <aside class="panel">
@@ -110,7 +129,13 @@ ${trending.length ? `<a class="now" id="live-now" href="${url(trending[0])}"><sp
 </aside>
 </section>
 
-${trending.length ? `<section><div class="shead"><div><h2>Trending today</h2><p class="hint">Who people looked up on ${dayLabel}, and the headline behind it. “×3” means three times that person's normal day.</p></div><a class="more" href="/trending/">All trending →</a></div><div class="two"><div>${trending.slice(0, 5).map(trendRow).join("")}</div><div>${trending.slice(5, 10).map((p, i) => trendRow(p, i + 5)).join("")}</div></div></section>` : ""}
+${trending.length ? `<section><div class="shead"><div><h2>Trending today</h2><p class="hint">Who people looked up on ${dayLabel}, and the headline behind it. “×3” means three times that person's normal day.</p></div><a class="more" href="/trending/">All trending →</a></div><div class="cols2">${more(trending.slice(0, 30).map(trendRow), 10, "cols2")}</div></section>` : ""}
+
+<section class="game" id="game" hidden>
+<div class="shead"><div><h2>Higher or lower?</h2><p class="hint">Guess who was searched more in ${monthName(people.month)}. How long can you keep the streak going?</p></div><div class="gscore"><span>Streak <b data-streak>0</b></span><span>Best <b data-best>0</b></span></div></div>
+<div class="gboard"><div class="gcard" data-a></div><div class="gvs" aria-hidden="true">vs</div><div class="gcard" data-b></div></div>
+<p class="gmsg" data-gmsg role="status"></p>
+</section>
 
 <section id="rumors">
 <div class="shead"><div><h2>Rumor Radar</h2><p class="hint">Reports from named outlets, each with a status. We link to the source and do not add claims of our own.</p></div>${rumorTabs}</div>
@@ -118,9 +143,21 @@ ${trending.length ? `<section><div class="shead"><div><h2>Trending today</h2><p 
 </section>
 
 <section class="three">
-<div><h2>Most searched</h2><p class="hint">Wikipedia page views, ${monthName(people.month)}.</p>${current.slice(0, 8).map(p => row(p, `<span class="val">${num(p.views)}</span>${trend(p)}`)).join("")}<a class="more" href="/rankings/">Full ranking →</a></div>
-<div><h2>Most loved</h2><p class="hint">Fan ratings this month, out of 5.</p><div id="loved" data-names='${esc(JSON.stringify(Object.fromEntries(current.slice(0, 300).map(p => [p.id, [p.name, p.slug, p.cat, initials(p.name), p.photo?.srcS || p.photo?.src || ""]]))))}'><p class="empty">No ratings yet this month. Open a profile and be the first to rate.</p>${current.slice(0, 4).map(p => row(p, `<span class="val dim">Rate →</span>`)).join("")}</div></div>
-<a class="month${star.died ? " calm" : ""}" href="${url(star)}"><span class="kick2">Most searched · ${monthName(people.month)}</span>${face(star, "month")}<b>${esc(star.name)}${years(star)}</b><span>${star.died ? `The most looked-up name of the month. ${esc(star.name)} died ${star.died.length === 4 ? "in" : "on"} ${niceDate(star.died)}.` : `The most looked-up name of the month, with ${num(star.views)} page views. Searches measure attention, not approval.`}</span><span class="go">See the full profile →</span></a>
+<div><h2>Most searched</h2><p class="hint">Wikipedia page views, ${monthName(people.month)}. Attention, not approval.</p>${more(current.slice(0, 30).map(p => row(p, `<span class="val">${num(p.views)}</span>${trend(p)}`)), 10)}<a class="more" href="/rankings/">Full ranking →</a></div>
+<div><h2>Most loved</h2><p class="hint">Fan ratings this month, out of 5.</p><div id="loved" data-names='${esc(JSON.stringify(Object.fromEntries(current.slice(0, 400).map(p => [p.id, [p.name, p.slug, p.cat, initials(p.name), p.photo?.srcS || p.photo?.src || ""]]))))}'><p class="empty">No ratings yet this month. Be the first: rate someone below.</p></div>
+<a class="month${star.died ? " calm" : ""}" href="${url(star)}" style="margin-top:18px"><span class="kick2">Most searched · ${monthName(people.month)}</span><b>${esc(star.name)}${years(star)}</b><span>${star.died ? `The most looked-up name of the month. ${esc(star.name)} died ${star.died.length === 4 ? "in" : "on"} ${niceDate(star.died)}.` : `The most looked-up name of the month, with ${num(star.views)} page views.`}</span><span class="go">See the full profile →</span></a></div>
+</section>
+
+<section><div class="shead"><div><h2>Rate the stars</h2><p class="hint">One tap each. Your ratings decide Most loved and the fans' Star of the month.</p></div><a class="more" href="/star-of-the-month/">Star of the month →</a></div>
+<div class="qgrid">${rateable.map(p => `<div class="qcard"><a href="${url(p)}">${face(p, "md")}<b>${esc(p.name)}</b></a><div class="stars qrate" data-id="${p.id}" role="group" aria-label="Rate ${esc(p.name)}">${starsBtns}</div><small data-msg>Tap to rate</small></div>`).join("")}</div></section>
+
+${risers.length ? `<section><div class="shead"><div><h2>Fastest rising</h2><p class="hint">Biggest jump in searches from the month before.</p></div><a class="more" href="/rankings/">Full ranking →</a></div><div class="pgrid">${risers.map(p => `<a class="pcard" href="${url(p)}">${face(p, "md")}<b>${esc(p.name)}</b><small>${trend(p).replace(/<[^>]+>/g, "")} · ${num(p.views)} views</small></a>`).join("")}</div></section>` : ""}
+
+${birthdays.length ? `<section><div class="shead"><div><h2>Birthdays this week</h2><p class="hint">Stars with a birthday in the next seven days.</p></div></div><div class="pgrid">${birthdays.map(bdayCard).join("")}</div></section>` : ""}
+
+<section class="two">
+<div><h2>Where the stars come from</h2><p class="hint">Countries with the most names on CelebsMap right now.</p>${countries.map(([c, n]) => `<div class="crow"><span>${esc(c)}</span><i style="width:${Math.max(4, Math.round(n / cMax * 100))}%"></i><b>${n}</b></div>`).join("")}<a class="more" href="/map/">Open the birthplace map →</a></div>
+${remembered.length ? `<div><h2>Remembered</h2><p class="hint">People we lost in the last twelve months.</p>${remembered.map(p => `<a class="row" href="${url(p)}"><span class="rk"></span>${face(p, "sm")}<span class="who"><b>${esc(p.name)}${years(p)}</b><small>${esc(p.occ[0] || CAT[p.cat].label)} · died ${niceDate(p.died)}</small></span></a>`).join("")}</div>` : ""}
 </section>
 
 <section>
