@@ -101,6 +101,18 @@
     });
   }
 
+  // Star of the month: decided by fan ratings only (living people, at least five ratings).
+  var fan = $("#fanstar");
+  if (fan) {
+    fetch("/api/rate?top=50").then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
+      var names = JSON.parse(fan.getAttribute("data-names")), w = (d.top || []).filter(function (x) { return names[x.id] && x.n >= 5; })[0];
+      if (!w) return;
+      var p = names[w.id], colors = { Film: "#6C8CFF", Music: "#FF8A3C", Sport: "#3CCB8E", Media: "#C77DFF" };
+      var face = p[4] ? '<span class="face"><img src="' + esc(p[4]) + '" alt="' + esc(p[0]) + '"></span>' : '<span class="face mono" style="background:' + colors[p[2]] + '" aria-hidden="true">' + esc(p[3]) + "</span>";
+      fan.innerHTML = '<a class="fan" href="/star/' + p[1] + '/">' + face + '<span><span class="kick2">Fans\' star so far · ' + esc(fan.getAttribute("data-month")) + "</span><b>" + esc(p[0]) + "</b>Rated " + w.avg.toFixed(1) + " out of 5 from " + w.n + " ratings.</span></a>";
+    }).catch(function () {});
+  }
+
   // Most loved (home)
   var loved = $("#loved");
   if (loved) {

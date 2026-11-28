@@ -118,3 +118,8 @@ figcaption{font-size:12px;color:var(--dim);margin-top:8px}figcaption a{color:var
 .pulse{width:10px;height:10px;border-radius:50%;background:var(--hot);animation:pulse 1.6s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,90,60,.6)}100%{box-shadow:0 0 0 10px rgba(255,90,60,0)}}
 @media (prefers-reduced-motion:reduce){.pulse{animation:none}}
+.month.calm{background:var(--panel);color:var(--text);border:1px solid var(--line2)}.month.calm:hover{color:var(--text)}.month.calm .go{border-top-color:var(--line2)}.month.calm .face.month.mono{background:var(--line)!important;color:var(--soft)}
+.yrs{font-weight:500;color:var(--dim);font-size:.8em;letter-spacing:0}.month .yrs{color:inherit;opacity:.75;font-size:.5em}
+.fan{display:flex;flex-wrap:wrap;gap:24px;align-items:center;background:var(--hot);color:#0E0F13;border-radius:12px;padding:26px;max-width:720px}.fan:hover{color:#0E0F13}
+.fan .face{width:150px;height:188px}.fan .face.mono{padding:12px;font-size:72px;background:#0E0F13!important;color:var(--hot)}
+.fan b{font-family:var(--head);font-size:40px;line-height:1.05;display:block;margin:6px 0}
