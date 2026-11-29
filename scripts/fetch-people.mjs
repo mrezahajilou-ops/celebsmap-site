@@ -2,7 +2,7 @@
 // with Wikidata facts, 12 months of page views and (only where the licence allows commercial use) a photo
 // copied to img/ with its credit. Runs in CI.
 import { readFile, writeFile, mkdir, access } from "node:fs/promises";
-import { collectPeople } from "../lib/collect.mjs";
+import { collectPeople, headlineNames } from "../lib/collect.mjs";
 
 const UA = { "user-agent": "CelebsMapBot/1.0 (https://celebsmap.com; contact@celebsmap.com)", accept: "application/json" };
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
@@ -18,7 +18,10 @@ async function getJson(url) {
 }
 const exists = (p) => access(p).then(() => true, () => false);
 const old = JSON.parse(await readFile("data/people.json", "utf8").catch(() => '{"people":[]}'));
-const data = await collectPeople(getJson, { limit: 300, log: console.log });
+const newsItems = JSON.parse(await readFile("data/news.json", "utf8").catch(() => '{"items":[]}')).items;
+const extraTitles = headlineNames(newsItems);
+console.log("names seen in recent headlines, to check:", extraTitles.length, extraTitles.slice(0, 12).join(", "));
+const data = await collectPeople(getJson, { limit: 300, extraTitles, log: console.log });
 if (data.people.length < 80) { console.log("too few people, keeping the previous file"); process.exit(0); }
 
 // Copy each accepted photo (640 px wide) into img/. A failed download simply leaves the designed initials card.

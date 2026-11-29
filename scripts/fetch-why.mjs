@@ -10,7 +10,12 @@ const getText = async (url) => { const r = await fetch(url, { headers: { "user-a
 const people = JSON.parse(await readFile("data/people.json", "utf8").catch(() => '{"people":[]}')).people.filter(p => !p.stale);
 const why = JSON.parse(await readFile("data/why.json", "utf8").catch(() => "{}"));
 const trending = people.filter(p => p.day).sort((a, b) => b.day - a.day).slice(0, N);
-const targets = [...new Set([...trending, ...people.slice(0, Math.min(15, Math.ceil(N / 3)))])];
+// People with the most headlines in the last day get the box too, even before their search numbers arrive.
+const recent = JSON.parse(await readFile("data/news.json", "utf8").catch(() => '{"items":[]}')).items.filter(i => Date.now() - new Date(i.d) < 24 * 36e5);
+const hits = {}; for (const i of recent) for (const s of i.p || []) hits[s] = (hits[s] || 0) + 1;
+const bySlug = Object.fromEntries(people.map(p => [p.slug, p]));
+const inNews = Object.entries(hits).sort((a, b) => b[1] - a[1]).map(([s]) => bySlug[s]).filter(Boolean).slice(0, Math.ceil(N / 3));
+const targets = [...new Set([...trending, ...inNews, ...people.slice(0, Math.min(15, Math.ceil(N / 3)))])];
 let ok = 0, fails = 0, gdeltDown = false, viaRss = 0;
 for (const p of targets) {
   if (fails >= 6) { console.log("both sources are refusing requests, stopping early"); break; }
