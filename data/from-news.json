@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T17:49:09.707Z",
+ "at": "2026-11-29T18:04:11.310Z",
  "checked": [
   {
    "name": "Indonesian Film",
@@ -23,8 +23,8 @@
   },
   {
    "name": "Danny Trejo",
-   "added": false,
-   "note": "no page-view data"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Daily Wire",
@@ -68,8 +68,8 @@
   },
   {
    "name": "David Fincher",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Could Be His",
@@ -103,8 +103,8 @@
   },
   {
    "name": "Kelly Osbourne",
-   "added": false,
-   "note": "no page-view data"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Online Free",
@@ -115,6 +115,136 @@
    "name": "Film Festival",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Ian McKellen",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jack Lowden",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "William Shatner",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Dolly Parton",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jamie Miller (singer)",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Olivia Rodrigo",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Freddie Jackson",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Delta Goodrem",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Brad Pitt",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Freddie Mercury",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "David Bowie",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Ariana Grande",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "LL Cool J",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Pedro Pascal",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Justin Timberlake",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Elizabeth Debicki",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Lacey Turner",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Chaka Khan",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Agit Kabayel",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Carly Rae Jepsen",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Mike Love",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "John Stamos",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Bronson Reed",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Stretch (rapper)",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "P. J. Gallagher (comedian)",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Gordon Ramsay",
+   "added": true,
+   "note": "Media"
   }
  ]
 }
