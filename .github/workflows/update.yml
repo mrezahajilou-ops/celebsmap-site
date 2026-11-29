@@ -27,7 +27,7 @@ jobs:
       - name: Is the big refresh due? (people, photos, page views - every 3 hours)
         id: due
         run: |
-          node -e 'const fs=require("fs");let due=true;try{const d=JSON.parse(fs.readFileSync("data/people.json","utf8"));due=(Date.now()-new Date(d.updated))>3*3600e3}catch(e){}console.log("people="+due)' >> "$GITHUB_OUTPUT"
+          node -e 'const fs=require("fs");let due=true;try{const d=JSON.parse(fs.readFileSync("data/people.json","utf8"));due=(Date.now()-new Date(d.updated))>3*3600e3||fs.existsSync("data/.force")}catch(e){}try{fs.unlinkSync("data/.force")}catch(e){}console.log("people="+due)' >> "$GITHUB_OUTPUT"
       - name: People, photos, page views (Wikipedia, Wikidata, Wikimedia Commons)
         if: steps.due.outputs.people == 'true'
         run: node scripts/fetch-people.mjs

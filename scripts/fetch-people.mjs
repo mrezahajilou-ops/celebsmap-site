@@ -65,6 +65,9 @@ console.log("large tile photos:", data.people.filter(p => p.photo?.srcL).length)
 console.log(`photos: ${got} downloaded, ${kept} unchanged, ${failed} failed`);
 
 // People who dropped out of this month's list keep their page (marked stale) so links never break.
+await writeFile("data/from-news.json", JSON.stringify({ at: data.updated, checked: data.fromNews }, null, 1) + "\n");
+console.log("added from headlines:", data.fromNews.filter(x => x.added).map(x => x.name).join(", ") || "none");
+delete data.fromNews;
 const now = new Set(data.people.map(p => p.slug));
 const stale = old.people.filter(p => !now.has(p.slug)).map(p => ({ ...p, stale: true, rank: null, trend: null })).slice(0, 1500);
 data.people.push(...stale);
