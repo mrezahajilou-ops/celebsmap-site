@@ -96,7 +96,7 @@ await writeFile("data/hall.json", JSON.stringify(hall, null, 1) + "\n");
 
 // "Show more": the first n items are visible, the rest open in place.
 const more = (arr, n, cls = "") => arr.length <= n ? arr.join("") : `${arr.slice(0, n).join("")}<div class="morewrap ${cls}" hidden>${arr.slice(n).join("")}</div><button type="button" class="morebtn" data-more aria-expanded="false">Show more</button>`;
-const tile = (p, i) => `<a class="tile" href="${url(p)}">${face(p, "tilef")}<span class="tinfo"><span class="trank">${i + 1}</span><b>${esc(p.name)}${years(p)}</b><small>${esc(why(p))}</small><span class="tnum">${num(p.day)} searches${p.spike >= 1.5 ? ` · ×${p.spike}` : ""}</span></span></a>`;
+const tile = (p, i) => `<a class="tile" href="${url(p)}">${p.photo?.srcL && i < 2 ? face({ ...p, photo: { ...p.photo, src: p.photo.srcL } }, "tilef") : face(p, "tilef")}<span class="tinfo"><span class="trank">${i + 1}</span><b>${esc(p.name)}${years(p)}</b><small>${esc(why(p))}</small><span class="tnum">${num(p.day)} searches${p.spike >= 1.5 ? ` · ×${p.spike}` : ""}</span></span></a>`;
 const today = new Date(), dayKey = (d) => String(d.getUTCMonth() + 1).padStart(2, "0") + "-" + String(d.getUTCDate()).padStart(2, "0");
 const week = Array.from({ length: 7 }, (_, k) => dayKey(new Date(today.getTime() + k * 864e5)));
 const birthdays = current.filter(p => !p.died && p.born.length === 10 && week.includes(p.born.slice(5))).sort((x, y) => week.indexOf(x.born.slice(5)) - week.indexOf(y.born.slice(5)) || x.rank - y.rank).slice(0, 8);

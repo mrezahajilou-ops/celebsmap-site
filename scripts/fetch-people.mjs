@@ -43,6 +43,22 @@ await Promise.all(Array.from({ length: 3 }, async () => {
     } catch (e) { failed++; delete p.photo; }
   }
 }));
+// Larger copies (960 px) for the handful of people shown in the big homepage tiles.
+await mkdir("img/l", { recursive: true });
+const big = data.people.filter(p => p.day && p.photo?.src && p.photo.fullW >= 700).sort((x, y) => y.day - x.day).slice(0, 8);
+if (big.length) {
+  try {
+    const d = await getJson(`https://commons.wikimedia.org/w/api.php?format=json&action=query&prop=imageinfo&iiprop=url&iiurlwidth=960&titles=${big.map(p => encodeURIComponent("File:" + p.photo.file)).join("%7C")}`);
+    const norm = {}; for (const n of d.query?.normalized || []) norm[n.from] = n.to;
+    const pages = {}; for (const pg of Object.values(d.query?.pages || {})) pages[pg.title] = pg;
+    for (const p of big) {
+      const t = "File:" + p.photo.file, ii = (pages[norm[t] || t] || pages[t.replace(/_/g, " ")])?.imageinfo?.[0]; if (!ii?.thumburl) continue;
+      const srcL = `/img/l/${p.slug}.${extOf(ii.thumburl)}`, prev = oldBySlug[p.slug]?.photo;
+      try { if (!(prev?.file === p.photo.file && prev.srcL === srcL && await exists("." + srcL))) await save(ii.thumburl, srcL); p.photo.srcL = srcL; } catch (e) {}
+    }
+  } catch (e) { console.log("large photos skipped:", String(e).slice(0, 60)); }
+}
+console.log("large tile photos:", data.people.filter(p => p.photo?.srcL).length);
 console.log(`photos: ${got} downloaded, ${kept} unchanged, ${failed} failed`);
 
 // People who dropped out of this month's list keep their page (marked stale) so links never break.
