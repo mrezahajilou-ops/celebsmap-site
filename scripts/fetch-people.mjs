@@ -13,13 +13,16 @@ async function getJson(url) {
       if (r.status === 404) throw Object.assign(new Error("404"), { final: true });
       if (!r.ok) throw new Error("HTTP " + r.status);
       return await r.json();
-    } catch (e) { if (e.final || i >= 3) throw e; await sleep(2000 * i); }
+    } catch (e) { if (e.final || i >= 5) throw e; await sleep(2500 * i); }
   }
 }
 const exists = (p) => access(p).then(() => true, () => false);
 const old = JSON.parse(await readFile("data/people.json", "utf8").catch(() => '{"people":[]}'));
 const newsItems = JSON.parse(await readFile("data/news.json", "utf8").catch(() => '{"items":[]}')).items;
-const extraTitles = headlineNames(newsItems);
+// Also keep everyone already tracked who has had a headline in the last two days, so they do not drop out between refreshes.
+const stillInNews = new Set(newsItems.filter(i => Date.now() - new Date(i.d) < 48 * 36e5).flatMap(i => i.p || []));
+const keep = old.people.filter(p => stillInNews.has(p.slug)).map(p => p.wiki.replace(/_/g, " "));
+const extraTitles = [...new Set([...headlineNames(newsItems), ...keep])];
 console.log("names seen in recent headlines, to check:", extraTitles.length, extraTitles.slice(0, 12).join(", "));
 const data = await collectPeople(getJson, { limit: 300, extraTitles, log: console.log });
 if (data.people.length < 80) { console.log("too few people, keeping the previous file"); process.exit(0); }
