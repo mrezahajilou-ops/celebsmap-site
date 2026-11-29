@@ -1,8 +1,8 @@
 {
- "at": "2026-11-29T18:04:11.310Z",
+ "at": "2026-11-29T21:10:24.290Z",
  "checked": [
   {
-   "name": "Indonesian Film",
+   "name": "Huw Edwards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -12,27 +12,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Cliff Booth",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Huw Edwards",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Danny Trejo",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Daily Wire",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Hell Out",
+   "name": "Indonesian Film",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -43,6 +23,51 @@
   },
   {
    "name": "Mondo Cozmo",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Rob Lowe Claims",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Rob Lowe",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Lowe Claims",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Each Other",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Rocky Horror Show",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Rocky Horror",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Horror Show",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Outrage Spiral",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Focker In-Law",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -62,51 +87,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Future Project",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "David Fincher",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Could Be His",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Could Be",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Be His",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Danny Trejo Says",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Trejo Says",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "He Tried",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Kelly Osbourne",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Online Free",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -123,11 +103,6 @@
   },
   {
    "name": "Jack Lowden",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "William Shatner",
    "added": true,
    "note": "Film"
   },
@@ -162,17 +137,12 @@
    "note": "Film"
   },
   {
-   "name": "Freddie Mercury",
+   "name": "Harry Styles",
    "added": true,
    "note": "Music"
   },
   {
-   "name": "David Bowie",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Ariana Grande",
+   "name": "Leonardo DiCaprio",
    "added": true,
    "note": "Film"
   },
@@ -187,17 +157,47 @@
    "note": "Film"
   },
   {
-   "name": "Justin Timberlake",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Elizabeth Debicki",
    "added": true,
    "note": "Film"
   },
   {
+   "name": "David Fincher",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Danny Trejo",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Gordon Ramsay",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Mike Love",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Lacey Turner",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "John Stamos",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Carly Rae Jepsen",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Kelly Osbourne",
    "added": true,
    "note": "Film"
   },
@@ -210,21 +210,6 @@
    "name": "Agit Kabayel",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Carly Rae Jepsen",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Mike Love",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "John Stamos",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Bronson Reed",
@@ -240,11 +225,6 @@
    "name": "P. J. Gallagher (comedian)",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Gordon Ramsay",
-   "added": true,
-   "note": "Media"
   }
  ]
 }
