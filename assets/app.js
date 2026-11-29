@@ -54,9 +54,10 @@
     fetch("/api/news" + (person ? "?p=" + person.getAttribute("data-live-person") : "")).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
       var items = d.items || [], F = d.faces || {}; if (!items.length) return;
       if (homeLead) {
-        var lead = items.filter(function (i) { return i.p.some(function (s) { return F[s]; }); })[0] || items[0], ls = lead.p.filter(function (s) { return F[s]; })[0];
+        var hn = items.filter(function (i) { return i.p.some(function (s) { return F[s]; }) || !/^(ESPN|BBC Sport)$/.test(i.s); });
+        var lead = hn.filter(function (i) { return i.p.some(function (s) { return F[s]; }); })[0] || hn[0], ls = lead.p.filter(function (s) { return F[s]; })[0];
         homeLead.innerHTML = '<div class="lead">' + (ls ? '<a href="/star/' + ls + '/" class="leadface">' + faceHtml(F[ls], "xl") + "</a>" : "") + '<div><div class="meta">' + esc(lead.s) + " · " + rel(lead.d) + '</div><h2 class="leadh">' + link(lead, "") + '</h2><div class="chips">' + chipsHtml(lead, F) + "</div></div></div>";
-        var rest = items.filter(function (i) { return i !== lead; }).slice(0, 30).map(function (i) { return newsRow(i, F); }), ll = $("#live-list"), open = !!$(".morewrap:not([hidden])", ll);
+        var rest = hn.filter(function (i) { return i !== lead; }).slice(0, 30).map(function (i) { return newsRow(i, F); }), ll = $("#live-list"), open = !!$(".morewrap:not([hidden])", ll);
         ll.innerHTML = rest.slice(0, 10).join("") + (rest.length > 10 ? '<div class="morewrap"' + (open ? "" : " hidden") + ">" + rest.slice(10).join("") + '</div><button type="button" class="morebtn" data-more aria-expanded="' + open + '">' + (open ? "Show less" : "Show more") + "</button>" : "");
         var since = Date.now() - 48 * 36e5, cnt = {};
         items.forEach(function (i) { if (new Date(i.d) > since) i.p.forEach(function (s) { if (F[s]) (cnt[s] = cnt[s] || []).push(i); }); });

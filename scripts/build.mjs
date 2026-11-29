@@ -35,7 +35,7 @@ const ext = (it, cls = "") => `<a class="${cls}" href="${esc(it.u)}" target="_bl
 const chips = (it) => (it.p || []).filter(s => bySlug[s]).slice(0, 3).map(s => `<a class="chip" href="${url(bySlug[s])}">${esc(bySlug[s].name)}</a>`).join("");
 const STATUS = { Unconfirmed: "s-un", Confirmed: "s-ok", Denied: "s-no" };
 
-function page({ path, title, desc, body, ld, noindex }) {
+function page({ path, title, desc, body, ld, noindex, img }) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -44,7 +44,7 @@ function page({ path, title, desc, body, ld, noindex }) {
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 ${LIVE && !noindex ? "" : '<meta name="robots" content="noindex">\n'}<link rel="canonical" href="${SITE}${path}">
-<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="${SITE}${path}">
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="${SITE}${path}"><meta property="og:site_name" content="CelebsMap">${img ? `<meta property="og:image" content="${SITE}${img}"><meta name="twitter:card" content="summary_large_image">` : `<meta name="twitter:card" content="summary">`}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/vendor/fonts.css">
 <link rel="stylesheet" href="/assets/style.css?v=${VER}">
@@ -83,7 +83,8 @@ const whyItems = (p) => { const a = whyData[p.slug]?.items || [], b = news.items
 const why = (p) => whyItems(p)[0]?.t || p.occ[0] || CAT[p.cat].label;
 const trendRow = (p, i) => `<a class="row" href="${url(p)}"><span class="rk">${i + 1}</span>${face(p, "sm")}<span class="who"><b>${esc(p.name)}${years(p)}</b><small>${esc(why(p))}</small></span><span class="val">${num(p.day)}</span><span class="trend up">${p.spike && p.spike >= 1.2 ? "×" + p.spike : ""}</span></a>`;
 const items = news.items, rumors = items.filter(i => i.r), star = current[0];
-const lead = items.find(i => i.p.some(s => bySlug[s])) || items[0], leadP = lead && bySlug[lead.p.find(s => bySlug[s])];
+const homeNews = items.filter(i => i.p.some(s => bySlug[s]) || !/^(ESPN|BBC Sport)$/.test(i.s));
+const lead = homeNews.find(i => i.p.some(s => bySlug[s])) || homeNews[0], leadP = lead && bySlug[lead.p.find(s => bySlug[s])];
 const since = Date.now() - 48 * 36e5, counts = {};
 for (const it of items) if (new Date(it.d) > since) for (const s of it.p) if (bySlug[s]) (counts[s] ||= []).push(it);
 let basket = Object.entries(counts).sort((a, b) => b[1].length - a[1].length).slice(0, 6).map(([s, list]) => ({ p: bySlug[s], line: list[0].t, n: list.length }));
@@ -122,7 +123,7 @@ ${trending.length >= 5 ? `<section class="spot"><div class="shead"><div><h1 clas
 <div class="col-main">
 <h2 class="kicker">Latest news</h2>
 <div id="live-lead">${lead ? `<div class="lead">${leadP ? `<a href="${url(leadP)}" class="leadface">${face(leadP, "xl")}</a>` : ""}<div><div class="meta">${esc(lead.s)} · ${when(lead.d)}</div><h2 class="leadh">${ext(lead)}${esc(lead.t)}</a></h2><div class="chips">${chips(lead)}</div></div></div>` : "<p>News feeds are loading.</p>"}</div>
-<ul class="nlist" id="live-list">${more(items.filter(i => i !== lead).slice(0, 30).map(newsRow), 10)}</ul>
+<ul class="nlist" id="live-list">${more(homeNews.filter(i => i !== lead).slice(0, 30).map(newsRow), 10)}</ul>
 <a class="more" href="/news/">All news →</a>
 </div>
 <aside class="panel">
@@ -172,6 +173,7 @@ ${Object.entries(CAT).map(([k, c]) => { const list = current.filter(p => p.cat =
 // ---------- Profiles ----------
 for (const p of P) {
   const wi = whyItems(p);
+  const related = current.filter(q => q.cat === p.cat && q.slug !== p.slug).sort((x, y) => p.rank ? Math.abs(x.rank - p.rank) - Math.abs(y.rank - p.rank) : x.rank - y.rank).slice(0, 6).sort((x, y) => x.rank - y.rank);
   const mine = items.filter(i => i.p.includes(p.slug)), myNews = mine.filter(i => !i.r).slice(0, 8), myRumors = mine.filter(i => i.r).slice(0, 6);
   const s = p.series || [], max = Math.max(1, ...s.map(x => x[1])), peak = s.find(x => x[1] === max);
   const yrs = p.died ? `${p.born.slice(0, 4)}–${p.died.slice(0, 4)}` : null;
@@ -190,7 +192,7 @@ for (const p of P) {
   tl.push({ y: p.born.slice(0, 4), t: "Born", n: [niceDate(p.born), p.place].filter(Boolean).join(" · ") });
   tl.sort((a, b) => b.y.localeCompare(a.y));
   await emit(url(p), page({
-    path: url(p), title: `${p.name} — news, rumors, timeline and search ranking | CelebsMap`,
+    path: url(p), img: p.photo?.src, title: `${p.name} — news, rumors, timeline and search ranking | CelebsMap`,
     desc: `${p.name}: ${p.desc || occs.join(", ")}. Latest news, rumors with sources, career timeline${p.stale ? "" : `, and search rank #${p.rank}`}.`,
     ld: { "@context": "https://schema.org", "@type": "Person", name: p.name, description: p.desc || undefined, birthDate: p.born, deathDate: p.died || undefined, birthPlace: p.place || undefined, jobTitle: occs[0], sameAs: [`https://www.wikidata.org/wiki/${p.id}`, `https://en.wikipedia.org/wiki/${p.wiki}`] },
     body: `
@@ -220,7 +222,8 @@ ${s.length > 2 ? `<section><div class="shead"><h2>Attention over the last 12 mon
 ${p.works.length ? `<div><h2>Known for</h2><div class="tags">${p.works.map(w => `<span>${esc(w)}</span>`).join("")}</div></div>` : ""}
 </div>
 <aside><h2>Timeline</h2><ol class="tl">${tl.map(t => `<li${t.hot ? ' class="hot"' : ""}><b>${t.y}</b><span>${esc(t.t)}</span><small>${esc(t.n)}</small></li>`).join("")}</ol></aside>
-</section>`
+</section>
+${related.length ? `<section><div class="shead"><h2>People also looked up</h2><a class="more" href="/${CAT[p.cat].path}/">All ${CAT[p.cat].label.toLowerCase()} →</a></div><div class="pgrid">${related.map(card).join("")}</div></section>` : ""}`
   }));
 }
 
