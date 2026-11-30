@@ -1,8 +1,18 @@
 {
- "at": "2026-11-30T11:56:19.901Z",
+ "at": "2026-11-30T13:32:50.212Z",
  "checked": [
   {
    "name": "Huw Edwards",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Future Project",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Hunger Games",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -12,12 +22,37 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Calls Out",
+   "name": "Huw Edwards Doc",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Hunger Games",
+   "name": "Edwards Doc",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Could Be",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Jogja-Netpac Asian Film",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Jogja-Netpac Asian",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Asian Film",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Hay Festival",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -52,7 +87,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Future Project",
+   "name": "Calls Out",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -132,6 +167,11 @@
    "note": "Music"
   },
   {
+   "name": "Tom Hardy",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Freddie Jackson",
    "added": true,
    "note": "Music"
@@ -182,12 +222,32 @@
    "note": "Film"
   },
   {
+   "name": "Andrew Scott (actor)",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Pedro Pascal",
    "added": true,
    "note": "Film"
   },
   {
+   "name": "Mariah Carey",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Elizabeth Debicki",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "John Wayne",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "James Norton (actor)",
    "added": true,
    "note": "Film"
   },
@@ -210,6 +270,16 @@
    "name": "Gordon Ramsay",
    "added": true,
    "note": "Media"
+  },
+  {
+   "name": "Raphinha",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Elizabeth Banks",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Carrie Coon",
@@ -237,9 +307,34 @@
    "note": "Film"
   },
   {
+   "name": "Mike McCarthy",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "John Stamos",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Christine Baranski",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Eric Winter",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Bob Mortimer",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Carly Rae Jepsen",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Kelly Osbourne",
@@ -262,6 +357,16 @@
    "note": "Sport"
   },
   {
+   "name": "Carnie Wilson",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Scott Satterfield",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Stretch (rapper)",
    "added": true,
    "note": "Music"
@@ -270,6 +375,11 @@
    "name": "P. J. Gallagher (comedian)",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Adéla",
+   "added": true,
+   "note": "Music"
   }
  ]
 }
