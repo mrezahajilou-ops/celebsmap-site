@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 Sitemap: https://celebsmap.com/sitemap.xml
+Sitemap: https://celebsmap.com/news-sitemap.xml
