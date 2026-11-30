@@ -183,3 +183,4 @@ figcaption{font-size:12px;color:var(--dim);margin-top:8px}figcaption a{color:var
 .sharewrap{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start}.sharewrap canvas{width:min(100%,400px);height:auto;border-radius:12px;border:1px solid var(--line2)}.sharewrap>div{flex:1 1 300px;min-width:0}
 #cap{height:auto;padding:12px;line-height:1.5;resize:vertical;display:block;margin-bottom:8px}
 @media (max-width:640px){.cmp{grid-template-columns:1fr}}
+.plinks{margin:0}.plinks .more{margin-top:0}
