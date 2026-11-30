@@ -176,7 +176,7 @@ figcaption{font-size:12px;color:var(--dim);margin-top:8px}figcaption a{color:var
 .cmpick input,#cap{height:48px;background:var(--panel);border:1px solid var(--line2);border-radius:8px;color:var(--text);font:inherit;padding:0 12px;width:100%}.cmpick span{font-family:var(--head);font-weight:700;color:var(--dim);padding-bottom:12px}
 .cmp{display:grid;grid-template-columns:1fr 1fr;gap:20px}.cmp .empty{grid-column:1/-1}
 .cmcol{background:var(--panel);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:12px;min-width:0}
-.cmcol .face{width:100%;aspect-ratio:4/3;border-radius:10px}.cmcol .face.mono{padding:14px;font-size:72px}
+.cmcol .face{width:100%;aspect-ratio:16/10;max-height:300px;border-radius:10px}.cmcol .face.mono{padding:14px;font-size:72px}
 .cmcol h2{font-size:28px;margin:0}.cmcol h2 a:hover{color:var(--hot2)}
 .cmrow{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line)}.cmrow span{color:var(--dim);font-size:13px}.cmrow b{font-family:var(--head);text-align:right}.cmrow.win b{color:var(--gold)}
 .cmbars{display:flex;align-items:flex-end;gap:4px;height:90px;padding-top:8px;border-top:1px solid var(--line)}.cmbars i{flex:1;background:var(--line2);border-radius:3px 3px 0 0;display:block;min-height:2px}

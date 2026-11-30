@@ -11,7 +11,7 @@ const news = JSON.parse(await readFile("data/news.json", "utf8").catch(() => '{"
 const whyData = JSON.parse(await readFile("data/why.json", "utf8").catch(() => "{}"));
 const hall = JSON.parse(await readFile("data/hall.json", "utf8").catch(() => "{}"));
 // Percentages against a near-zero base are noise, not news: drop them.
-for (const p of people.people) { if (!(p.prev >= 20000)) p.trend = null; else if (p.trend > 999) p.trend = 999; if (!(p.views >= 30000)) p.spike = null; else if (p.spike > 99) p.spike = 99; }
+for (const p of people.people) { if (!(p.prev >= 20000)) p.trend = null; else if (p.trend > 999) p.trend = 999; if (!(p.views >= 30000)) p.spike = null; else if (p.spike >= 10) p.spike = Math.round(p.spike); }
 for (const p of people.people) p.occ = (p.occ || []).filter((o, i, a) => !a.some((q, j) => j !== i && q !== o && new RegExp(`(^|[^a-z])${o.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^a-z]|$)`, "i").test(q)));
 const P = people.people, current = P.filter(p => !p.stale), bySlug = Object.fromEntries(P.map(p => [p.slug, p]));
 if (!current.length) { console.log("no people data yet, nothing to build"); process.exit(0); }
@@ -295,10 +295,11 @@ for (const snap of days) {
   const top10 = snap.top.slice(0, 10).filter(e => bySlug[e.slug]);
   await simple(`/trending/${D}/`, `Most searched celebrities on ${niceDate(D)}`, `The 30 celebrities people looked up most on ${niceDate(D)}, with the headline behind each spike.`, `Most searched celebrities · ${niceDate(D)}`,
     `Ranked by English Wikipedia page views for that day. The first ten each have a short explainer.`,
-    `<div class="cols2">${snap.top.map((e, i) => snapRow(e, i, `<span class="val">${num(e.day)}</span><span class="trend up">${e.spike >= 1.2 && e.views >= 30000 ? "×" + Math.min(99, e.spike) : ""}</span>`)).join("")}</div>
+    `<div class="cols2">${snap.top.map((e, i) => snapRow(e, i, `<span class="val">${num(e.day)}</span><span class="trend up">${e.spike >= 1.2 && e.views >= 30000 ? "×" + (e.spike >= 10 ? Math.round(e.spike) : e.spike) : ""}</span>`)).join("")}</div>
 <h2 style="margin-top:40px">Explainers</h2><ul class="nlist">${top10.map(e => `<li class="nrow"><a class="nt" href="${whyUrl(e, D)}">Why was ${esc(e.name)} trending?</a><span class="meta">${big(e.day)} searches</span></li>`).join("")}</ul><p class="hint" style="margin-top:20px"><a href="/archive/">All days, weeks and months →</a></p>`);
   for (const [i, e] of top10.entries()) {
-    const p = bySlug[e.slug], w = e.why || [], sp = e.views >= 30000 && e.spike >= 1.5 ? Math.min(99, e.spike >= 10 ? Math.round(e.spike) : e.spike) : null;
+    const p = bySlug[e.slug], w = e.why || [], sp = e.views >= 30000 && e.spike >= 1.5 ? (e.spike >= 10 ? Math.round(e.spike) : e.spike) : null;
+    const q = w.filter(h => !/surger|health|weight|pounds|diagnos|cancer|rehab|overdose|pregnan|illness|hospital|abuse|assault|arrest|lawsuit|\bsued?\b|charged|trial|suicide|net worth/i.test(h.t)).slice(0, 2);
     const diedThen = p.died && p.died.length === 10 && Math.abs(Date.parse(D) - Date.parse(p.died)) < 8 * 864e5;
     const age = p.died && p.born.length === 10 && p.died.length === 10 ? Math.floor((Date.parse(p.died) - Date.parse(p.born)) / (365.25 * 864e5)) : null;
     const occs = p.occ.length ? p.occ : [{ Film: "film and television figure", Music: "music figure", Sport: "sports figure", Media: "media figure" }[p.cat]];
@@ -307,7 +308,7 @@ for (const snap of days) {
     const paras = [
       `${p.name} was the ${i === 0 ? "" : ord(i + 1) + " "}most searched celebrity on ${niceDate(D)}. The English Wikipedia article about ${p.name} was opened ${big(e.day)} times that day${sp ? `, about ${sp} times ${p.name}'s daily average for ${monthName(people.month)}` : ""}.`,
       diedThen ? `${p.name} died on ${niceDate(p.died)}${age ? ` at the age of ${age}` : ""}, and the searches followed the news.` : "",
-      w.length ? `The coverage behind the spike: ${esc(w[0].s)} ran the headline “${w[0].t}”${w[1] ? `, and ${w[1].s} reported “${w[1].t}”` : ""}.${w.length > 2 ? ` ${w.length} outlets are linked below.` : ""}` : "No single headline explains the jump yet. This page fills in as outlets report.",
+      q.length ? `The coverage behind the spike: ${q[0].s} ran the headline “${q[0].t}”${q[1] ? `, and ${q[1].s} reported “${q[1].t}”` : ""}.${w.length > 2 ? ` ${w.length} outlets are linked below.` : ""}` : w.length ? `The news coverage behind the spike is linked below (${w.length} ${w.length === 1 ? "outlet" : "outlets"}).` : "No single headline explains the jump yet. This page fills in as outlets report.",
       `${p.name} ${p.died ? "was" : "is"} ${/^[aeiou]/i.test(occs[0]) ? "an" : "a"} ${list(occs)}${p.place ? ` from ${p.place}` : ""}${p.groups ? `, ${p.died ? "and was" : "and"} a member of ${list(p.groups)}` : ""}${p.works.length ? `, best known for ${list(p.works.slice(0, 3))}` : ""}.`,
       also.length ? `Searches also rose the same day for ${list(also.map(o => o.name))}.` : "",
       p.views ? `For scale, the same article was opened ${big(p.views)} times in the whole of ${monthName(people.month)}.` : ""
@@ -351,7 +352,7 @@ await simple("/compare/", "Compare two celebrities", "Put two celebrities side b
   `<div class="cmpick"><label>First<input id="ca" list="cnames" placeholder="Type a name" autocomplete="off"></label><span aria-hidden="true">vs</span><label>Second<input id="cb" list="cnames" placeholder="Type a name" autocomplete="off"></label><datalist id="cnames"></datalist></div>
 <div id="cmp" class="cmp" data-month="${monthName(people.month)}"><p class="empty">Loading…</p></div><script src="/assets/compare.js?v=${VER}" defer></script>`);
 const shareTop = (days.length ? days[days.length - 1].top : []).slice(0, 5);
-await writeFile("data/share.json", JSON.stringify({ day: people.day, label: people.day ? niceDate(people.day) : "", top: shareTop.map(e => ({ name: e.name, day: e.day, spike: e.views >= 30000 && e.spike >= 1.5 ? Math.min(99, Math.round(e.spike)) : 0, years: bySlug[e.slug]?.died ? `${bySlug[e.slug].born.slice(0, 4)}–${bySlug[e.slug].died.slice(0, 4)}` : "" })) }));
+await writeFile("data/share.json", JSON.stringify({ day: people.day, label: people.day ? niceDate(people.day) : "", top: shareTop.map(e => ({ name: e.name, day: e.day, spike: e.views >= 30000 && e.spike >= 1.5 ? Math.round(e.spike) : 0, years: bySlug[e.slug]?.died ? `${bySlug[e.slug].born.slice(0, 4)}–${bySlug[e.slug].died.slice(0, 4)}` : "" })) }));
 await simple("/share/", "Daily share card", "A ready-made image and caption of today's most searched celebrities.", "Daily share card", "Today's top five as an image for Instagram or X, with a caption. Text only, so it is free to post anywhere.",
   `<div class="sharewrap"><canvas id="card" width="1080" height="1350" role="img" aria-label="Today's five most searched celebrities"></canvas><div><button type="button" class="morebtn" id="dl">Download image</button><h2 style="margin-top:28px">Caption</h2><textarea id="cap" rows="9" readonly></textarea><button type="button" class="morebtn" id="cp">Copy caption</button></div></div><script src="/assets/share.js?v=${VER}" defer></script>`, { noindex: true });
 
