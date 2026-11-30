@@ -191,3 +191,6 @@ figcaption{font-size:12px;color:var(--dim);margin-top:8px}figcaption a{color:var
 .facts dd a{color:inherit;text-decoration:underline;text-decoration-color:var(--dim);text-underline-offset:3px}.crow a{color:inherit;text-decoration:none}.crow a:hover{text-decoration:underline}
 .top nav{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;min-width:0;scrollbar-width:none}.top nav::-webkit-scrollbar{display:none}
 @media (max-width:640px){.top nav{flex:1 1 100%;margin:0 -16px;padding:0 16px}}
+.credits{list-style:none;margin:0 0 8px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}.credits li{background:var(--panel);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;min-width:0}.credits b{font-weight:600;overflow-wrap:anywhere}.credits small{color:var(--dim)}
+.facts dd small{color:var(--dim);font-weight:500}
+@media (max-width:640px){.phero{gap:22px}.phero figure{max-width:none;flex-basis:100%}.face.hero{aspect-ratio:5/4}.face.hero img{object-position:50% 20%}.face.hero.mono{aspect-ratio:5/3;font-size:96px}}

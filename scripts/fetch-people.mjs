@@ -24,7 +24,9 @@ const stillInNews = new Set(newsItems.filter(i => Date.now() - new Date(i.d) < 4
 const keep = old.people.filter(p => stillInNews.has(p.slug)).map(p => p.wiki.replace(/_/g, " "));
 const extraTitles = [...new Set([...headlineNames(newsItems), ...keep])];
 console.log("names seen in recent headlines, to check:", extraTitles.length, extraTitles.slice(0, 12).join(", "));
-const data = await collectPeople(getJson, { limit: 300, extraTitles, days: 10, extraLimit: 600, backfill: 150, known: new Set(old.people.map(p => p.wiki)), log: console.log });
+// The 150 earlier people whose data is oldest get refreshed too, so no profile goes out of date.
+const refresh = old.people.filter(p => p.stale).sort((a, b) => String(a.seen || "").localeCompare(String(b.seen || ""))).slice(0, 150).map(p => p.wiki);
+const data = await collectPeople(getJson, { refresh, limit: 300, extraTitles, days: 10, extraLimit: 600, backfill: 150, known: new Set(old.people.map(p => p.wiki)), log: console.log });
 if (data.people.length < 80) { console.log("too few people, keeping the previous file"); process.exit(0); }
 
 // Copy each accepted photo (640 px wide) into img/. A failed download simply leaves the designed initials card.
@@ -85,6 +87,11 @@ console.log("wide preview photos:", data.people.filter(p => p.photo?.srcOg).leng
 console.log("large tile photos:", data.people.filter(p => p.photo?.srcL).length);
 console.log(`photos: ${got} downloaded, ${kept} unchanged, ${failed} failed`);
 
+// Split off the refreshed earlier people before the day and month snapshots are taken: they are not part of today's lists.
+const seen = data.updated.slice(0, 10), tried = new Set(refresh);
+const refreshed = data.people.filter(p => p._r).map(p => { delete p._r; return { ...p, stale: true, rank: null, trend: null, day: null, spike: null, seen }; });
+data.people = data.people.filter(p => !p._r);
+for (const p of data.people) p.seen = seen;
 // People who dropped out of this month's list keep their page (marked stale) so links never break.
 await writeFile("data/from-news.json", JSON.stringify({ at: data.updated, checked: data.fromNews }, null, 1) + "\n");
 console.log("added from headlines:", data.fromNews.filter(x => x.added).map(x => x.name).join(", ") || "none");
@@ -98,8 +105,8 @@ if (data.day) {
 }
 await mkdir("data/months", { recursive: true });
 await writeFile(`data/months/${data.month}.json`, JSON.stringify({ month: data.month, top: data.people.slice(0, 100).map(p => ({ slug: p.slug, name: p.name, cat: p.cat, views: p.views, trend: p.trend, died: p.died || null })) }) + "\n");
-const now = new Set(data.people.map(p => p.slug));
-const stale = old.people.filter(p => !now.has(p.slug)).map(p => ({ ...p, stale: true, rank: null, trend: null })).slice(0, 4000);
+const now = new Set([...data.people, ...refreshed].map(p => p.slug));
+const stale = [...refreshed, ...old.people.filter(p => !now.has(p.slug)).map(p => ({ ...p, stale: true, rank: null, trend: null, day: null, spike: null, seen: tried.has(p.wiki) ? seen : p.seen || null }))].slice(0, 6000);
 data.people.push(...stale);
 await writeFile("data/people.json", JSON.stringify(data) + "\n");
-console.log("wrote data/people.json:", now.size, "current +", stale.length, "earlier");
+console.log("wrote data/people.json:", data.people.length - stale.length, "current +", stale.length, "earlier");

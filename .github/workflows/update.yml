@@ -37,6 +37,11 @@ jobs:
         run: node scripts/fetch-why.mjs 40
         continue-on-error: true
         timeout-minutes: 8
+      - name: Film, TV and music credits (a time-boxed batch per refresh)
+        if: steps.due.outputs.people == 'true'
+        run: node scripts/fetch-works.mjs 6
+        continue-on-error: true
+        timeout-minutes: 9
       - name: Why people are trending - top names
         if: steps.due.outputs.people != 'true'
         run: node scripts/fetch-why.mjs 15

@@ -34,6 +34,12 @@ for (const p of P) {
   }
 }
 const byId = Object.fromEntries(P.map(p => [p.id, p]));
+// Film, TV and music credits (data/works.json), merged with the "notable work" list from Wikidata.
+const worksData = JSON.parse(await readFile("data/works.json", "utf8").catch(() => "{}"));
+for (const p of P) { p.credits = (worksData[p.id]?.w || []).filter(w => w[0]); p.works = [...new Set([...(p.works || []), ...p.credits.map(w => w[0])])].slice(0, 8); }
+const groupMap = {}, teamMap = {}, mdMap = {};
+for (const p of P) { for (const g of p.groups || []) (groupMap[g] ||= []).push(p); if (p.team && !p.died) (teamMap[p.team[0]] ||= []).push(p); if (p.born.length === 10) (mdMap[p.born.slice(5)] ||= []).push(p); }
+const money = (v) => v >= 1e9 ? `$${(v / 1e9).toFixed(v >= 1e10 ? 0 : 1).replace(/\.0$/, "")} billion` : `$${Math.round(v / 1e6)} million`;
 const countryAll = {}; for (const p of P) if (p.country) (countryAll[p.country] ||= []).push(p);
 const countryPages = new Set(Object.keys(countryAll).filter(c => countryAll[c].length >= 6));
 const slugOf = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -224,8 +230,21 @@ for (const p of P) {
   const curSp = (p.spouse || []).filter(x => !x.to && !p.died), exSp = (p.spouse || []).filter(x => x.to || p.died), partner = p.died ? [] : (p.partner || []);
   const span = (x) => x.from || x.to ? ` (${[x.from || "", x.to || ""].join(x.to ? "–" : "").replace(/^–/, "until ")}${x.to ? "" : ""})` : "";
   const since = (x) => x.from ? ` since ${x.from}` : "";
+  // Next birthday, for the living.
+  let nextB = "";
+  if (!p.died && age != null) { const y = +todayISO.slice(0, 4), md = p.born.slice(5), d = (md >= todayISO.slice(5) ? y : y + 1) + "-" + (md === "02-29" ? "02-28" : md), k = Math.round((Date.parse(d) - Date.parse(todayISO)) / 864e5); nextB = k === 0 ? ` Today is ${esc(p.name)}'s birthday.` : ` ${esc(p.name)} turns ${age + 1} on ${niceDate(d)}, in ${k} day${k === 1 ? "" : "s"}.`; }
+  const cr = p.credits, crText = (w) => `${esc(w[0])}${w[1] ? ` (${w[1]})` : ""}`;
+  const rel = [];
+  const addRel = (q, label) => { if (q && q.slug !== p.slug && !rel.some(r => r[0].slug === q.slug)) rel.push([q, label]); };
+  for (const x of curSp) addRel(byId[x.id], "Married to"); for (const x of partner) addRel(byId[x.id], "Partner"); for (const x of exSp) addRel(byId[x.id], "Formerly married");
+  for (const g of p.groups || []) for (const q of (groupMap[g] || []).slice().sort((a, b) => (b.views || 0) - (a.views || 0)).slice(0, 6)) addRel(q, g);
+  if (p.team && !p.died) for (const q of (teamMap[p.team[0]] || []).slice().sort((a, b) => (b.views || 0) - (a.views || 0)).slice(0, 6)) addRel(q, `Teammate · ${p.team[0]}`);
+  const twins = p.born.length === 10 ? (mdMap[p.born.slice(5)] || []).filter(q => q.slug !== p.slug).sort((a, b) => (b.views || 0) - (a.views || 0)).slice(0, 6) : [];
+  const rcard = (q, label) => `<a class="pcard" href="${url(q)}">${face(q, "md")}<b>${esc(q.name)}</b><small>${esc(label)}</small></a>`;
   const qa = [
-    age != null ? [p.died ? `How old was ${p.name}?` : `How old is ${p.name}?`, p.died ? `${esc(p.name)} died on ${niceDate(p.died)} at the age of ${age}. ${esc(p.name)} was born on ${niceDate(p.born)}${p.place ? ` in ${esc(p.place)}` : ""}.` : `${esc(p.name)} is ${age} years old, born on ${niceDate(p.born)}${p.place ? ` in ${esc(p.place)}` : ""}.`] : null,
+    age != null ? [p.died ? `How old was ${p.name}?` : `How old is ${p.name}?`, p.died ? `${esc(p.name)} died on ${niceDate(p.died)} at the age of ${age}. ${esc(p.name)} was born on ${niceDate(p.born)}${p.place ? ` in ${esc(p.place)}` : ""}.` : `${esc(p.name)} is ${age} years old, born on ${niceDate(p.born)}${p.place ? ` in ${esc(p.place)}` : ""}.${nextB}`] : null,
+    cr.length >= 2 ? [`What is ${p.name} known for?`, `The most widely covered ${p.cat === "Music" ? "releases" : "credits"} on record for ${esc(p.name)} are ${cr.slice(0, 5).map(crText).join(", ")}.`] : null,
+    p.worth ? [`What is ${p.name}'s net worth?`, `Wikidata records an estimated net worth of ${money(p.worth.v)} for ${esc(p.name)}${p.worth.y ? ` (${p.worth.y})` : ""}. Estimates like this differ from source to source.`] : null,
     p.height ? [`How tall ${p.died ? "was" : "is"} ${p.name}?`, `${esc(p.name)} ${p.died ? "was" : "is"} ${tall(p.height)} tall, according to Wikidata.`] : null,
     curSp.length || partner.length || exSp.length ? [p.died ? `Who was ${p.name} married to?` : `Is ${p.name} married?`, [curSp.length ? `${esc(p.name)} is married to ${curSp.map(x => person(x) + since(x)).join(" and ")}.` : "", partner.length ? `${esc(p.name)}'s partner is ${partner.map(person).join(" and ")}.` : "", exSp.length ? `${curSp.length || partner.length ? "Earlier marriages" : p.died ? `${esc(p.name)} was married to` : `${esc(p.name)} was previously married to`}${curSp.length || partner.length ? ": " : " "}${exSp.map(x => person(x) + span(x)).join(", ")}.` : "", "Source: Wikidata."].filter(Boolean).join(" ")] : null,
     p.kids ? [`How many children ${p.died ? "did" : "does"} ${p.name} have?`, `Wikidata records ${p.kids} ${p.kids === 1 ? "child" : "children"} for ${esc(p.name)}.`] : null,
@@ -251,6 +270,8 @@ for (const p of P) {
   const tl = [];
   if (peak && !p.stale) tl.push({ y: peak[0].slice(0, 4), t: `Peak search month: ${monthName(peak[0])}`, n: `${num(max)} page views`, hot: true });
   const seenA = new Set(); for (const a of p.awards) { if (!a.y || seenA.has(a.y + a.t)) continue; seenA.add(a.y + a.t); tl.push({ y: a.y, t: a.t, n: "Award" }); }
+  for (const w of cr.filter(w => w[1]).slice(0, 8)) tl.push({ y: w[1], t: w[0], n: w[2] || "Credit" });
+  for (const x of p.spouse || []) if (x.from) tl.push({ y: x.from, t: `Married ${x.name}`, n: x.to ? `until ${x.to}` : "Marriage" });
   if (p.died) tl.push({ y: p.died.slice(0, 4), t: "Died", n: niceDate(p.died), hot: true });
   tl.push({ y: p.born.slice(0, 4), t: "Born", n: [niceDate(p.born), p.place].filter(Boolean).join(" · ") });
   tl.sort((a, b) => b.y.localeCompare(a.y));
@@ -267,7 +288,7 @@ for (const p of P) {
 <div class="badges">${p.rank ? `<span class="badge${p.rank === 1 && !p.died ? " hot" : ""}">#${p.rank} most searched · ${monthName(people.month)}</span>` : ""}${p.spike >= 2 ? `<span class="badge">In the news · ×${p.spike} a normal day</span>` : ""}<span class="badge">${CAT[p.cat].label}</span></div>
 <h1>${esc(p.name)}${yrs ? ` <small>${yrs}</small>` : ""}</h1>
 <p class="tag">${esc(p.desc ? p.desc[0].toUpperCase() + p.desc.slice(1) : occs.join(", "))}</p>
-<dl class="facts">${age != null ? `<div><dt>${p.died ? "Died aged" : "Age"}</dt><dd>${age}</dd></div>` : ""}<div><dt>Born</dt><dd>${p.born.length === 10 ? `<a href="/birthdays/${MONTHS[+p.born.slice(5, 7) - 1].toLowerCase()}/">${niceDate(p.born)}</a>` : niceDate(p.born)}</dd></div>${p.died ? `<div><dt>Died</dt><dd>${niceDate(p.died)}</dd></div>` : ""}${p.place ? `<div><dt>From</dt><dd>${esc(p.place)}</dd></div>` : ""}${p.country ? `<div><dt>Country</dt><dd>${countryPages.has(p.country) ? `<a href="/from/${slugOf(p.country)}/">${esc(p.country)}</a>` : esc(p.country)}</dd></div>` : ""}${p.height ? `<div><dt>Height</dt><dd>${tall(p.height)}</dd></div>` : ""}${curSp.length ? `<div><dt>Married to</dt><dd>${curSp.map(person).join(" · ")}</dd></div>` : partner.length ? `<div><dt>Partner</dt><dd>${partner.map(person).join(" · ")}</dd></div>` : ""}${p.kids ? `<div><dt>Children</dt><dd>${p.kids}</dd></div>` : ""}${sign ? `<div><dt>Zodiac sign</dt><dd>${sign}</dd></div>` : ""}<div><dt>Known as</dt><dd>${esc(occs.slice(0, 2).join(" · "))}</dd></div>${p.since ? `<div><dt>Active since</dt><dd>${p.since}</dd></div>` : ""}${p.team ? `<div><dt>Team</dt><dd>${esc(p.team[0])}</dd></div>` : ""}${p.pos ? `<div><dt>Position</dt><dd>${esc(p.pos[0])}</dd></div>` : ""}${p.groups ? `<div><dt>Member of</dt><dd>${esc(p.groups.join(" · "))}</dd></div>` : ""}${p.genres ? `<div><dt>Genre</dt><dd>${esc(p.genres.slice(0, 2).join(" · "))}</dd></div>` : ""}${p.awardsN ? `<div><dt>Awards on record</dt><dd>${p.awardsN}</dd></div>` : ""}</dl>
+<dl class="facts">${age != null ? `<div><dt>${p.died ? "Died aged" : "Age"}</dt><dd>${age}</dd></div>` : ""}<div><dt>Born</dt><dd>${p.born.length === 10 ? `<a href="/birthdays/${MONTHS[+p.born.slice(5, 7) - 1].toLowerCase()}/">${niceDate(p.born)}</a>` : niceDate(p.born)}</dd></div>${p.died ? `<div><dt>Died</dt><dd>${niceDate(p.died)}</dd></div>` : ""}${p.place ? `<div><dt>From</dt><dd>${esc(p.place)}</dd></div>` : ""}${p.country ? `<div><dt>Country</dt><dd>${countryPages.has(p.country) ? `<a href="/from/${slugOf(p.country)}/">${esc(p.country)}</a>` : esc(p.country)}</dd></div>` : ""}${p.height ? `<div><dt>Height</dt><dd>${tall(p.height)}</dd></div>` : ""}${curSp.length ? `<div><dt>Married to</dt><dd>${curSp.map(person).join(" · ")}</dd></div>` : partner.length ? `<div><dt>Partner</dt><dd>${partner.map(person).join(" · ")}</dd></div>` : ""}${p.kids ? `<div><dt>Children</dt><dd>${p.kids}</dd></div>` : ""}${p.worth ? `<div><dt>Net worth (est.)</dt><dd>${money(p.worth.v)}${p.worth.y ? ` <small>${p.worth.y}</small>` : ""}</dd></div>` : ""}${sign ? `<div><dt>Zodiac sign</dt><dd>${sign}</dd></div>` : ""}<div><dt>Known as</dt><dd>${esc(occs.slice(0, 2).join(" · "))}</dd></div>${p.since ? `<div><dt>Active since</dt><dd>${p.since}</dd></div>` : ""}${p.team ? `<div><dt>Team</dt><dd>${esc(p.team[0])}</dd></div>` : ""}${p.pos ? `<div><dt>Position</dt><dd>${esc(p.pos[0])}</dd></div>` : ""}${p.groups ? `<div><dt>Member of</dt><dd>${esc(p.groups.join(" · "))}</dd></div>` : ""}${p.genres ? `<div><dt>Genre</dt><dd>${esc(p.genres.slice(0, 2).join(" · "))}</dd></div>` : ""}${p.awardsN ? `<div><dt>Awards on record</dt><dd>${p.awardsN}</dd></div>` : ""}</dl>
 <div class="rate" data-id="${p.id}"><div class="score"><b data-avg>–</b><small data-n>No ratings yet</small></div><div class="stars" role="group" aria-label="Rate ${esc(p.name)}">${[1, 2, 3, 4, 5].map(n => `<button type="button" data-star="${n}" aria-label="Rate ${n} out of 5"><svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg></button>`).join("")}</div><small data-msg>Tap a star to vote</small></div>
 <p class="plinks">${links.map(l => `<a class="plink" href="${esc(l[1])}" target="_blank" rel="noopener nofollow">${l[0]}</a>`).join("")}<a class="more" href="/compare/?a=${p.slug}">Compare ${esc(p.name)} with another star →</a></p>
 </div>
@@ -285,10 +306,12 @@ ${s.length > 2 ? `<section><div class="shead"><h2>Attention over the last 12 mon
 ${qa.length ? `<div class="qa"><h2>Quick answers about ${esc(p.name)}</h2>${qa.map(([q, a]) => `<h3>${esc(q)}</h3><p>${a}</p>`).join("")}</div>` : ""}
 <div data-live-person="${p.slug}" data-name="${esc(p.name)}"><h2>Latest news</h2>${myNews.length ? `<ul class="nlist">${myNews.map(newsRow).join("")}</ul>` : `<p class="empty">No headlines about ${esc(p.name)} in the last three weeks.</p>`}</div>
 <div data-live-prumors><h2>Rumors and reports</h2>${myRumors.length ? `<div class="rgrid one">${myRumors.map(rumorCard).join("")}</div>` : `<p class="empty">Nothing on the radar for ${esc(p.name)} right now.</p>`}</div>
-${p.works.length ? `<div><h2>Known for</h2><div class="tags">${p.works.map(w => `<span>${esc(w)}</span>`).join("")}</div></div>` : ""}
+${cr.length ? `<div><h2>${p.cat === "Music" ? "Best-known releases" : "Best-known credits"}</h2><ul class="credits">${cr.map(w => `<li><b>${esc(w[0])}</b><small>${[w[2], w[1]].filter(Boolean).join(" · ")}</small></li>`).join("")}</ul><p class="hint">From Wikidata, ordered by how widely each title is covered.</p></div>` : p.works.length ? `<div><h2>Known for</h2><div class="tags">${p.works.map(w => `<span>${esc(w)}</span>`).join("")}</div></div>` : ""}
 </div>
 <aside><h2>Timeline</h2><ol class="tl">${tl.map(t => `<li${t.hot ? ' class="hot"' : ""}><b>${t.y}</b><span>${esc(t.t)}</span><small>${esc(t.n)}</small></li>`).join("")}</ol></aside>
 </section>
+${rel.length ? `<section><div class="shead"><h2>Connected to ${esc(p.name)}</h2></div><div class="pgrid">${rel.slice(0, 12).map(r => rcard(r[0], r[1])).join("")}</div></section>` : ""}
+${twins.length ? `<section><div class="shead"><h2>Born on the same day</h2><a class="more" href="/birthdays/${MONTHS[+p.born.slice(5, 7) - 1].toLowerCase()}/#d${+p.born.slice(8)}">All ${+p.born.slice(8)} ${MONTHS[+p.born.slice(5, 7) - 1]} birthdays →</a></div><div class="pgrid">${twins.map(q => rcard(q, `born ${q.born.slice(0, 4)}${q.died ? `, died ${q.died.slice(0, 4)}` : ""}`)).join("")}</div></section>` : ""}
 ${related.length ? `<section><div class="shead"><h2>People also looked up</h2><a class="more" href="/${CAT[p.cat].path}/">All ${CAT[p.cat].label.toLowerCase()} →</a></div><div class="pgrid">${related.map(card).join("")}</div></section>` : ""}`
   }), mod);
 }
