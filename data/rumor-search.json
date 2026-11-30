@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T15:37:28.753Z",
+ "at": "2026-11-30T15:49:45.317Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,14 +19,14 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 3
+   "found": 7
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 6
+   "found": 4
   }
  ],
- "fromTrustedOutlets": 12,
+ "fromTrustedOutlets": 14,
  "fromPersonSearches": 8,
  "keptOnRadar": 11,
  "sample": [
@@ -34,9 +34,9 @@
   "Us Weekly | DWTS’ Sharna Burgess and Brian Austin Green Shut Down Split Speculation: ‘Calm Down’",
   "Complex | MGK Brings Oldest Daughter Casie to Dinner With Dakota Johnson",
   "Yahoo Sports | LaVine Bluntly Rejects Buyout Rumors, Heat Deal Fades",
-  "Yahoo Sports | Heat’s Zach LaVine Hopes Take Hit After Star’s Blunt Response to Rumors",
   "Goal.com | Al-Ahli star Ivan Toney shuts down Premier League return rumours amid Newcastle, Man Utd and Tottenham links",
-  "The Times of India | Aishwarya Sharma unfollows Neil Bhatt on social media, removes pictures together amid divorce rumours",
-  "BBC | Strictly Come Dancing 2026 celebrity contestants confirmed"
+  "Yahoo Sports | Heat’s Zach LaVine Hopes Take Hit After Star’s Blunt Response to Rumors",
+  "People.com | Lorenzo Lamas Denies Plastic Surgery Speculation, Reveals the One Procedure He’s Had Done",
+  "Yahoo Sports | NBA Fans Think Celtics Should Trade For Two-Time All-Star Amid Offensive Struggles"
  ]
 }
