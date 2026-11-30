@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T22:39:06.143Z",
+ "at": "2026-11-30T22:51:48.182Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,15 +19,15 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 11
+   "found": 10
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 3
+   "found": 4
   }
  ],
  "fromTrustedOutlets": 24,
- "fromPersonSearches": 24,
+ "fromPersonSearches": 25,
  "keptOnRadar": 33,
  "sample": [
   "Yahoo Sports | Brewers reportedly in talks with right-hander Nick Pivetta",
