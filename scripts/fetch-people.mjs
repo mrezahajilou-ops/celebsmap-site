@@ -24,7 +24,7 @@ const stillInNews = new Set(newsItems.filter(i => Date.now() - new Date(i.d) < 4
 const keep = old.people.filter(p => stillInNews.has(p.slug)).map(p => p.wiki.replace(/_/g, " "));
 const extraTitles = [...new Set([...headlineNames(newsItems), ...keep])];
 console.log("names seen in recent headlines, to check:", extraTitles.length, extraTitles.slice(0, 12).join(", "));
-const data = await collectPeople(getJson, { limit: 300, extraTitles, days: 10, extraLimit: 600, log: console.log });
+const data = await collectPeople(getJson, { limit: 300, extraTitles, days: 10, extraLimit: 600, backfill: 150, known: new Set(old.people.map(p => p.wiki)), log: console.log });
 if (data.people.length < 80) { console.log("too few people, keeping the previous file"); process.exit(0); }
 
 // Copy each accepted photo (640 px wide) into img/. A failed download simply leaves the designed initials card.
@@ -64,6 +64,24 @@ if (big.length) {
     }
   } catch (e) { console.log("large photos skipped:", String(e).slice(0, 60)); }
 }
+// Wide copies (1200 px) for link previews and Google Discover, for the people most in the news.
+await mkdir("img/og", { recursive: true });
+const wide = data.people.filter(p => p.day && p.photo?.src && p.photo.fullW >= 1200).sort((x, y) => y.day - x.day).slice(0, 40);
+for (let k = 0; k < wide.length; k += 20) {
+  const part = wide.slice(k, k + 20);
+  try {
+    const d = await getJson(`https://commons.wikimedia.org/w/api.php?format=json&action=query&prop=imageinfo&iiprop=url%7Csize&iiurlwidth=1200&titles=${part.map(p => encodeURIComponent("File:" + p.photo.file)).join("%7C")}`);
+    const norm = {}; for (const n of d.query?.normalized || []) norm[n.from] = n.to;
+    const pages = {}; for (const pg of Object.values(d.query?.pages || {})) pages[pg.title] = pg;
+    for (const p of part) {
+      const t = "File:" + p.photo.file, ii = (pages[norm[t] || t] || pages[t.replace(/_/g, " ")])?.imageinfo?.[0]; if (!ii?.thumburl) continue;
+      const srcOg = `/img/og/${p.slug}.${extOf(ii.thumburl)}`, prev = oldBySlug[p.slug]?.photo;
+      try { if (!(prev?.file === p.photo.file && prev.srcOg === srcOg && await exists("." + srcOg))) await save(ii.thumburl, srcOg); p.photo.srcOg = srcOg; p.photo.ogW = ii.thumbwidth; p.photo.ogH = ii.thumbheight; } catch (e) {}
+    }
+  } catch (e) { console.log("wide photos skipped:", String(e).slice(0, 60)); }
+}
+for (const p of data.people) { const prev = oldBySlug[p.slug]?.photo; if (p.photo && !p.photo.srcOg && prev?.srcOg && prev.file === p.photo.file) { p.photo.srcOg = prev.srcOg; p.photo.ogW = prev.ogW; p.photo.ogH = prev.ogH; } }
+console.log("wide preview photos:", data.people.filter(p => p.photo?.srcOg).length);
 console.log("large tile photos:", data.people.filter(p => p.photo?.srcL).length);
 console.log(`photos: ${got} downloaded, ${kept} unchanged, ${failed} failed`);
 

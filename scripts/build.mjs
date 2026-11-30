@@ -15,6 +15,33 @@ for (const p of people.people) { if (!(p.prev >= 20000)) p.trend = null; else if
 for (const p of people.people) p.occ = (p.occ || []).filter((o, i, a) => !a.some((q, j) => j !== i && q !== o && new RegExp(`(^|[^a-z])${o.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^a-z]|$)`, "i").test(q)));
 const P = people.people, current = P.filter(p => !p.stale), bySlug = Object.fromEntries(P.map(p => [p.slug, p]));
 if (!current.length) { console.log("no people data yet, nothing to build"); process.exit(0); }
+// Lead with the occupation the one-line description uses ("American actor" -> film actor before baseball player).
+for (const p of P) {
+  const d = (p.desc || "").toLowerCase(), key = (o) => d.includes(o.toLowerCase()) ? 0 : d.includes(o.toLowerCase().split(" ").pop()) ? 1 : 2;
+  p.occ = p.occ.map((o, i) => [o, i]).sort((a, b) => key(a[0]) - key(b[0]) || a[1] - b[1]).map(x => x[0]).slice(0, 3);
+  // "Member of" is for bands and groups, not academies, unions or companies.
+  if (p.groups) { p.groups = p.groups.filter(g => !/academy|company|society|association|union|guild|order of|committee|federation|institute|college|foundation|council|hall of fame|party|university|church|league/i.test(g)); if (!p.groups.length) delete p.groups; }
+}
+// A death date is the one fact that must never be wrong. If a recent one comes with plenty of headlines and none of them mentions a death, do not show it until one does.
+{
+  const obit = /\b(dies|died|dead|death|obituary|tributes?|passes away|passed away|killed|funeral|mourn\w*|remember(s|ed|ing)?|rip|memorial|aged \d+)\b/i, cut = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
+  for (const p of P) if (p.died && p.died >= cut) {
+    const heads = [...(whyData[p.slug]?.items || []), ...news.items.filter(i => (i.p || []).includes(p.slug))].map(i => i.t);
+    if (heads.length >= 3 && !heads.some(h => obit.test(h))) { console.log("death date held back, no headline confirms it:", p.name, p.died); p.diedHeld = p.died; p.died = null; if (/\(\d{4}[–-]\d{4}\)/.test(p.desc || "")) p.desc = p.desc.replace(/\s*\(\d{4}[–-]\d{4}\)/, ""); }
+  }
+}
+const byId = Object.fromEntries(P.map(p => [p.id, p]));
+const countryAll = {}; for (const p of P) if (p.country) (countryAll[p.country] ||= []).push(p);
+const countryPages = new Set(Object.keys(countryAll).filter(c => countryAll[c].length >= 6));
+const slugOf = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const todayISO = new Date().toISOString().slice(0, 10);
+const ageAt = (born, at) => born.length === 10 && at && at.length === 10 ? +at.slice(0, 4) - +born.slice(0, 4) - (at.slice(5) < born.slice(5) ? 1 : 0) : null;
+const ageOf = (p) => { const a = p.died ? ageAt(p.born, p.died) : ageAt(p.born, todayISO); return a != null && a >= 0 && a <= (p.died ? 125 : 105) ? a : null; };
+const ZOD = [["Capricorn", "01-19"], ["Aquarius", "02-18"], ["Pisces", "03-20"], ["Aries", "04-19"], ["Taurus", "05-20"], ["Gemini", "06-20"], ["Cancer", "07-22"], ["Leo", "08-22"], ["Virgo", "09-22"], ["Libra", "10-22"], ["Scorpio", "11-21"], ["Sagittarius", "12-21"], ["Capricorn", "12-31"]];
+const zodiac = (p) => p.born.length === 10 ? ZOD.find(z => p.born.slice(5) <= z[1])[0] : null;
+const tall = (cm) => { const inch = Math.round(cm / 2.54); return `${(cm / 100).toFixed(2)} m (${Math.floor(inch / 12)} ft ${inch % 12} in)`; };
+const LINKS = { site: ["Official website", v => /^https?:\/\//.test(v) ? v : null], ig: ["Instagram", v => /^[\w.]+$/.test(v) ? `https://www.instagram.com/${v}/` : null], x: ["X", v => /^\w+$/.test(v) ? `https://x.com/${v}` : null], tt: ["TikTok", v => /^[\w.]+$/.test(v) ? `https://www.tiktok.com/@${v}` : null], yt: ["YouTube", v => /^[\w-]+$/.test(v) ? `https://www.youtube.com/channel/${v}` : null], imdb: ["IMDb", v => /^nm\d+$/.test(v) ? `https://www.imdb.com/name/${v}/` : null] };
+const profileLinks = (p) => Object.entries(p.links || {}).map(([k, v]) => LINKS[k] && LINKS[k][1](v) ? [LINKS[k][0], LINKS[k][1](v)] : null).filter(Boolean);
 
 // Asset version: changes whenever the scripts or styles change, so browsers never keep an old copy.
 const VER = createHash("sha1").update(await readFile("assets/app.js")).update(await readFile("assets/style.css")).update(await readFile("assets/map.js")).digest("hex").slice(0, 8);
@@ -36,7 +63,7 @@ const ext = (it, cls = "") => `<a class="${cls}" href="${esc(it.u)}" target="_bl
 const chips = (it) => (it.p || []).filter(s => bySlug[s]).slice(0, 3).map(s => `<a class="chip" href="${url(bySlug[s])}">${esc(bySlug[s].name)}</a>`).join("");
 const STATUS = { Unconfirmed: "s-un", Confirmed: "s-ok", Denied: "s-no" };
 
-function page({ path, title, desc, body, ld, noindex, img }) {
+function page({ path, title, desc, body, ld, noindex, img, imgW, imgH, type }) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -44,23 +71,24 @@ function page({ path, title, desc, body, ld, noindex, img }) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-${LIVE && !noindex ? "" : '<meta name="robots" content="noindex">\n'}<link rel="canonical" href="${SITE}${path}">
-<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="${SITE}${path}"><meta property="og:site_name" content="CelebsMap">${img ? `<meta property="og:image" content="${SITE}${img}"><meta name="twitter:card" content="summary_large_image">` : `<meta name="twitter:card" content="summary">`}
+${LIVE && !noindex ? '<meta name="robots" content="max-image-preview:large, max-snippet:-1">\n' : '<meta name="robots" content="noindex">\n'}<link rel="canonical" href="${SITE}${path}">
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="${type || "website"}"><meta property="og:url" content="${SITE}${path}"><meta property="og:site_name" content="CelebsMap">${img ? `<meta property="og:image" content="${SITE}${img}">${imgW ? `<meta property="og:image:width" content="${imgW}"><meta property="og:image:height" content="${imgH}">` : ""}<meta name="twitter:card" content="summary_large_image">` : `<meta name="twitter:card" content="summary">`}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="CelebsMap: why they are trending" href="/feed.xml">
 <link rel="stylesheet" href="/vendor/fonts.css">
 <link rel="stylesheet" href="/assets/style.css?v=${VER}">
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>\n` : ""}</head>
 <body>
 <header class="top"><div class="wrap bar">
 <a class="logo" href="/">CELEBS<span>MAP</span></a>
-<nav><a href="/trending/">Trending</a><a href="/news/">News</a><a href="/rumors/">Rumor Radar</a><a href="/rankings/">Rankings</a><a href="/map/">Map</a><a href="/star-of-the-month/">Star of the Month</a></nav>
+<nav><a href="/trending/">Trending</a><a href="/news/">News</a><a href="/rumors/">Rumor Radar</a><a href="/rankings/">Rankings</a><a href="/birthdays/">Birthdays</a><a href="/map/">Map</a><a href="/star-of-the-month/">Star of the Month</a></nav>
 <div class="search"><label class="sr" for="q">Search a celebrity</label><input id="q" type="search" placeholder="Search a celebrity" autocomplete="off"><div id="qres" class="qres" hidden></div></div>
 </div></header>
 <main class="wrap">
 ${body}
 </main>
 <footer class="foot"><div class="wrap">
-<span>© CelebsMap</span><a href="/archive/">Archive</a><a href="/compare/">Compare</a><a href="/photo-credits/">Photo credits &amp; licences</a><a href="/how-it-works/">How rankings work</a><a href="/report/">Report a photo or a story</a><a href="/privacy/">Privacy</a><a href="/impressum/">Imprint</a>
+<span>© CelebsMap</span><a href="/people/">All celebrities A–Z</a><a href="/birthdays/">Birthdays</a><a href="/remembered/">Remembered</a><a href="/archive/">Archive</a><a href="/compare/">Compare</a><a href="/photo-credits/">Photo credits &amp; licences</a><a href="/how-it-works/">How rankings work</a><a href="/report/">Report a photo or a story</a><a href="/privacy/">Privacy</a><a href="/impressum/">Imprint</a>
 <p>Page-view data: Wikimedia Foundation. Facts: Wikidata (CC0). Headlines link to the outlets that published them. Updated ${niceDate(people.updated.slice(0, 10))}.</p>
 </div></footer>
 <script src="/assets/app.js?v=${VER}" defer></script>
@@ -68,8 +96,10 @@ ${body}
 </html>
 `;
 }
-const out = [];
-async function emit(path, html) { const dir = "." + path; await mkdir(dir, { recursive: true }); await writeFile(dir + "index.html", html); out.push(path); }
+const out = [], lastmod = {};
+// mod: the day the page's content last changed (for the sitemap); omitted for pages that rarely change.
+async function emit(path, html, mod) { const dir = "." + path; await mkdir(dir, { recursive: true }); await writeFile(dir + "index.html", html); out.push(path); if (mod) lastmod[path] = mod.slice(0, 10); }
+const crumbs = (...pairs) => ({ "@type": "BreadcrumbList", itemListElement: pairs.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: SITE + path })) });
 
 const row = (p, right) => `<a class="row" href="${url(p)}"><span class="rk">${p.rank ?? ""}</span>${face(p, "sm")}<span class="who"><b>${esc(p.name)}</b><small>${esc(p.occ[0] || CAT[p.cat].label)}</small></span>${right}</a>`;
 const card = (p) => `<a class="pcard" href="${url(p)}">${face(p, "md")}<b>${esc(p.name)}</b><small>${esc(p.occ[0] || CAT[p.cat].label)}${p.rank ? ` · #${p.rank}` : ""}</small></a>`;
@@ -117,7 +147,7 @@ const days = await loadDir("data/days"), months = await loadDir("data/months");
 const explained = new Set(days.flatMap(sn => sn.top.slice(0, 10).filter(e => bySlug[e.slug]).map(e => e.slug + "-" + sn.day)));
 
 await emit("/", page({
-  path: "/", title: "CelebsMap — who the world is searching for today, and why",
+  path: "/", title: "CelebsMap: celebrity news, who is trending today and why",
   desc: "See which celebrities people are looking up right now and the news behind it: live headlines, a rumor radar with sources, rankings, fan ratings and a timeline for every name.",
   ld: { "@context": "https://schema.org", "@type": "WebSite", name: "CelebsMap", url: SITE },
   body: `
@@ -163,11 +193,11 @@ ${trending.length ? `<section><div class="shead"><div><h2>Trending today</h2><p 
 
 ${risers.length ? `<section><div class="shead"><div><h2>Fastest rising</h2><p class="hint">Biggest jump in searches from the month before.</p></div><a class="more" href="/rankings/">Full ranking →</a></div><div class="pgrid">${risers.map(p => `<a class="pcard" href="${url(p)}">${face(p, "md")}<b>${esc(p.name)}</b><small>${trend(p).replace(/<[^>]+>/g, "")} · ${num(p.views)} views</small></a>`).join("")}</div></section>` : ""}
 
-${birthdays.length ? `<section><div class="shead"><div><h2>Birthdays this week</h2><p class="hint">Stars with a birthday in the next seven days.</p></div></div><div class="pgrid">${birthdays.map(bdayCard).join("")}</div></section>` : ""}
+${birthdays.length ? `<section><div class="shead"><div><h2>Birthdays this week</h2><p class="hint">Stars with a birthday in the next seven days.</p></div><a class="more" href="/birthdays/">All birthdays →</a></div><div class="pgrid">${birthdays.map(bdayCard).join("")}</div></section>` : ""}
 
 <section class="two">
-<div><h2>Where the stars come from</h2><p class="hint">Countries with the most names on CelebsMap right now.</p>${countries.map(([c, n]) => `<div class="crow"><span>${esc(c)}</span><i style="width:${Math.max(4, Math.round(n / cMax * 100))}%"></i><b>${n}</b></div>`).join("")}<a class="more" href="/map/">Open the birthplace map →</a></div>
-${remembered.length ? `<div><h2>Remembered</h2><p class="hint">People we lost in the last twelve months.</p>${remembered.map(p => `<a class="row" href="${url(p)}"><span class="rk"></span>${face(p, "sm")}<span class="who"><b>${esc(p.name)}${years(p)}</b><small>${esc(p.occ[0] || CAT[p.cat].label)} · died ${niceDate(p.died)}</small></span></a>`).join("")}</div>` : ""}
+<div><h2>Where the stars come from</h2><p class="hint">Countries with the most names on CelebsMap right now.</p>${countries.map(([c, n]) => `<div class="crow"><span>${countryPages.has(c) ? `<a href="/from/${slugOf(c)}/">${esc(c)}</a>` : esc(c)}</span><i style="width:${Math.max(4, Math.round(n / cMax * 100))}%"></i><b>${n}</b></div>`).join("")}<a class="more" href="/from/">All countries →</a> <a class="more" href="/map/">Open the birthplace map →</a></div>
+${remembered.length ? `<div><h2>Remembered</h2><p class="hint">People we lost in the last twelve months.</p>${remembered.map(p => `<a class="row" href="${url(p)}"><span class="rk"></span>${face(p, "sm")}<span class="who"><b>${esc(p.name)}${years(p)}</b><small>${esc(p.occ[0] || CAT[p.cat].label)} · died ${niceDate(p.died)}</small></span></a>`).join("")}<a class="more" href="/remembered/">Everyone we remember →</a></div>` : ""}
 </section>
 
 <section>
@@ -186,6 +216,23 @@ for (const p of P) {
   const yrs = p.died ? `${p.born.slice(0, 4)}–${p.died.slice(0, 4)}` : null;
   const occs = p.occ.length ? p.occ : [{ Film: "film and television figure", Music: "music figure", Sport: "sports figure", Media: "media figure" }[p.cat]];
   const list = (a) => a.length > 1 ? a.slice(0, -1).join(", ") + " and " + a[a.length - 1] : a[0];
+  const age = ageOf(p), sign = zodiac(p), links = profileLinks(p);
+  const person = (x) => byId[x.id] ? `<a href="${url(byId[x.id])}">${esc(x.name)}</a>` : esc(x.name);
+  const curSp = (p.spouse || []).filter(x => !x.to && !p.died), exSp = (p.spouse || []).filter(x => x.to || p.died), partner = p.died ? [] : (p.partner || []);
+  const span = (x) => x.from || x.to ? ` (${[x.from || "", x.to || ""].join(x.to ? "–" : "").replace(/^–/, "until ")}${x.to ? "" : ""})` : "";
+  const since = (x) => x.from ? ` since ${x.from}` : "";
+  const qa = [
+    age != null ? [p.died ? `How old was ${p.name}?` : `How old is ${p.name}?`, p.died ? `${esc(p.name)} died on ${niceDate(p.died)} at the age of ${age}. ${esc(p.name)} was born on ${niceDate(p.born)}${p.place ? ` in ${esc(p.place)}` : ""}.` : `${esc(p.name)} is ${age} years old, born on ${niceDate(p.born)}${p.place ? ` in ${esc(p.place)}` : ""}.`] : null,
+    p.height ? [`How tall ${p.died ? "was" : "is"} ${p.name}?`, `${esc(p.name)} ${p.died ? "was" : "is"} ${tall(p.height)} tall, according to Wikidata.`] : null,
+    curSp.length || partner.length || exSp.length ? [p.died ? `Who was ${p.name} married to?` : `Is ${p.name} married?`, [curSp.length ? `${esc(p.name)} is married to ${curSp.map(x => person(x) + since(x)).join(" and ")}.` : "", partner.length ? `${esc(p.name)}'s partner is ${partner.map(person).join(" and ")}.` : "", exSp.length ? `${curSp.length || partner.length ? "Earlier marriages" : p.died ? `${esc(p.name)} was married to` : `${esc(p.name)} was previously married to`}${curSp.length || partner.length ? ": " : " "}${exSp.map(x => person(x) + span(x)).join(", ")}.` : "", "Source: Wikidata."].filter(Boolean).join(" ")] : null,
+    p.kids ? [`How many children ${p.died ? "did" : "does"} ${p.name} have?`, `Wikidata records ${p.kids} ${p.kids === 1 ? "child" : "children"} for ${esc(p.name)}.`] : null,
+    p.place || p.country ? [`Where is ${p.name} from?`, `${esc(p.name)} was born in ${esc([p.place, p.country].filter((v, i, a) => v && a.indexOf(v) === i).join(", "))}.`] : null,
+    p.birthName && p.birthName.toLowerCase() !== p.name.toLowerCase() ? [`What is ${p.name}'s real name?`, `${esc(p.name)} was born ${esc(p.birthName)}.`] : null,
+    sign ? [`What is ${p.name}'s zodiac sign?`, `${esc(p.name)} was born on ${niceDate(p.born).replace(/ \d{4}$/, "")}, under the sign of ${sign}.`] : null,
+    !p.stale && p.spike >= 1.5 && p.day ? [`Why is ${p.name} trending?`, `${num(p.day)} people looked up ${esc(p.name)} on ${people.day ? niceDate(people.day) : "the last full day"}, ${p.spike} times a normal day.${wi[0] ? ` The headline most outlets ran: “${esc(wi[0].t)}” (${esc(wi[0].s)}).` : ""}`] : null
+  ].filter(Boolean);
+  const titleBits = [p.died ? "life and career" : age != null ? "age" : null, p.height ? "height" : null, curSp.length || partner.length ? "partner" : exSp.length ? "family" : null].filter(Boolean);
+  const mod = [mine[0]?.d, wi[0]?.d, p.day ? people.day : null, people.month + "-28"].filter(Boolean).map(d => String(d).slice(0, 10)).sort().pop();
   const about = [
     `${p.name} ${p.died ? "was" : "is"} ${/^[aeiou]/i.test(occs[0]) ? "an" : "a"} ${list(occs)}, born ${p.born.length === 4 ? "in " : "on "}${niceDate(p.born)}${p.place ? ` in ${p.place}` : ""}${p.died ? `, who died ${p.died.length === 4 ? "in " : "on "}${niceDate(p.died)}` : ""}.`,
     p.works.length ? `Best known for ${list(p.works.slice(0, 5))}.` : "",
@@ -205,9 +252,10 @@ for (const p of P) {
   tl.push({ y: p.born.slice(0, 4), t: "Born", n: [niceDate(p.born), p.place].filter(Boolean).join(" · ") });
   tl.sort((a, b) => b.y.localeCompare(a.y));
   await emit(url(p), page({
-    path: url(p), img: p.photo?.src, title: `${p.name} — news, rumors, timeline and search ranking | CelebsMap`,
-    desc: `${p.name}: ${p.desc || occs.join(", ")}. Latest news, rumors with sources, career timeline${p.stale ? "" : `, and search rank #${p.rank}`}.`,
-    ld: { "@context": "https://schema.org", "@type": "Person", name: p.name, description: p.desc || undefined, birthDate: p.born, deathDate: p.died || undefined, birthPlace: p.place || undefined, jobTitle: occs[0], sameAs: [`https://www.wikidata.org/wiki/${p.id}`, `https://en.wikipedia.org/wiki/${p.wiki}`] },
+    path: url(p), img: p.photo?.srcOg || p.photo?.src, imgW: p.photo?.srcOg ? p.photo.ogW : p.photo?.w, imgH: p.photo?.srcOg ? p.photo.ogH : p.photo?.h, type: "profile",
+    title: `${p.name}: ${titleBits.length ? titleBits.join(", ") + ", " : ""}latest news and rumors | CelebsMap`,
+    desc: `${p.name}${p.desc ? ` (${p.desc.replace(/ \((born )?\d{4}.*?\)$/, "")})` : ""}${age != null ? (p.died ? ` died aged ${age}` : ` is ${age} years old`) : ""}${p.born.length === 10 ? `, born ${niceDate(p.born)}` : ""}${p.place ? ` in ${p.place}` : ""}. ${p.height ? "Height, " : ""}${p.spouse || p.partner ? "family, " : ""}latest news, rumors with sources${p.stale ? " and timeline" : `, timeline and search rank #${p.rank}`}.`.replace(/\. ([a-z])/, (m, c) => ". " + c.toUpperCase()),
+    ld: { "@context": "https://schema.org", "@graph": [{ "@type": "Person", "@id": SITE + url(p) + "#person", name: p.name, alternateName: p.birthName && p.birthName !== p.name ? p.birthName : undefined, url: SITE + url(p), image: p.photo ? SITE + (p.photo.srcOg || p.photo.src) : undefined, description: p.desc || undefined, birthDate: p.born, deathDate: p.died || undefined, birthPlace: p.place ? { "@type": "Place", name: p.place } : undefined, nationality: p.country ? { "@type": "Country", name: p.country } : undefined, height: p.height ? { "@type": "QuantitativeValue", value: p.height, unitCode: "CMT" } : undefined, spouse: curSp[0] ? { "@type": "Person", name: curSp[0].name } : undefined, jobTitle: occs[0], memberOf: p.team ? { "@type": "SportsTeam", name: p.team[0] } : undefined, sameAs: [`https://www.wikidata.org/wiki/${p.id}`, `https://en.wikipedia.org/wiki/${p.wiki}`, ...links.map(l => l[1])] }, crumbs(["Home", "/"], [CAT[p.cat].label, `/${CAT[p.cat].path}/`], [p.name, url(p)])] },
     body: `
 <p class="crumb"><a href="/">Home</a> › <a href="/${CAT[p.cat].path}/">${CAT[p.cat].label}</a> › ${esc(p.name)}</p>
 <section class="phero">
@@ -216,9 +264,9 @@ for (const p of P) {
 <div class="badges">${p.rank ? `<span class="badge${p.rank === 1 && !p.died ? " hot" : ""}">#${p.rank} most searched · ${monthName(people.month)}</span>` : ""}${p.spike >= 2 ? `<span class="badge">In the news · ×${p.spike} a normal day</span>` : ""}<span class="badge">${CAT[p.cat].label}</span></div>
 <h1>${esc(p.name)}${yrs ? ` <small>${yrs}</small>` : ""}</h1>
 <p class="tag">${esc(p.desc ? p.desc[0].toUpperCase() + p.desc.slice(1) : occs.join(", "))}</p>
-<dl class="facts"><div><dt>Born</dt><dd>${niceDate(p.born)}</dd></div>${p.place ? `<div><dt>From</dt><dd>${esc(p.place)}</dd></div>` : ""}${p.country ? `<div><dt>Country</dt><dd>${esc(p.country)}</dd></div>` : ""}<div><dt>Known as</dt><dd>${esc(occs.slice(0, 2).join(" · "))}</dd></div>${p.since ? `<div><dt>Active since</dt><dd>${p.since}</dd></div>` : ""}${p.team ? `<div><dt>Team</dt><dd>${esc(p.team[0])}</dd></div>` : ""}${p.pos ? `<div><dt>Position</dt><dd>${esc(p.pos[0])}</dd></div>` : ""}${p.groups ? `<div><dt>Member of</dt><dd>${esc(p.groups.join(" · "))}</dd></div>` : ""}${p.genres ? `<div><dt>Genre</dt><dd>${esc(p.genres.slice(0, 2).join(" · "))}</dd></div>` : ""}${p.awardsN ? `<div><dt>Awards on record</dt><dd>${p.awardsN}</dd></div>` : ""}</dl>
+<dl class="facts">${age != null ? `<div><dt>${p.died ? "Died aged" : "Age"}</dt><dd>${age}</dd></div>` : ""}<div><dt>Born</dt><dd>${p.born.length === 10 ? `<a href="/birthdays/${MONTHS[+p.born.slice(5, 7) - 1].toLowerCase()}/">${niceDate(p.born)}</a>` : niceDate(p.born)}</dd></div>${p.died ? `<div><dt>Died</dt><dd>${niceDate(p.died)}</dd></div>` : ""}${p.place ? `<div><dt>From</dt><dd>${esc(p.place)}</dd></div>` : ""}${p.country ? `<div><dt>Country</dt><dd>${countryPages.has(p.country) ? `<a href="/from/${slugOf(p.country)}/">${esc(p.country)}</a>` : esc(p.country)}</dd></div>` : ""}${p.height ? `<div><dt>Height</dt><dd>${tall(p.height)}</dd></div>` : ""}${curSp.length ? `<div><dt>Married to</dt><dd>${curSp.map(person).join(" · ")}</dd></div>` : partner.length ? `<div><dt>Partner</dt><dd>${partner.map(person).join(" · ")}</dd></div>` : ""}${p.kids ? `<div><dt>Children</dt><dd>${p.kids}</dd></div>` : ""}${sign ? `<div><dt>Zodiac sign</dt><dd>${sign}</dd></div>` : ""}<div><dt>Known as</dt><dd>${esc(occs.slice(0, 2).join(" · "))}</dd></div>${p.since ? `<div><dt>Active since</dt><dd>${p.since}</dd></div>` : ""}${p.team ? `<div><dt>Team</dt><dd>${esc(p.team[0])}</dd></div>` : ""}${p.pos ? `<div><dt>Position</dt><dd>${esc(p.pos[0])}</dd></div>` : ""}${p.groups ? `<div><dt>Member of</dt><dd>${esc(p.groups.join(" · "))}</dd></div>` : ""}${p.genres ? `<div><dt>Genre</dt><dd>${esc(p.genres.slice(0, 2).join(" · "))}</dd></div>` : ""}${p.awardsN ? `<div><dt>Awards on record</dt><dd>${p.awardsN}</dd></div>` : ""}</dl>
 <div class="rate" data-id="${p.id}"><div class="score"><b data-avg>–</b><small data-n>No ratings yet</small></div><div class="stars" role="group" aria-label="Rate ${esc(p.name)}">${[1, 2, 3, 4, 5].map(n => `<button type="button" data-star="${n}" aria-label="Rate ${n} out of 5"><svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg></button>`).join("")}</div><small data-msg>Tap a star to vote</small></div>
-<p class="plinks"><a class="more" href="/compare/?a=${p.slug}">Compare ${esc(p.name)} with another star →</a></p>
+<p class="plinks">${links.map(l => `<a class="plink" href="${esc(l[1])}" target="_blank" rel="noopener nofollow">${l[0]}</a>`).join("")}<a class="more" href="/compare/?a=${p.slug}">Compare ${esc(p.name)} with another star →</a></p>
 </div>
 </section>
 <section class="why" data-why="${p.slug}"${wi.length || p.spike >= 1.5 ? "" : " hidden"}>
@@ -231,6 +279,7 @@ ${s.length > 2 ? `<section><div class="shead"><h2>Attention over the last 12 mon
 <section class="pcols">
 <div class="col-main">
 <div><h2>About</h2>${about.map(t => `<p>${esc(t)}</p>`).join("")}<p class="hint">More: <a href="https://en.wikipedia.org/wiki/${esc(p.wiki)}" rel="noopener" target="_blank">Wikipedia article</a></p></div>
+${qa.length ? `<div class="qa"><h2>Quick answers about ${esc(p.name)}</h2>${qa.map(([q, a]) => `<h3>${esc(q)}</h3><p>${a}</p>`).join("")}</div>` : ""}
 <div data-live-person="${p.slug}" data-name="${esc(p.name)}"><h2>Latest news</h2>${myNews.length ? `<ul class="nlist">${myNews.map(newsRow).join("")}</ul>` : `<p class="empty">No headlines about ${esc(p.name)} in the last three weeks.</p>`}</div>
 <div data-live-prumors><h2>Rumors and reports</h2>${myRumors.length ? `<div class="rgrid one">${myRumors.map(rumorCard).join("")}</div>` : `<p class="empty">Nothing on the radar for ${esc(p.name)} right now.</p>`}</div>
 ${p.works.length ? `<div><h2>Known for</h2><div class="tags">${p.works.map(w => `<span>${esc(w)}</span>`).join("")}</div></div>` : ""}
@@ -238,11 +287,11 @@ ${p.works.length ? `<div><h2>Known for</h2><div class="tags">${p.works.map(w => 
 <aside><h2>Timeline</h2><ol class="tl">${tl.map(t => `<li${t.hot ? ' class="hot"' : ""}><b>${t.y}</b><span>${esc(t.t)}</span><small>${esc(t.n)}</small></li>`).join("")}</ol></aside>
 </section>
 ${related.length ? `<section><div class="shead"><h2>People also looked up</h2><a class="more" href="/${CAT[p.cat].path}/">All ${CAT[p.cat].label.toLowerCase()} →</a></div><div class="pgrid">${related.map(card).join("")}</div></section>` : ""}`
-  }));
+  }), mod);
 }
 
 // ---------- Lists ----------
-const simple = (path, title, desc, h1, intro, inner, extra = {}) => emit(path, page({ path, title: `${title} | CelebsMap`, desc, body: `<section><h1 class="h1">${h1}</h1><p class="hint wide">${intro}</p>${inner}</section>`, ...extra }));
+const simple = (path, title, desc, h1, intro, inner, extra = {}) => emit(path, page({ path, title: `${title} | CelebsMap`, desc, body: `<section><h1 class="h1">${h1}</h1><p class="hint wide">${intro}</p>${inner}</section>`, ...extra }), extra.mod);
 const rising = current.filter(p => p.trend != null && p.views > 150000).sort((a, b) => b.trend - a.trend).slice(0, 10);
 await simple("/rankings/", `Most searched celebrities, ${monthName(people.month)}`, `The ${Math.min(100, current.length)} most searched celebrities of ${monthName(people.month)}, ranked by Wikipedia page views, with the fastest risers.`, `Most searched celebrities · ${monthName(people.month)}`,
   "Ranked by how often each person's English Wikipedia article was opened during the month. The arrow compares with the month before.",
@@ -288,6 +337,7 @@ const ord = (n) => n + (n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd
 const big = (n) => n.toLocaleString("en-US");
 const snapRow = (e, i, right) => { const p = bySlug[e.slug]; return p ? `<a class="row" href="${url(p)}"><span class="rk">${i + 1}</span>${face(p, "sm")}<span class="who"><b>${esc(p.name)}${years(p)}</b><small>${esc(e.why?.[0]?.t || p.occ[0] || CAT[p.cat].label)}</small></span>${right}</a>` : `<div class="row"><span class="rk">${i + 1}</span><span class="who"><b>${esc(e.name)}</b></span>${right}</div>`; };
 const whyUrl = (e, d) => `/why/${e.slug}-${d}/`;
+const explainers = [];
 for (const snap of days) {
   const D = snap.day, isLatest = D === people.day;
   // Freeze the headlines behind each spike into the day's snapshot the first time they are known.
@@ -315,17 +365,19 @@ for (const snap of days) {
       also.length ? `Searches also rose the same day for ${list(also.map(o => o.name))}.` : "",
       p.views ? `For scale, the same article was opened ${big(p.views)} times in the whole of ${monthName(people.month)}.` : ""
     ].filter(Boolean);
+    const pub = new Date(Date.parse(D + "T00:00:00Z") + 864e5 + 6 * 36e5).toISOString().slice(0, 19) + "+00:00";
+    explainers.push({ u: whyUrl(e, D), t: `Why was ${p.name} trending on ${niceDate(D)}?`, d: `${p.name} drew ${big(e.day)} searches on ${niceDate(D)}${sp ? `, ${sp} times the usual` : ""}.${q[0] ? ` ${q[0].s}: “${q[0].t}”` : ""}`, pub, name: p.name });
     await emit(whyUrl(e, D), page({
-      path: whyUrl(e, D), img: p.photo?.src, title: `Why was ${p.name} trending on ${niceDate(D)}? | CelebsMap`,
+      path: whyUrl(e, D), img: p.photo?.srcOg || p.photo?.src, imgW: p.photo?.srcOg ? p.photo.ogW : p.photo?.w, imgH: p.photo?.srcOg ? p.photo.ogH : p.photo?.h, type: "article", title: `Why was ${p.name} trending on ${niceDate(D)}? | CelebsMap`,
       desc: `${p.name} drew ${big(e.day)} searches on ${niceDate(D)}${sp ? `, ${sp} times the usual` : ""}. What happened, with sources.`,
-      ld: { "@context": "https://schema.org", "@type": "Article", headline: `Why was ${p.name} trending on ${niceDate(D)}?`, datePublished: D, about: { "@type": "Person", name: p.name }, publisher: { "@type": "Organization", name: "CelebsMap" } },
+      ld: { "@context": "https://schema.org", "@graph": [{ "@type": "Article", headline: `Why was ${p.name} trending on ${niceDate(D)}?`, datePublished: pub, dateModified: pub, mainEntityOfPage: SITE + whyUrl(e, D), image: p.photo ? [SITE + (p.photo.srcOg || p.photo.src)] : undefined, about: { "@type": "Person", name: p.name, url: SITE + url(p) }, author: { "@type": "Organization", name: "CelebsMap", url: SITE + "/how-it-works/" }, publisher: { "@type": "Organization", name: "CelebsMap", url: SITE } }, crumbs(["Home", "/"], [niceDate(D), `/trending/${D}/`], [p.name, whyUrl(e, D)])] },
       body: `<p class="crumb"><a href="/">Home</a> › <a href="/trending/${D}/">${niceDate(D)}</a> › ${esc(p.name)}</p>
 <section class="expl"><div class="exhead"><a href="${url(p)}" class="exface">${face(p, "xl")}</a><div><p class="kicker">Explainer · ${niceDate(D)}</p><h1 class="h1">Why was ${esc(p.name)} trending?</h1><div class="badges"><span class="badge hot">${big(e.day)} searches in one day</span>${sp ? `<span class="badge">×${sp} a normal day</span>` : ""}<span class="badge">#${i + 1} that day</span></div></div></div>
 <div class="prose exbody">${paras.map(t => `<p>${esc(t)}</p>`).join("")}</div>
 ${w.length ? `<h2>Sources</h2><ul class="nlist">${w.map(it => `<li class="nrow">${ext(it, "nt")}${esc(it.t)}</a><span class="meta">${esc(it.s)}</span></li>`).join("")}</ul>` : ""}
 <p class="exlinks"><a class="more" href="${url(p)}">Full profile of ${esc(p.name)} →</a><a class="more" href="/trending/${D}/">Everyone who trended on ${niceDate(D)} →</a></p></section>
 ${also.length ? `<section><h2>Also trending that day</h2><div class="pgrid">${also.map(o => card(bySlug[o.slug])).join("")}</div></section>` : ""}`
-    }));
+    }), D);
   }
 }
 // Weeks (Monday to Sunday), built from the daily snapshots.
@@ -358,13 +410,81 @@ await writeFile("data/share.json", JSON.stringify({ day: people.day, label: peop
 await simple("/share/", "Daily share card", "A ready-made image and caption of today's most searched celebrities.", "Daily share card", "Today's top five as an image for Instagram or X, with a caption. Text only, so it is free to post anywhere.",
   `<div class="sharewrap"><canvas id="card" width="1080" height="1350" role="img" aria-label="Today's five most searched celebrities"></canvas><div><button type="button" class="morebtn" id="dl">Download image</button><h2 style="margin-top:28px">Caption</h2><textarea id="cap" rows="9" readonly></textarea><button type="button" class="morebtn" id="cp">Copy caption</button></div></div><script src="/assets/share.js?v=${VER}" defer></script>`, { noindex: true });
 
+
+// ---------- Hubs: birthdays, remembered, countries, A-Z ----------
+const prow = (p, text) => `<a class="row" href="${url(p)}"><span class="rk"></span>${face(p, "sm")}<span class="who"><b>${esc(p.name)}${years(p)}</b><small>${esc(text)}</small></span></a>`;
+const occOf = (p) => p.occ[0] || CAT[p.cat].label;
+const byViews = (a, b) => (b.views || 0) - (a.views || 0);
+const dated = P.filter(p => p.born.length === 10);
+const tISO = todayISO, tMD = tISO.slice(5);
+const dayName = (md) => `${+md.slice(3)} ${MONTHS[+md.slice(0, 2) - 1]}`;
+const bdayText = (p, year) => p.died ? `${occOf(p)} · born ${p.born.slice(0, 4)}, died ${p.died.slice(0, 4)}` : `${occOf(p)} · turns ${year - +p.born.slice(0, 4)}`;
+const onDay = (md) => dated.filter(p => p.born.slice(5) === md).sort(byViews);
+{
+  const Y = +tISO.slice(0, 4), next = Array.from({ length: 7 }, (_, k) => new Date(Date.parse(tISO + "T00:00:00Z") + k * 864e5).toISOString().slice(0, 10));
+  const blocks = next.map((d, k) => { const list = onDay(d.slice(5)); return list.length ? `<h2>${k === 0 ? "Today" : k === 1 ? "Tomorrow" : dayName(d.slice(5))}${k < 2 ? ` · ${dayName(d.slice(5))}` : ""}</h2><div class="cols">${list.map(p => prow(p, bdayText(p, +d.slice(0, 4)))).join("")}</div>` : (k === 0 ? `<h2>Today · ${dayName(d.slice(5))}</h2><p class="empty">Nobody CelebsMap tracks has a birthday today.</p>` : ""); }).join("");
+  const todays = onDay(tMD);
+  await simple("/birthdays/", `Celebrity birthdays today, ${dayName(tMD)}: who was born on this day`, `Famous birthdays today, ${dayName(tMD)}${todays.length ? `: ${todays.slice(0, 3).map(p => p.name).join(", ")}${todays.length > 3 ? " and more" : ""}` : ""}. Plus every celebrity birthday in the next seven days and month by month.`, "Celebrity birthdays", `Who has a birthday today and in the next seven days, with the age each star is turning. Pick a month for the full calendar.`,
+    `<p class="monthnav">${MONTHS.map(m => `<a class="chip" href="/birthdays/${m.toLowerCase()}/">${m}</a>`).join("")}</p>${blocks}`, { mod: tISO, ld: { "@context": "https://schema.org", "@graph": [crumbs(["Home", "/"], ["Birthdays", "/birthdays/"])] } });
+  for (let m = 0; m < 12; m++) {
+    const mm = String(m + 1).padStart(2, "0"), list = dated.filter(p => p.born.slice(5, 7) === mm), daysIn = [...new Set(list.map(p => p.born.slice(5)))].sort();
+    await simple(`/birthdays/${MONTHS[m].toLowerCase()}/`, `Famous birthdays in ${MONTHS[m]}: celebrities born day by day`, `${list.length} celebrities born in ${MONTHS[m]}, listed day by day with their age: ${list.slice().sort(byViews).slice(0, 4).map(p => p.name).join(", ")} and more.`, `Famous birthdays in ${MONTHS[m]}`, `${list.length} of the names CelebsMap tracks were born in ${MONTHS[m]}. Each day lists the most searched first.`,
+      `<p class="monthnav">${MONTHS.map((x, i) => i === m ? `<span class="chip on">${x}</span>` : `<a class="chip" href="/birthdays/${x.toLowerCase()}/">${x}</a>`).join("")}</p>${daysIn.map(md => `<h2 id="d${+md.slice(3)}">${dayName(md)}</h2><div class="cols">${onDay(md).map(p => prow(p, bdayText(p, Y))).join("")}</div>`).join("")}`, { mod: people.updated, ld: { "@context": "https://schema.org", "@graph": [crumbs(["Home", "/"], ["Birthdays", "/birthdays/"], [MONTHS[m], `/birthdays/${MONTHS[m].toLowerCase()}/`])] } });
+  }
+}
+{
+  const gone = P.filter(p => p.died && p.died.length >= 4), byYear = {};
+  for (const p of gone) (byYear[p.died.slice(0, 4)] ||= []).push(p);
+  const yearsWith = Object.keys(byYear).filter(y => byYear[y].length >= 3).sort().reverse();
+  const lostText = (p) => { const a = ageOf(p); return `${occOf(p)} · died ${niceDate(p.died)}${a != null ? `, aged ${a}` : ""}`; };
+  const recent = gone.filter(p => p.died.length === 10).sort((x, y) => y.died.localeCompare(x.died)).slice(0, 30);
+  await simple("/remembered/", "Remembered: celebrities who died, year by year", `Actors, musicians, athletes and presenters who have died, most recent first${recent[0] ? `: ${recent.slice(0, 3).map(p => p.name).join(", ")}` : ""}. With dates, ages and a profile for each.`, "Remembered", "The people on CelebsMap who are no longer with us, most recent first. Dates come from Wikidata.",
+    `<p class="monthnav">${yearsWith.map(y => `<a class="chip" href="/remembered/${y}/">${y}</a>`).join("")}</p><div class="cols">${recent.map(p => prow(p, lostText(p))).join("")}</div>`, { mod: recent[0]?.died > people.updated.slice(0, 10) ? recent[0].died : people.updated });
+  for (const y of yearsWith) {
+    const list = byYear[y].sort((a, b) => String(b.died).localeCompare(String(a.died)));
+    await simple(`/remembered/${y}/`, `Celebrity deaths in ${y}: the stars we lost`, `${list.length} actors, musicians and athletes who died in ${y}, with dates and ages: ${list.slice().sort(byViews).slice(0, 4).map(p => p.name).join(", ")}${list.length > 4 ? " and more" : ""}.`, `Remembered · ${y}`, `${list.length} of the people CelebsMap tracks died in ${y}. Most recent first.`,
+      `<p class="monthnav">${yearsWith.map(x => x === y ? `<span class="chip on">${x}</span>` : `<a class="chip" href="/remembered/${x}/">${x}</a>`).join("")}</p><div class="cols">${list.map(p => prow(p, lostText(p))).join("")}</div>`, { mod: y === tISO.slice(0, 4) ? people.updated : `${y}-12-31`, ld: { "@context": "https://schema.org", "@graph": [crumbs(["Home", "/"], ["Remembered", "/remembered/"], [y, `/remembered/${y}/`])] } });
+  }
+}
+{
+  const cs = [...countryPages].sort((a, b) => countryAll[b].length - countryAll[a].length);
+  await simple("/from/", "Celebrities by country", `Where the most searched stars come from: ${cs.slice(0, 5).map(c => `${c} (${countryAll[c].length})`).join(", ")} and ${Math.max(0, cs.length - 5)} more countries.`, "Celebrities by country", "Pick a country to see its most searched actors, musicians, athletes and presenters.",
+    `<div class="cols">${cs.map(c => `<a class="row" href="/from/${slugOf(c)}/"><span class="rk"></span><span class="who"><b>${esc(c)}</b><small>${countryAll[c].length} names · ${esc(countryAll[c].slice().sort(byViews).slice(0, 3).map(p => p.name).join(", "))}</small></span></a>`).join("")}</div><p class="hint" style="margin-top:18px"><a href="/map/">Open the birthplace map →</a></p>`, { mod: people.updated });
+  for (const c of cs) {
+    const list = countryAll[c].slice().sort(byViews), cats = Object.entries(CAT).map(([k, v]) => [v.label, list.filter(p => p.cat === k).length]).filter(x => x[1]);
+    await simple(`/from/${slugOf(c)}/`, `Celebrities from ${c}: the most searched stars`, `${list.length} actors, musicians and athletes from ${c}, ranked by how often people look them up: ${list.slice(0, 4).map(p => p.name).join(", ")}${list.length > 4 ? " and more" : ""}.`, `Celebrities from ${esc(c)}`, `${list.length} of the names CelebsMap tracks come from ${esc(c)} (${cats.map(([l, n]) => `${n} in ${l.toLowerCase()}`).join(", ")}). Most searched first.`,
+      `<div class="pgrid">${list.slice(0, 12).map(card).join("")}</div>${list.length > 12 ? `<div class="cols" style="margin-top:22px">${list.slice(12).map(p => prow(p, `${occOf(p)}${p.place ? " · " + p.place : ""}`)).join("")}</div>` : ""}<p class="hint" style="margin-top:18px"><a href="/from/">All countries →</a></p>`, { mod: people.updated, ld: { "@context": "https://schema.org", "@graph": [crumbs(["Home", "/"], ["By country", "/from/"], [c, `/from/${slugOf(c)}/`])] } });
+  }
+}
+{
+  const letterOf = (p) => { const ch = slugOf(p.name)[0] || "#"; return /[a-z]/.test(ch) ? ch : "0-9"; };
+  const groups = {}; for (const p of P) (groups[letterOf(p)] ||= []).push(p);
+  const letters = Object.keys(groups).sort(), nav = (on) => `<p class="monthnav">${letters.map(l => l === on ? `<span class="chip on">${l.toUpperCase()}</span>` : `<a class="chip" href="/people/${l}/">${l.toUpperCase()}</a>`).join("")}</p>`;
+  await simple("/people/", "All celebrities A–Z", `Every actor, musician, athlete and presenter on CelebsMap, ${P.length} names in alphabetical order, each with age, news, rumors and a timeline.`, "All celebrities A–Z", `${P.length} names so far. The list grows on its own every few hours as new people make the news.`,
+    `${nav("")}<h2>Most searched right now</h2><div class="pgrid">${current.slice(0, 24).map(card).join("")}</div>`, { mod: people.updated });
+  for (const l of letters) {
+    const list = groups[l].sort((a, b) => a.name.localeCompare(b.name));
+    await simple(`/people/${l}/`, `Celebrities starting with ${l.toUpperCase()}`, `${list.length} celebrities whose names start with ${l.toUpperCase()}: ${list.slice().sort(byViews).slice(0, 4).map(p => p.name).join(", ")} and more.`, `Celebrities · ${l.toUpperCase()}`, `${list.length} names, in alphabetical order.`,
+      `${nav(l)}<div class="cols">${list.map(p => prow(p, `${occOf(p)}${p.country ? " · " + p.country : ""}`)).join("")}</div>`, { mod: people.updated });
+  }
+}
+
 // ---------- Data files, sitemap ----------
 await writeFile("data/search.json", JSON.stringify(P.map(p => [p.name, p.slug, CAT[p.cat].label])));
 await writeFile("data/faces.json", JSON.stringify(Object.fromEntries(P.map(p => [p.slug, [p.name, p.cat, initials(p.name), p.photo?.src || "", p.photo?.srcS || p.photo?.src || ""]]))));
 await writeFile("data/ids.json", JSON.stringify(P.map(p => p.id)));
 await writeFile("data/places.json", JSON.stringify(current.filter(p => p.ll).map(p => [p.name, p.slug, p.ll[0], p.ll[1], p.cat, p.place])));
 const indexable = out.filter(p => !["/privacy/", "/impressum/", "/share/"].includes(p));
-await writeFile("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${indexable.map(p => `<url><loc>${SITE}${p}</loc><lastmod>${people.updated.slice(0, 10)}</lastmod></url>`).join("\n")}\n</urlset>\n`);
-await writeFile("robots.txt", LIVE ? `User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: ${SITE}/sitemap.xml\n` : "User-agent: *\nDisallow: /\n");
+// Honest dates: a page's lastmod is the day its content last changed, not the day of the build.
+for (const pth of ["/", "/trending/", "/news/", "/rumors/"]) lastmod[pth] = todayISO;
+for (const pth of ["/rankings/", "/film/", "/music/", "/sport/", "/media/", "/map/", "/star-of-the-month/", "/archive/"]) lastmod[pth] ||= people.updated.slice(0, 10);
+await writeFile("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${indexable.map(p => `<url><loc>${SITE}${p}</loc>${lastmod[p] ? `<lastmod>${lastmod[p] > todayISO ? todayISO : lastmod[p]}</lastmod>` : ""}</url>`).join("\n")}\n</urlset>\n`);
+// Explainers from the last two days, in the format Google News reads; and a feed of the latest thirty.
+const x = (t) => esc(t).replace(/'/g, "&apos;");
+explainers.sort((a, b) => b.pub.localeCompare(a.pub));
+const fresh = explainers.filter(e => Date.now() - Date.parse(e.pub) < 48 * 36e5);
+await writeFile("news-sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n${fresh.map(e => `<url><loc>${SITE}${e.u}</loc><news:news><news:publication><news:name>CelebsMap</news:name><news:language>en</news:language></news:publication><news:publication_date>${e.pub}</news:publication_date><news:title>${x(e.t)}</news:title></news:news></url>`).join("\n")}\n</urlset>\n`);
+await writeFile("feed.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>CelebsMap: why they are trending</title><link>${SITE}/</link><atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml"/><description>Short explainers for the most searched celebrities of each day.</description><language>en</language>\n${explainers.slice(0, 30).map(e => `<item><title>${x(e.t)}</title><link>${SITE}${e.u}</link><guid isPermaLink="true">${SITE}${e.u}</guid><pubDate>${new Date(e.pub).toUTCString()}</pubDate><description>${x(e.d)}</description></item>`).join("\n")}\n</channel></rss>\n`);
+await writeFile("robots.txt", LIVE ? `User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: ${SITE}/sitemap.xml\nSitemap: ${SITE}/news-sitemap.xml\n` : "User-agent: *\nDisallow: /\n");
 await writeFile("404.html", page({ path: "/404", title: "Page not found | CelebsMap", desc: "Page not found.", noindex: true, body: `<section><h1 class="h1">Page not found</h1><p class="hint wide">That page does not exist. Try the search box or go back to the <a href="/">homepage</a>.</p></section>` }));
 console.log("built", out.length, "pages;", current.length, "current people,", P.filter(p => p.photo).length, "with photo,", items.length, "headlines");

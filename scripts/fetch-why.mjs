@@ -15,7 +15,10 @@ const recent = JSON.parse(await readFile("data/news.json", "utf8").catch(() => '
 const hits = {}; for (const i of recent) for (const s of i.p || []) hits[s] = (hits[s] || 0) + 1;
 const bySlug = Object.fromEntries(people.map(p => [p.slug, p]));
 const inNews = Object.entries(hits).sort((a, b) => b[1] - a[1]).map(([s]) => bySlug[s]).filter(Boolean).slice(0, Math.ceil(N / 3));
-const targets = [...new Set([...trending, ...inNews, ...people.slice(0, Math.min(15, Math.ceil(N / 3)))])];
+// People whose death date is recent and who have no sourced headline yet: a death is the one fact that must be backed by a source.
+const monthAgo = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
+const lost = people.filter(p => p.died && p.died >= monthAgo && !(why[p.slug]?.items || []).length).sort((a, b) => b.died.localeCompare(a.died)).slice(0, Math.ceil(N / 4));
+const targets = [...new Set([...trending, ...inNews, ...lost, ...people.slice(0, Math.min(15, Math.ceil(N / 3)))])];
 let ok = 0, fails = 0, gdeltDown = false, viaRss = 0;
 const rumorsBy = JSON.parse(await readFile("data/rumor-people.json", "utf8").catch(() => "{}"));
 for (const p of targets) {
