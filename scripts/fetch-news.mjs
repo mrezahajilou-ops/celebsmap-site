@@ -8,9 +8,11 @@ const people = JSON.parse(await readFile("data/people.json", "utf8").catch(() =>
 const old = JSON.parse(await readFile("data/news.json", "utf8").catch(() => '{"items":[]}')).items;
 const stats = [];
 const extra = await collectRumorSearch(getText, { log: console.log, pause: 1500, stats }).catch(() => []);
+const perPerson = Object.values(JSON.parse(await readFile("data/rumor-people.json", "utf8").catch(() => "{}"))).flatMap(v => v.items || []);
+extra.push(...perPerson);
 const news = await collectNews(getText, people, old, { log: console.log, extra });
 if (news.items.length < 10) { console.log("too few headlines, keeping the previous file"); process.exit(0); }
 await mkdir("data", { recursive: true });
 await writeFile("data/news.json", JSON.stringify(news) + "\n");
-await writeFile("data/rumor-search.json", JSON.stringify({ at: news.updated, queries: stats, fromTrustedOutlets: extra.length, keptOnRadar: news.items.filter(i => i.x).length, sample: extra.slice(0, 8).map(i => i.s + " | " + i.t) }, null, 1) + "\n");
+await writeFile("data/rumor-search.json", JSON.stringify({ at: news.updated, queries: stats, fromTrustedOutlets: extra.length - perPerson.length, fromPersonSearches: perPerson.length, keptOnRadar: news.items.filter(i => i.x).length, sample: extra.slice(0, 8).map(i => i.s + " | " + i.t) }, null, 1) + "\n");
 console.log("wrote data/news.json:", news.items.length, "headlines,", news.items.filter(i => i.p.length).length, "matched to people,", news.items.filter(i => i.r).length, "on the rumor radar");

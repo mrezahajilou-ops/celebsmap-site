@@ -1,7 +1,7 @@
 // Builds data/why.json: for the people who are trending, the recent headlines that explain why (GDELT, headlines and links only).
 // Usage: node scripts/fetch-why.mjs [how many trending people]
 import { readFile, writeFile, mkdir } from "node:fs/promises";
-import { whyNews, whyNewsRss } from "../lib/collect.mjs";
+import { whyNews, personFeed, pickWhy, pickRumors } from "../lib/collect.mjs";
 
 const N = +process.argv[2] || 40, sleep = (ms) => new Promise(r => setTimeout(r, ms));
 const UA = { "user-agent": "CelebsMapBot/1.0 (https://celebsmap.com; contact@celebsmap.com)" };
@@ -17,10 +17,11 @@ const bySlug = Object.fromEntries(people.map(p => [p.slug, p]));
 const inNews = Object.entries(hits).sort((a, b) => b[1] - a[1]).map(([s]) => bySlug[s]).filter(Boolean).slice(0, Math.ceil(N / 3));
 const targets = [...new Set([...trending, ...inNews, ...people.slice(0, Math.min(15, Math.ceil(N / 3)))])];
 let ok = 0, fails = 0, gdeltDown = false, viaRss = 0;
+const rumorsBy = JSON.parse(await readFile("data/rumor-people.json", "utf8").catch(() => "{}"));
 for (const p of targets) {
   if (fails >= 6) { console.log("both sources are refusing requests, stopping early"); break; }
   let items = null;
-  try { items = await whyNewsRss(getText, p.name); viaRss++; await sleep(1500); } catch (e) {}
+  try { const feed = await personFeed(getText, p.name); items = pickWhy(feed); rumorsBy[p.slug] = { at: new Date().toISOString(), items: pickRumors(feed, p.slug) }; viaRss++; await sleep(1500); } catch (e) {}
   if (!items && !gdeltDown) { try { items = await whyNews(getJson, p.name); } catch (e) { gdeltDown = true; console.log("GDELT refused, skipping it for this run"); } await sleep(5600); }
   if (items) { why[p.slug] = { at: new Date().toISOString(), items }; ok++; fails = 0; } else { fails++; console.log("no source answered for", p.name); await sleep(1500); }
 }
@@ -29,4 +30,7 @@ const week = Date.now() - 7 * 864e5, live = new Set(people.map(p => p.slug));
 for (const k of Object.keys(why)) if (!live.has(k) || new Date(why[k].at) < week) delete why[k];
 await mkdir("data", { recursive: true });
 await writeFile("data/why.json", JSON.stringify(why) + "\n");
+for (const k of Object.keys(rumorsBy)) if (!live.has(k) || new Date(rumorsBy[k].at) < week) delete rumorsBy[k];
+await writeFile("data/rumor-people.json", JSON.stringify(rumorsBy) + "\n");
+console.log("rumor-style reports found for people:", Object.values(rumorsBy).reduce((n, v) => n + v.items.length, 0));
 console.log(`why: ${ok}/${targets.length} people refreshed, ${Object.values(why).filter(w => w.items.length).length} with headlines`);
