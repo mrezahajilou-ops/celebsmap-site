@@ -1,13 +1,8 @@
 {
- "at": "2026-11-30T03:21:25.285Z",
+ "at": "2026-11-30T06:26:36.425Z",
  "checked": [
   {
    "name": "Huw Edwards",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Hunger Games",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -17,24 +12,19 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Calls Out",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "It Was",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Saturday Sessions",
+   "name": "Hunger Games",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Mondo Cozmo",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Carrie Coon",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Hit No",
@@ -58,11 +48,6 @@
   },
   {
    "name": "Horror Show",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Calls Out",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -107,16 +92,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Online Free",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Film Festival",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Ian McKellen",
    "added": true,
    "note": "Film"
@@ -150,6 +125,16 @@
    "name": "Brad Pitt",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Aaron Rodgers",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Freddie Mercury",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Harry Styles",
@@ -197,7 +182,17 @@
    "note": "Media"
   },
   {
+   "name": "Carrie Coon",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Mike Love",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Brian Wilson",
    "added": true,
    "note": "Music"
   },
@@ -215,11 +210,6 @@
    "name": "Kelly Osbourne",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Chaka Khan",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Agit Kabayel",
