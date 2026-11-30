@@ -12,6 +12,7 @@ const whyData = JSON.parse(await readFile("data/why.json", "utf8").catch(() => "
 const hall = JSON.parse(await readFile("data/hall.json", "utf8").catch(() => "{}"));
 // Percentages against a near-zero base are noise, not news: drop them.
 for (const p of people.people) { if (!(p.prev >= 20000)) p.trend = null; else if (p.trend > 999) p.trend = 999; if (!(p.views >= 30000)) p.spike = null; else if (p.spike > 99) p.spike = 99; }
+for (const p of people.people) p.occ = (p.occ || []).filter((o, i, a) => !a.some((q, j) => j !== i && q !== o && new RegExp(`(^|[^a-z])${o.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^a-z]|$)`, "i").test(q)));
 const P = people.people, current = P.filter(p => !p.stale), bySlug = Object.fromEntries(P.map(p => [p.slug, p]));
 if (!current.length) { console.log("no people data yet, nothing to build"); process.exit(0); }
 
@@ -27,7 +28,7 @@ const initials = (n) => n.split(/\s+/).filter(w => /^\p{L}/u.test(w)).map(w => w
 const url = (p) => `/star/${p.slug}/`;
 const years = (p) => p.died ? ` <small class="yrs">${p.born.slice(0, 4)}–${p.died.slice(0, 4)}</small>` : "";
 const face = (p, cls = "") => p.photo
-  ? `<span class="face ${cls}"><img src="${cls === "sm" ? p.photo.srcS || p.photo.src : p.photo.src}" alt="${esc(p.name)}" loading="lazy" width="${p.photo.w}" height="${p.photo.h}"></span>`
+  ? `<span class="face ${cls}"><img src="${cls === "sm" ? p.photo.srcS || p.photo.src : p.photo.src}" alt="${esc(p.name)}" ${/hero|tilef|xl/.test(cls) ? (cls === "hero" ? 'fetchpriority="high"' : 'loading="eager"') : 'loading="lazy"'} width="${p.photo.w}" height="${p.photo.h}"></span>`
   : `<span class="face mono ${cls}" style="background:${CAT[p.cat].c}" aria-hidden="true">${esc(initials(p.name))}</span>`;
 const trend = (p) => p.trend == null ? "" : `<span class="trend ${p.trend >= 0 ? "up" : "down"}">${p.trend >= 999 ? "▲ 10×+" : `${p.trend >= 0 ? "▲" : "▼"} ${Math.abs(p.trend)}%`}</span>`;
 const when = (d) => `<time datetime="${d}" data-rel>${niceDate(d.slice(0, 10))}</time>`;
@@ -79,7 +80,7 @@ const rumorTabs = `<div class="tabs" role="group" aria-label="Filter rumors">${[
 // ---------- Home ----------
 const trending = current.filter(p => p.day).sort((a, b) => b.day - a.day);
 const dayLabel = people.day ? niceDate(people.day) : "yesterday";
-const whyItems = (p) => { const a = whyData[p.slug]?.items || [], b = news.items.filter(i => i.p.includes(p.slug)).map(({ t, u, s, d }) => ({ t, u, s, d })), seen = new Set(); return [...a, ...b].filter(x => !seen.has(x.u) && seen.add(x.u)).slice(0, 6); };
+const whyItems = (p) => { const a = (whyData[p.slug]?.items || []).filter(x => x.t.length <= 150 && !/^(facebook|x\.com|twitter|instagram|youtube|tiktok|reddit|threads|linkedin|pinterest|msn)\b/i.test(x.s)).map(x => ({ ...x, s: x.s.replace(/^www\./, "") })), b = news.items.filter(i => i.p.includes(p.slug)).map(({ t, u, s, d }) => ({ t, u, s, d })), seen = new Set(); return [...a, ...b].filter(x => !seen.has(x.u) && seen.add(x.u)).slice(0, 6); };
 const why = (p) => whyItems(p)[0]?.t || p.occ[0] || CAT[p.cat].label;
 const trendRow = (p, i) => `<a class="row" href="${url(p)}"><span class="rk">${i + 1}</span>${face(p, "sm")}<span class="who"><b>${esc(p.name)}${years(p)}</b><small>${esc(why(p))}</small></span><span class="val">${num(p.day)}</span><span class="trend up">${p.spike && p.spike >= 1.2 ? "×" + p.spike : ""}</span></a>`;
 const items = news.items, rumors = items.filter(i => i.r), star = current[0];
