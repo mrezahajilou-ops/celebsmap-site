@@ -1,8 +1,68 @@
 {
- "at": "2026-11-30T17:15:22.107Z",
+ "at": "2026-11-30T20:55:19.472Z",
  "checked": [
   {
    "name": "Huw Edwards",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Hunger Games",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "De Luca",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Kate Middleton",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "You Can See",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "You Can",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Can See",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Jogja-Netpac Asian Film",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Jogja-Netpac Asian",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Asian Film",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Michael De Luca",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Michael De",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Being Heumann",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -17,47 +77,77 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Future Project",
+   "name": "Longtime Manager",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Hunger Games",
+   "name": "Monday Streaming Deals",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Indonesian Film",
+   "name": "Monday Streaming",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Being Heumann",
+   "name": "Streaming Deals",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Cyber Monday",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Percy Jackson",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Bola Negra",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "My Blood",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Warner Bros",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Pamela Abdy",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Apple Replay",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Ventana Sur",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Pam Abdy",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Simon Pegg",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Netflix Tax",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Roger Waters",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Rihanna Opens Up",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Rihanna Opens",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Opens Up",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -82,17 +172,17 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Short Film",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Theatrical Release",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Release Date",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Short Film",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -112,52 +202,17 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Jogja-Netpac Asian Film",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Jogja-Netpac Asian",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Asian Film",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Hay Festival",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "You Can See",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "You Can",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Can See",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Kate Middleton",
+   "name": "Future Project",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Animated Feature",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Calls Out",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -232,6 +287,11 @@
    "note": "Film"
   },
   {
+   "name": "Hunter Schafer",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Dolly Parton",
    "added": true,
    "note": "Film"
@@ -287,9 +347,29 @@
    "note": "Film"
   },
   {
+   "name": "Madonna",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jack Nicholson",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Noah Centineo",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Harry Styles",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Ryan Gosling",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Kirk Cousins",
@@ -312,14 +392,29 @@
    "note": "Film"
   },
   {
+   "name": "Lady Gaga",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Sombr",
    "added": true,
    "note": "Music"
   },
   {
+   "name": "Rihanna",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Pat McAfee",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Britney Spears",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Andrew Scott (actor)",
@@ -332,6 +427,16 @@
    "note": "Film"
   },
   {
+   "name": "Daniel Radcliffe",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Drake (musician)",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Mariah Carey",
    "added": true,
    "note": "Music"
@@ -342,12 +447,22 @@
    "note": "Film"
   },
   {
+   "name": "Sabrina Carpenter",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Neymar",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "Elizabeth Debicki",
+   "name": "Kate Winslet",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Rose Byrne",
    "added": true,
    "note": "Film"
   },
@@ -355,6 +470,11 @@
    "name": "John Wayne",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Kylie Minogue",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "James Norton (actor)",
@@ -367,9 +487,24 @@
    "note": "Film"
   },
   {
+   "name": "Dave Bautista",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Julia Garner",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Danny Trejo",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Awkwafina",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Natalie Wood",
@@ -377,9 +512,9 @@
    "note": "Film"
   },
   {
-   "name": "Gordon Ramsay",
+   "name": "Bruce Springsteen",
    "added": true,
-   "note": "Media"
+   "note": "Music"
   },
   {
    "name": "Raphinha",
@@ -397,7 +532,17 @@
    "note": "Film"
   },
   {
+   "name": "Miranda Cosgrove",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Denis Villeneuve",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Anthony Ippolito",
    "added": true,
    "note": "Film"
   },
@@ -437,12 +582,27 @@
    "note": "Film"
   },
   {
+   "name": "Rylee Arnold",
+   "added": true,
+   "note": "Media"
+  },
+  {
    "name": "David Corenswet",
    "added": true,
    "note": "Film"
   },
   {
+   "name": "Roger Waters",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Eric Winter",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Meghann Fahy",
    "added": true,
    "note": "Film"
   },
@@ -452,7 +612,22 @@
    "note": "Sport"
   },
   {
+   "name": "Ray Nicholson",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Bob Mortimer",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Sam Worthington",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Dave Chappelle",
    "added": true,
    "note": "Film"
   },
@@ -472,24 +647,19 @@
    "note": "Music"
   },
   {
-   "name": "Agit Kabayel",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Al Jardine",
    "added": true,
    "note": "Music"
   },
   {
-   "name": "Joanna Page",
+   "name": "Morfydd Clark",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Bronson Reed",
+   "name": "Joanna Page",
    "added": true,
-   "note": "Sport"
+   "note": "Film"
   },
   {
    "name": "Carnie Wilson",
@@ -517,19 +687,9 @@
    "note": "Music"
   },
   {
-   "name": "Britney Spears",
+   "name": "Whitney Cummings",
    "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Drake (musician)",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Bruce Springsteen",
-   "added": true,
-   "note": "Music"
+   "note": "Film"
   }
  ]
 }
