@@ -1,10 +1,20 @@
 {
- "at": "2026-11-30T13:32:50.212Z",
+ "at": "2026-11-30T14:43:48.082Z",
  "checked": [
   {
    "name": "Huw Edwards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Turned Pretty",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Ann Wilson",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Future Project",
@@ -18,6 +28,41 @@
   },
   {
    "name": "Indonesian Film",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Strictly Come Dancing",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Strictly Come",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Come Dancing",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Zach Braff",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Short Film",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Theatrical Release",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Release Date",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -222,6 +267,11 @@
    "note": "Film"
   },
   {
+   "name": "Pat McAfee",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Andrew Scott (actor)",
    "added": true,
    "note": "Film"
@@ -235,6 +285,11 @@
    "name": "Mariah Carey",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Neymar",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Elizabeth Debicki",
@@ -322,6 +377,11 @@
    "note": "Film"
   },
   {
+   "name": "David Corenswet",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Eric Winter",
    "added": true,
    "note": "Film"
@@ -367,14 +427,14 @@
    "note": "Sport"
   },
   {
-   "name": "Stretch (rapper)",
+   "name": "Claire Sweeney",
    "added": true,
    "note": "Music"
   },
   {
-   "name": "P. J. Gallagher (comedian)",
+   "name": "Stretch (rapper)",
    "added": true,
-   "note": "Film"
+   "note": "Music"
   },
   {
    "name": "Adéla",
