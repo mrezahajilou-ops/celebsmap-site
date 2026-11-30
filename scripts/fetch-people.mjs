@@ -25,7 +25,9 @@ const keep = old.people.filter(p => stillInNews.has(p.slug)).map(p => p.wiki.rep
 const extraTitles = [...new Set([...headlineNames(newsItems), ...keep])];
 console.log("names seen in recent headlines, to check:", extraTitles.length, extraTitles.slice(0, 12).join(", "));
 // The 150 earlier people whose data is oldest get refreshed too, so no profile goes out of date.
-const refresh = old.people.filter(p => p.stale).sort((a, b) => String(a.seen || "").localeCompare(String(b.seen || ""))).slice(0, 150).map(p => p.wiki);
+// data/always.json: household names the site should have a profile for even when they are not in the news.
+const always = JSON.parse(await readFile("data/always.json", "utf8").catch(() => "[]")), knownWiki = new Set(old.people.map(p => p.wiki));
+const refresh = [...always.filter(t => !knownWiki.has(t)).slice(0, 60), ...old.people.filter(p => p.stale).sort((a, b) => String(a.seen || "").localeCompare(String(b.seen || ""))).slice(0, 150).map(p => p.wiki)];
 const data = await collectPeople(getJson, { refresh, limit: 300, extraTitles, days: 10, extraLimit: 600, backfill: 150, known: new Set(old.people.map(p => p.wiki)), log: console.log });
 if (data.people.length < 80) { console.log("too few people, keeping the previous file"); process.exit(0); }
 
