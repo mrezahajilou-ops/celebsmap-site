@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T16:26:58.569Z",
+ "at": "2026-11-30T16:39:21.173Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -15,7 +15,7 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 1
+   "found": 3
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
@@ -23,20 +23,20 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 5
+   "found": 4
   }
  ],
- "fromTrustedOutlets": 9,
+ "fromTrustedOutlets": 10,
  "fromPersonSearches": 9,
  "keptOnRadar": 12,
  "sample": [
   "Polygon.com | Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie",
   "Us Weekly | DWTS’ Sharna Burgess and Brian Austin Green Shut Down Split Speculation: ‘Calm Down’",
+  "Page Six | ‘DWTS’ pro Sharna Burgess finally addresses Brian Austin Green split speculation",
+  "Complex | MGK Brings Oldest Daughter Casie to Dinner With Dakota Johnson",
   "Yahoo Sports | LaVine Bluntly Rejects Buyout Rumors, Heat Deal Fades",
   "Yahoo | Al-Ahli star Ivan Toney shuts down Premier League return rumours amid Newcastle, Man Utd and Tottenham links",
   "Polygon.com | Game of Thrones Star Officially Confirms His Marvel Character's Fate in the MCU",
-  "Sky Sports | Transfer Centre LIVE! Football transfer news, updates and rumours",
-  "BBC | Strictly Come Dancing 2026 celebrity contestants confirmed",
-  "Entertainment Weekly | Tom Hardy spotted on ‘MobLand’ set for first time since firing rumors"
+  "Sky Sports | Transfer Centre LIVE! Football transfer news, updates and rumours"
  ]
 }
