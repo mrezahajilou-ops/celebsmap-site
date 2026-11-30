@@ -1,5 +1,5 @@
 // Static site builder for CelebsMap. Reads data/people.json and data/news.json, writes every page.
-import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { readFile, writeFile, mkdir, readdir } from "node:fs/promises";
 import { createHash } from "node:crypto";
 
 // Set to true to let search engines index the site (needs a complete imprint first).
@@ -60,7 +60,7 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\
 ${body}
 </main>
 <footer class="foot"><div class="wrap">
-<span>© CelebsMap</span><a href="/photo-credits/">Photo credits &amp; licences</a><a href="/how-it-works/">How rankings work</a><a href="/report/">Report a photo or a story</a><a href="/privacy/">Privacy</a><a href="/impressum/">Imprint</a>
+<span>© CelebsMap</span><a href="/archive/">Archive</a><a href="/compare/">Compare</a><a href="/photo-credits/">Photo credits &amp; licences</a><a href="/how-it-works/">How rankings work</a><a href="/report/">Report a photo or a story</a><a href="/privacy/">Privacy</a><a href="/impressum/">Imprint</a>
 <p>Page-view data: Wikimedia Foundation. Facts: Wikidata (CC0). Headlines link to the outlets that published them. Updated ${niceDate(people.updated.slice(0, 10))}.</p>
 </div></footer>
 <script src="/assets/app.js?v=${VER}" defer></script>
@@ -171,6 +171,11 @@ ${Object.entries(CAT).map(([k, c]) => { const list = current.filter(p => p.cat =
 </section>`
 }));
 
+// Snapshots for the archive (loaded early: profiles link to their explainer).
+const loadDir = async (dir) => { const out = []; for (const f of (await readdir(dir).catch(() => [])).filter(f => f.endsWith(".json")).sort()) { try { out.push(JSON.parse(await readFile(`${dir}/${f}`, "utf8"))); } catch (e) {} } return out; };
+const days = await loadDir("data/days"), months = await loadDir("data/months");
+const explained = new Set(days.flatMap(sn => sn.top.slice(0, 10).filter(e => bySlug[e.slug]).map(e => e.slug + "-" + sn.day)));
+
 // ---------- Profiles ----------
 for (const p of P) {
   const wi = whyItems(p);
@@ -217,7 +222,7 @@ for (const p of P) {
 <section class="why" data-why="${p.slug}"${wi.length || p.spike >= 1.5 ? "" : " hidden"}>
 <h2>Why ${esc(p.name)} is in the news</h2>
 <p class="hint">${p.day ? `${num(p.day)} people looked up ${esc(p.name)} on ${people.day ? niceDate(people.day) : "the last full day"}${p.spike >= 1.5 ? `, ${p.spike} times a normal day` : ""}. ` : ""}${wi.length ? "These are the latest headlines behind it." : "No clear headline yet; this box fills in as outlets report."}</p>
-<ul class="nlist" data-why-list>${wi.map(it => `<li class="nrow">${ext(it, "nt")}${esc(it.t)}</a><span class="meta">${esc(it.s)} · ${when(it.d)}</span></li>`).join("")}</ul>
+${explained.has(p.slug + "-" + people.day) ? `<p class="hint"><a href="/why/${p.slug}-${people.day}/">Read the short explainer →</a></p>` : ""}<ul class="nlist" data-why-list>${wi.map(it => `<li class="nrow">${ext(it, "nt")}${esc(it.t)}</a><span class="meta">${esc(it.s)} · ${when(it.d)}</span></li>`).join("")}</ul>
 </section>
 ${s.length > 2 ? `<section><div class="shead"><h2>Attention over the last 12 months</h2><span class="hint">Monthly Wikipedia page views</span></div>
 <div class="chartbox"><div class="chart">${s.map(x => `<div class="cbar${x === peak ? " peak" : ""}"><span class="bv">${num(x[1])}</span><i style="height:${Math.max(3, Math.round(x[1] / max * 150))}px"></i><span class="bm">${MONTHS[+x[0].slice(5, 7) - 1].slice(0, 3)}</span></div>`).join("")}</div></div></section>` : ""}
@@ -276,12 +281,86 @@ await simple("/privacy/", "Privacy", "What data CelebsMap processes.", "Privacy"
 await simple("/impressum/", "Imprint", "Imprint.", "Imprint", "",
   `<div class="prose"><h2>Angaben gemäß § 5 DDG</h2><p>Mohammad Reza Hajilou<br>Deutschland<br>Postanschrift auf Anfrage per E-Mail</p><h2>Kontakt</h2><p>E-Mail: <a href="mailto:contact@celebsmap.com">contact@celebsmap.com</a></p><h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2><p>Mohammad Reza Hajilou, Anschrift wie oben</p><h2>Hinweis zu den Inhalten</h2><p>CelebsMap zeigt öffentlich verfügbare Daten aus den jeweils angegebenen Quellen (u. a. Wikidata, Wikimedia Foundation, Wikimedia Commons). Nachrichten werden nur als Schlagzeile mit Link zur Originalquelle angezeigt. Für die Inhalte verlinkter Seiten sind ausschließlich deren Betreiber verantwortlich. Werden uns Fehler oder Rechtsverletzungen bekannt, korrigieren bzw. entfernen wir die Inhalte umgehend.</p><h2>Verbraucherstreitbeilegung</h2><p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p><h2>Legal notice (English)</h2><p>CelebsMap is run by Mohammad Reza Hajilou, Germany (postal address on request by email). Contact: <a href="mailto:contact@celebsmap.com">contact@celebsmap.com</a>. Data are shown with their sources; news appears only as headlines linking to the original publisher.</p></div>`, { noindex: true });
 
+// ---------- Archive: daily recaps, "why is X trending" explainers, weekly and monthly rankings ----------
+const ord = (n) => n + (n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
+const big = (n) => n.toLocaleString("en-US");
+const snapRow = (e, i, right) => { const p = bySlug[e.slug]; return p ? `<a class="row" href="${url(p)}"><span class="rk">${i + 1}</span>${face(p, "sm")}<span class="who"><b>${esc(p.name)}${years(p)}</b><small>${esc(e.why?.[0]?.t || p.occ[0] || CAT[p.cat].label)}</small></span>${right}</a>` : `<div class="row"><span class="rk">${i + 1}</span><span class="who"><b>${esc(e.name)}</b></span>${right}</div>`; };
+const whyUrl = (e, d) => `/why/${e.slug}-${d}/`;
+for (const snap of days) {
+  const D = snap.day, isLatest = D === people.day;
+  // Freeze the headlines behind each spike into the day's snapshot the first time they are known.
+  let changed = false;
+  if (isLatest) for (const e of snap.top) { if (!e.why?.length) { const w = bySlug[e.slug] ? whyItems(bySlug[e.slug]).slice(0, 6) : []; if (w.length) { e.why = w; changed = true; } } }
+  if (changed) await writeFile(`data/days/${D}.json`, JSON.stringify(snap) + "\n");
+  const top10 = snap.top.slice(0, 10).filter(e => bySlug[e.slug]);
+  await simple(`/trending/${D}/`, `Most searched celebrities on ${niceDate(D)}`, `The 30 celebrities people looked up most on ${niceDate(D)}, with the headline behind each spike.`, `Most searched celebrities · ${niceDate(D)}`,
+    `Ranked by English Wikipedia page views for that day. The first ten each have a short explainer.`,
+    `<div class="cols2">${snap.top.map((e, i) => snapRow(e, i, `<span class="val">${num(e.day)}</span><span class="trend up">${e.spike >= 1.2 && e.views >= 30000 ? "×" + Math.min(99, e.spike) : ""}</span>`)).join("")}</div>
+<h2 style="margin-top:40px">Explainers</h2><ul class="nlist">${top10.map(e => `<li class="nrow"><a class="nt" href="${whyUrl(e, D)}">Why was ${esc(e.name)} trending?</a><span class="meta">${big(e.day)} searches</span></li>`).join("")}</ul><p class="hint" style="margin-top:20px"><a href="/archive/">All days, weeks and months →</a></p>`);
+  for (const [i, e] of top10.entries()) {
+    const p = bySlug[e.slug], w = e.why || [], sp = e.views >= 30000 && e.spike >= 1.5 ? Math.min(99, e.spike >= 10 ? Math.round(e.spike) : e.spike) : null;
+    const diedThen = p.died && p.died.length === 10 && Math.abs(Date.parse(D) - Date.parse(p.died)) < 8 * 864e5;
+    const age = p.died && p.born.length === 10 && p.died.length === 10 ? Math.floor((Date.parse(p.died) - Date.parse(p.born)) / (365.25 * 864e5)) : null;
+    const occs = p.occ.length ? p.occ : [{ Film: "film and television figure", Music: "music figure", Sport: "sports figure", Media: "media figure" }[p.cat]];
+    const list = (a) => a.length > 1 ? a.slice(0, -1).join(", ") + " and " + a[a.length - 1] : a[0];
+    const also = snap.top.filter(o => o.slug !== e.slug && bySlug[o.slug] && ((p.groups || []).some(g => (bySlug[o.slug].groups || []).includes(g)) || w.some(h => h.t.includes(o.name)) || (o.why || []).some(h => h.t.includes(p.name)))).slice(0, 5);
+    const paras = [
+      `${p.name} was the ${i === 0 ? "" : ord(i + 1) + " "}most searched celebrity on ${niceDate(D)}. The English Wikipedia article about ${p.name} was opened ${big(e.day)} times that day${sp ? `, about ${sp} times ${p.name}'s daily average for ${monthName(people.month)}` : ""}.`,
+      diedThen ? `${p.name} died on ${niceDate(p.died)}${age ? ` at the age of ${age}` : ""}, and the searches followed the news.` : "",
+      w.length ? `The coverage behind the spike: ${esc(w[0].s)} ran the headline “${w[0].t}”${w[1] ? `, and ${w[1].s} reported “${w[1].t}”` : ""}.${w.length > 2 ? ` ${w.length} outlets are linked below.` : ""}` : "No single headline explains the jump yet. This page fills in as outlets report.",
+      `${p.name} ${p.died ? "was" : "is"} ${/^[aeiou]/i.test(occs[0]) ? "an" : "a"} ${list(occs)}${p.place ? ` from ${p.place}` : ""}${p.groups ? `, ${p.died ? "and was" : "and"} a member of ${list(p.groups)}` : ""}${p.works.length ? `, best known for ${list(p.works.slice(0, 3))}` : ""}.`,
+      also.length ? `Searches also rose the same day for ${list(also.map(o => o.name))}.` : "",
+      p.views ? `For scale, the same article was opened ${big(p.views)} times in the whole of ${monthName(people.month)}.` : ""
+    ].filter(Boolean);
+    await emit(whyUrl(e, D), page({
+      path: whyUrl(e, D), img: p.photo?.src, title: `Why was ${p.name} trending on ${niceDate(D)}? | CelebsMap`,
+      desc: `${p.name} drew ${big(e.day)} searches on ${niceDate(D)}${sp ? `, ${sp} times the usual` : ""}. What happened, with sources.`,
+      ld: { "@context": "https://schema.org", "@type": "Article", headline: `Why was ${p.name} trending on ${niceDate(D)}?`, datePublished: D, about: { "@type": "Person", name: p.name }, publisher: { "@type": "Organization", name: "CelebsMap" } },
+      body: `<p class="crumb"><a href="/">Home</a> › <a href="/trending/${D}/">${niceDate(D)}</a> › ${esc(p.name)}</p>
+<section class="expl"><div class="exhead"><a href="${url(p)}" class="exface">${face(p, "xl")}</a><div><p class="kicker">Explainer · ${niceDate(D)}</p><h1 class="h1">Why was ${esc(p.name)} trending?</h1><div class="badges"><span class="badge hot">${big(e.day)} searches in one day</span>${sp ? `<span class="badge">×${sp} a normal day</span>` : ""}<span class="badge">#${i + 1} that day</span></div></div></div>
+<div class="prose exbody">${paras.map(t => `<p>${esc(t)}</p>`).join("")}</div>
+${w.length ? `<h2>Sources</h2><ul class="nlist">${w.map(it => `<li class="nrow">${ext(it, "nt")}${esc(it.t)}</a><span class="meta">${esc(it.s)}</span></li>`).join("")}</ul>` : ""}
+<p class="exlinks"><a class="more" href="${url(p)}">Full profile of ${esc(p.name)} →</a><a class="more" href="/trending/${D}/">Everyone who trended on ${niceDate(D)} →</a></p></section>
+${also.length ? `<section><h2>Also trending that day</h2><div class="pgrid">${also.map(o => card(bySlug[o.slug])).join("")}</div></section>` : ""}`
+    }));
+  }
+}
+// Weeks (Monday to Sunday), built from the daily snapshots.
+const weekKey = (D) => { const d = new Date(D + "T00:00:00Z"), dow = (d.getUTCDay() + 6) % 7; d.setUTCDate(d.getUTCDate() - dow + 3); const y = d.getUTCFullYear(), w = 1 + Math.round(((d - Date.UTC(y, 0, 4)) / 864e5 - 3 + ((new Date(Date.UTC(y, 0, 4)).getUTCDay() + 6) % 7)) / 7); return `${y}-W${String(w).padStart(2, "0")}`; };
+const weeks = {}; for (const snap of days) (weeks[weekKey(snap.day)] ||= []).push(snap);
+for (const [wk, list] of Object.entries(weeks)) {
+  const sum = {}; for (const snap of list) for (const e of snap.top) { const x = (sum[e.slug] ||= { slug: e.slug, name: e.name, day: 0, days: 0, why: e.why }); x.day += e.day; x.days++; if (!x.why && e.why) x.why = e.why; }
+  const top = Object.values(sum).sort((a, b) => b.day - a.day).slice(0, 30), from = list[0].day, to = list[list.length - 1].day;
+  await simple(`/trending/week/${wk}/`, `Most searched celebrities of the week, ${niceDate(from)} to ${niceDate(to)}`, `The celebrities people looked up most between ${niceDate(from)} and ${niceDate(to)}.`, `Most searched this week · ${niceDate(from)} – ${niceDate(to)}`,
+    `Daily Wikipedia page views added up across ${list.length} ${list.length === 1 ? "day" : "days"} of the week. Only days on which a person made the daily top 30 count.`,
+    `<div class="cols2">${top.map((e, i) => snapRow(e, i, `<span class="val">${num(e.day)}</span><span class="trend">${e.days} ${e.days === 1 ? "day" : "days"}</span>`)).join("")}</div><p class="hint" style="margin-top:20px">${list.map(sn => `<a href="/trending/${sn.day}/">${niceDate(sn.day)}</a>`).join(" · ")}</p>`);
+}
+for (const m of months) {
+  await simple(`/rankings/${m.month}/`, `Most searched celebrities of ${monthName(m.month)}`, `The 100 most searched celebrities of ${monthName(m.month)}, ranked by Wikipedia page views.`, `Most searched celebrities · ${monthName(m.month)}`,
+    "Ranked by how often each person's English Wikipedia article was opened during the month. Searches measure attention, not approval.",
+    `<div class="cols2">${m.top.map((e, i) => snapRow(e, i, `<span class="val">${num(e.views)}</span><span class="trend ${e.trend >= 0 ? "up" : "down"}">${e.trend == null ? "" : e.trend >= 999 ? "▲ 10×+" : `${e.trend >= 0 ? "▲" : "▼"} ${Math.abs(e.trend)}%`}</span>`)).join("")}</div>`);
+}
+await simple("/archive/", "Archive: every day, week and month", "Daily, weekly and monthly rankings of the most searched celebrities, with explainers for each day's top names.", "Archive", "Every day's most searched names with explainers, plus weekly and monthly rankings.",
+  `<div class="three"><div><h2>Days</h2>${days.slice().reverse().map(sn => `<a class="row" href="/trending/${sn.day}/"><span class="who"><b>${niceDate(sn.day)}</b><small>${esc(sn.top.slice(0, 3).map(e => e.name).join(", "))}</small></span></a>`).join("")}</div>
+<div><h2>Weeks</h2>${Object.entries(weeks).reverse().map(([wk, l]) => `<a class="row" href="/trending/week/${wk}/"><span class="who"><b>${niceDate(l[0].day)} – ${niceDate(l[l.length - 1].day)}</b><small>${l.length} ${l.length === 1 ? "day" : "days"} recorded</small></span></a>`).join("")}</div>
+<div><h2>Months</h2>${months.slice().reverse().map(m => `<a class="row" href="/rankings/${m.month}/"><span class="who"><b>${monthName(m.month)}</b><small>${esc(m.top.slice(0, 3).map(e => e.name).join(", "))}</small></span></a>`).join("")}</div></div>`);
+
+// ---------- Compare two people, and the daily share card ----------
+await writeFile("data/compare.json", JSON.stringify(current.map(p => [p.name, p.slug, p.cat, p.views, p.rank, p.born, p.died || "", p.awardsN || 0, p.nomsN || 0, p.since || "", p.country || "", p.photo?.src || "", initials(p.name), (p.series || []).map(x => x[1]), p.occ[0] || CAT[p.cat].label, p.day || 0])));
+await simple("/compare/", "Compare two celebrities", "Put two celebrities side by side: searches, awards, career length and a year of attention.", "Compare two stars", "Pick any two names to see them side by side.",
+  `<div class="cmpick"><label>First<input id="ca" list="cnames" placeholder="Type a name" autocomplete="off"></label><span aria-hidden="true">vs</span><label>Second<input id="cb" list="cnames" placeholder="Type a name" autocomplete="off"></label><datalist id="cnames"></datalist></div>
+<div id="cmp" class="cmp" data-month="${monthName(people.month)}"><p class="empty">Loading…</p></div><script src="/assets/compare.js?v=${VER}" defer></script>`);
+const shareTop = (days.length ? days[days.length - 1].top : []).slice(0, 5);
+await writeFile("data/share.json", JSON.stringify({ day: people.day, label: people.day ? niceDate(people.day) : "", top: shareTop.map(e => ({ name: e.name, day: e.day, spike: e.views >= 30000 && e.spike >= 1.5 ? Math.min(99, Math.round(e.spike)) : 0, years: bySlug[e.slug]?.died ? `${bySlug[e.slug].born.slice(0, 4)}–${bySlug[e.slug].died.slice(0, 4)}` : "" })) }));
+await simple("/share/", "Daily share card", "A ready-made image and caption of today's most searched celebrities.", "Daily share card", "Today's top five as an image for Instagram or X, with a caption. Text only, so it is free to post anywhere.",
+  `<div class="sharewrap"><canvas id="card" width="1080" height="1350" role="img" aria-label="Today's five most searched celebrities"></canvas><div><button type="button" class="morebtn" id="dl">Download image</button><h2 style="margin-top:28px">Caption</h2><textarea id="cap" rows="9" readonly></textarea><button type="button" class="morebtn" id="cp">Copy caption</button></div></div><script src="/assets/share.js?v=${VER}" defer></script>`, { noindex: true });
+
 // ---------- Data files, sitemap ----------
 await writeFile("data/search.json", JSON.stringify(P.map(p => [p.name, p.slug, CAT[p.cat].label])));
 await writeFile("data/faces.json", JSON.stringify(Object.fromEntries(P.map(p => [p.slug, [p.name, p.cat, initials(p.name), p.photo?.src || "", p.photo?.srcS || p.photo?.src || ""]]))));
 await writeFile("data/ids.json", JSON.stringify(P.map(p => p.id)));
 await writeFile("data/places.json", JSON.stringify(current.filter(p => p.ll).map(p => [p.name, p.slug, p.ll[0], p.ll[1], p.cat, p.place])));
-const indexable = out.filter(p => !["/privacy/", "/impressum/"].includes(p));
+const indexable = out.filter(p => !["/privacy/", "/impressum/", "/share/"].includes(p));
 await writeFile("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${indexable.map(p => `<url><loc>${SITE}${p}</loc><lastmod>${people.updated.slice(0, 10)}</lastmod></url>`).join("\n")}\n</urlset>\n`);
 await writeFile("robots.txt", LIVE ? `User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: ${SITE}/sitemap.xml\n` : "User-agent: *\nDisallow: /\n");
 await writeFile("404.html", page({ path: "/404", title: "Page not found | CelebsMap", desc: "Page not found.", noindex: true, body: `<section><h1 class="h1">Page not found</h1><p class="hint wide">That page does not exist. Try the search box or go back to the <a href="/">homepage</a>.</p></section>` }));

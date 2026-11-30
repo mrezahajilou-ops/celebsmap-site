@@ -24,7 +24,7 @@ const stillInNews = new Set(newsItems.filter(i => Date.now() - new Date(i.d) < 4
 const keep = old.people.filter(p => stillInNews.has(p.slug)).map(p => p.wiki.replace(/_/g, " "));
 const extraTitles = [...new Set([...headlineNames(newsItems), ...keep])];
 console.log("names seen in recent headlines, to check:", extraTitles.length, extraTitles.slice(0, 12).join(", "));
-const data = await collectPeople(getJson, { limit: 300, extraTitles, log: console.log });
+const data = await collectPeople(getJson, { limit: 300, extraTitles, days: 10, extraLimit: 600, log: console.log });
 if (data.people.length < 80) { console.log("too few people, keeping the previous file"); process.exit(0); }
 
 // Copy each accepted photo (640 px wide) into img/. A failed download simply leaves the designed initials card.
@@ -71,8 +71,17 @@ console.log(`photos: ${got} downloaded, ${kept} unchanged, ${failed} failed`);
 await writeFile("data/from-news.json", JSON.stringify({ at: data.updated, checked: data.fromNews }, null, 1) + "\n");
 console.log("added from headlines:", data.fromNews.filter(x => x.added).map(x => x.name).join(", ") || "none");
 delete data.fromNews;
+// Permanent snapshots for the archive: the day's most searched, and the month's ranking.
+if (data.day) {
+  await mkdir("data/days", { recursive: true });
+  const f = `data/days/${data.day}.json`, prev = JSON.parse(await readFile(f, "utf8").catch(() => "{}"));
+  const top = data.people.filter(p => p.day).sort((x, y) => y.day - x.day).slice(0, 30).map(p => ({ slug: p.slug, name: p.name, cat: p.cat, day: p.day, views: p.views, spike: p.spike, died: p.died || null, why: (prev.top || []).find(x => x.slug === p.slug)?.why || null }));
+  await writeFile(f, JSON.stringify({ day: data.day, top }) + "\n");
+}
+await mkdir("data/months", { recursive: true });
+await writeFile(`data/months/${data.month}.json`, JSON.stringify({ month: data.month, top: data.people.slice(0, 100).map(p => ({ slug: p.slug, name: p.name, cat: p.cat, views: p.views, trend: p.trend, died: p.died || null })) }) + "\n");
 const now = new Set(data.people.map(p => p.slug));
-const stale = old.people.filter(p => !now.has(p.slug)).map(p => ({ ...p, stale: true, rank: null, trend: null })).slice(0, 1500);
+const stale = old.people.filter(p => !now.has(p.slug)).map(p => ({ ...p, stale: true, rank: null, trend: null })).slice(0, 4000);
 data.people.push(...stale);
 await writeFile("data/people.json", JSON.stringify(data) + "\n");
 console.log("wrote data/people.json:", now.size, "current +", stale.length, "earlier");
