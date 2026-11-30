@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T09:32:23.818Z",
+ "at": "2026-11-30T11:15:03.160Z",
  "checked": [
   {
    "name": "Huw Edwards",
@@ -20,6 +20,11 @@
    "name": "Hunger Games",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Denis Villeneuve",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "James Bond",
@@ -87,7 +92,17 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Hannah Fry",
+   "added": true,
+   "note": "Media"
+  },
+  {
    "name": "Ian McKellen",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Russell Brand",
    "added": true,
    "note": "Film"
   },
@@ -132,6 +147,11 @@
    "note": "Music"
   },
   {
+   "name": "Olivia Colman",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Harry Styles",
    "added": true,
    "note": "Music"
@@ -143,6 +163,11 @@
   },
   {
    "name": "Leonardo DiCaprio",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Dwayne Johnson",
    "added": true,
    "note": "Film"
   },
@@ -163,6 +188,11 @@
   },
   {
    "name": "Danny Trejo",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Natalie Wood",
    "added": true,
    "note": "Film"
   },
