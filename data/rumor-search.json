@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T10:27:03.995Z",
+ "at": "2026-11-30T10:39:09.231Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -27,7 +27,8 @@
   }
  ],
  "fromTrustedOutlets": 12,
- "keptOnRadar": 0,
+ "fromPersonSearches": 2,
+ "keptOnRadar": 2,
  "sample": [
   "Polygon.com | Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie",
   "Page Six | Exclusive | Crew of ‘Live 2 Die’ film say they’re still unpaid months after aborted shoot",
@@ -36,6 +37,6 @@
   "Yahoo Sports | Heat’s Zach LaVine Hopes Take Hit After Star’s Blunt Response to Rumors",
   "Yahoo Sports | Zach LaVine Disputes Report He Wants Trade From Kings",
   "Yahoo Sports | Kings’ Zach LaVine calls out ‘media with no credibility’ after Bulls insider’s trade report",
-  "Yahoo Sports | Tyreek Hill Update: Agent Confirms No Clearance For Chiefs Rumors"
+  "Polygon.com | Game of Thrones Star Officially Confirms His Marvel Character's Fate in the MCU"
  ]
 }
