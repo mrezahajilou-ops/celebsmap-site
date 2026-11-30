@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T18:24:36.392Z",
+ "at": "2026-11-30T18:36:55.689Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -15,28 +15,28 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 2
+   "found": 5
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 3
+   "found": 7
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 5
+   "found": 6
   }
  ],
- "fromTrustedOutlets": 11,
+ "fromTrustedOutlets": 19,
  "fromPersonSearches": 15,
  "keptOnRadar": 19,
  "sample": [
   "Polygon.com | Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie",
   "Complex | Whitney Cummings Playfully Shuts Down Miranda Cosgrove and Awkwafina Dating Rumors",
   "Us Weekly | DWTS’ Sharna Burgess and Brian Austin Green Shut Down Split Speculation: ‘Calm Down’",
+  "Page Six | ‘DWTS’ pro Sharna Burgess finally addresses Brian Austin Green split speculation",
+  "Entertainment Weekly | ‘DWTS’ pro Sharna Burgess responds to Brian Austin Green split rumors",
+  "Complex | MGK Brings Oldest Daughter Casie to Dinner With Dakota Johnson",
   "Yahoo Sports | LaVine Bluntly Rejects Buyout Rumors, Heat Deal Fades",
-  "Yahoo | Al-Ahli star Ivan Toney shuts down Premier League return rumours amid Newcastle, Man Utd and Tottenham links",
-  "Yahoo Sports | Heat’s Zach LaVine Hopes Take Hit After Star’s Blunt Response to Rumors",
-  "Polygon.com | Game of Thrones Star Officially Confirms His Marvel Character's Fate in the MCU",
-  "Sky Sports | Transfer Centre LIVE! Football transfer news, updates and rumours"
+  "Yahoo Sports | Heat’s Zach LaVine Hopes Take Hit After Star’s Blunt Response to Rumors"
  ]
 }
