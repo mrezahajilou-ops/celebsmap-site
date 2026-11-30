@@ -111,6 +111,11 @@ const rateable = (trending.length ? trending : current).filter(p => !p.died).sli
 const starsBtns = [1, 2, 3, 4, 5].map(n => `<button type="button" data-star="${n}" aria-label="Rate ${n} out of 5"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg></button>`).join("");
 await writeFile("data/game.json", JSON.stringify(current.filter(p => p.views >= 30000).slice(0, 160).map(p => [p.name, p.slug, p.views, p.photo?.src || "", p.cat, initials(p.name), p.occ[0] || CAT[p.cat].label])));
 
+// Snapshots for the archive (loaded early: profiles link to their explainer).
+const loadDir = async (dir) => { const out = []; for (const f of (await readdir(dir).catch(() => [])).filter(f => f.endsWith(".json")).sort()) { try { out.push(JSON.parse(await readFile(`${dir}/${f}`, "utf8"))); } catch (e) {} } return out; };
+const days = await loadDir("data/days"), months = await loadDir("data/months");
+const explained = new Set(days.flatMap(sn => sn.top.slice(0, 10).filter(e => bySlug[e.slug]).map(e => e.slug + "-" + sn.day)));
+
 await emit("/", page({
   path: "/", title: "CelebsMap — who the world is searching for today, and why",
   desc: "See which celebrities people are looking up right now and the news behind it: live headlines, a rumor radar with sources, rankings, fan ratings and a timeline for every name.",
@@ -171,10 +176,6 @@ ${Object.entries(CAT).map(([k, c]) => { const list = current.filter(p => p.cat =
 </section>`
 }));
 
-// Snapshots for the archive (loaded early: profiles link to their explainer).
-const loadDir = async (dir) => { const out = []; for (const f of (await readdir(dir).catch(() => [])).filter(f => f.endsWith(".json")).sort()) { try { out.push(JSON.parse(await readFile(`${dir}/${f}`, "utf8"))); } catch (e) {} } return out; };
-const days = await loadDir("data/days"), months = await loadDir("data/months");
-const explained = new Set(days.flatMap(sn => sn.top.slice(0, 10).filter(e => bySlug[e.slug]).map(e => e.slug + "-" + sn.day)));
 
 // ---------- Profiles ----------
 for (const p of P) {
