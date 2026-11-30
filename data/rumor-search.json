@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T16:39:21.173Z",
+ "at": "2026-11-30T17:03:59.238Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,14 +19,14 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 2
+   "found": 7
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
    "found": 4
   }
  ],
- "fromTrustedOutlets": 10,
+ "fromTrustedOutlets": 15,
  "fromPersonSearches": 9,
  "keptOnRadar": 12,
  "sample": [
@@ -35,8 +35,8 @@
   "Page Six | ‘DWTS’ pro Sharna Burgess finally addresses Brian Austin Green split speculation",
   "Complex | MGK Brings Oldest Daughter Casie to Dinner With Dakota Johnson",
   "Yahoo Sports | LaVine Bluntly Rejects Buyout Rumors, Heat Deal Fades",
-  "Yahoo | Al-Ahli star Ivan Toney shuts down Premier League return rumours amid Newcastle, Man Utd and Tottenham links",
-  "Polygon.com | Game of Thrones Star Officially Confirms His Marvel Character's Fate in the MCU",
-  "Sky Sports | Transfer Centre LIVE! Football transfer news, updates and rumours"
+  "Goal.com | Al-Ahli star Ivan Toney shuts down Premier League return rumours amid Newcastle, Man Utd and Tottenham links",
+  "Yahoo Sports | Heat’s Zach LaVine Hopes Take Hit After Star’s Blunt Response to Rumors",
+  "People.com | Lorenzo Lamas Denies Plastic Surgery Speculation, Reveals the One Procedure He’s Had Done"
  ]
 }
