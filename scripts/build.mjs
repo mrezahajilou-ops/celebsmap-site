@@ -412,7 +412,7 @@ await simple("/share/", "Daily share card", "A ready-made image and caption of t
 
 
 // ---------- Hubs: birthdays, remembered, countries, A-Z ----------
-const prow = (p, text) => `<a class="row" href="${url(p)}"><span class="rk"></span>${face(p, "sm")}<span class="who"><b>${esc(p.name)}${years(p)}</b><small>${esc(text)}</small></span></a>`;
+const prow = (p, text) => `<a class="row" href="${url(p)}">${face(p, "sm")}<span class="who"><b>${esc(p.name)}${years(p)}</b><small>${esc(text)}</small></span></a>`;
 const occOf = (p) => p.occ[0] || CAT[p.cat].label;
 const byViews = (a, b) => (b.views || 0) - (a.views || 0);
 const dated = P.filter(p => p.born.length === 10);
@@ -449,7 +449,7 @@ const onDay = (md) => dated.filter(p => p.born.slice(5) === md).sort(byViews);
 {
   const cs = [...countryPages].sort((a, b) => countryAll[b].length - countryAll[a].length);
   await simple("/from/", "Celebrities by country", `Where the most searched stars come from: ${cs.slice(0, 5).map(c => `${c} (${countryAll[c].length})`).join(", ")} and ${Math.max(0, cs.length - 5)} more countries.`, "Celebrities by country", "Pick a country to see its most searched actors, musicians, athletes and presenters.",
-    `<div class="cols">${cs.map(c => `<a class="row" href="/from/${slugOf(c)}/"><span class="rk"></span><span class="who"><b>${esc(c)}</b><small>${countryAll[c].length} names · ${esc(countryAll[c].slice().sort(byViews).slice(0, 3).map(p => p.name).join(", "))}</small></span></a>`).join("")}</div><p class="hint" style="margin-top:18px"><a href="/map/">Open the birthplace map →</a></p>`, { mod: people.updated });
+    `<div class="cols">${cs.map(c => `<a class="row" href="/from/${slugOf(c)}/"><span class="who"><b>${esc(c)}</b><small>${countryAll[c].length} names · ${esc(countryAll[c].slice().sort(byViews).slice(0, 3).map(p => p.name).join(", "))}</small></span></a>`).join("")}</div><p class="hint" style="margin-top:18px"><a href="/map/">Open the birthplace map →</a></p>`, { mod: people.updated });
   for (const c of cs) {
     const list = countryAll[c].slice().sort(byViews), cats = Object.entries(CAT).map(([k, v]) => [v.label, list.filter(p => p.cat === k).length]).filter(x => x[1]);
     await simple(`/from/${slugOf(c)}/`, `Celebrities from ${c}: the most searched stars`, `${list.length} actors, musicians and athletes from ${c}, ranked by how often people look them up: ${list.slice(0, 4).map(p => p.name).join(", ")}${list.length > 4 ? " and more" : ""}.`, `Celebrities from ${esc(c)}`, `${list.length} of the names CelebsMap tracks come from ${esc(c)} (${cats.map(([l, n]) => `${n} in ${l.toLowerCase()}`).join(", ")}). Most searched first.`,
