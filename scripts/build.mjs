@@ -36,7 +36,8 @@ for (const p of P) {
 const byId = Object.fromEntries(P.map(p => [p.id, p]));
 // Film, TV and music credits (data/works.json), merged with the "notable work" list from Wikidata.
 const worksData = JSON.parse(await readFile("data/works.json", "utf8").catch(() => "{}"));
-for (const p of P) { p.credits = (worksData[p.id]?.w || []).filter(w => w[0]); p.works = [...new Set([...(p.works || []), ...p.credits.map(w => w[0])])].slice(0, 8); }
+// Films and albums lead: cast lists of long-running series include one-off guest parts.
+for (const p of P) { p.notable = (p.works || []).slice(); p.credits = (worksData[p.id]?.w || []).filter(w => w[0]).map((w, i) => [w, i]).sort((a, b) => (/^(Film|Album)$/.test(a[0][2]) ? 0 : 1) - (/^(Film|Album)$/.test(b[0][2]) ? 0 : 1) || a[1] - b[1]).map(x => x[0]); p.works = [...new Set([...(p.works || []), ...p.credits.map(w => w[0])])].slice(0, 8); }
 const groupMap = {}, teamMap = {}, mdMap = {};
 for (const p of P) { for (const g of p.groups || []) (groupMap[g] ||= []).push(p); if (p.team && !p.died) (teamMap[p.team[0]] ||= []).push(p); if (p.born.length === 10) (mdMap[p.born.slice(5)] ||= []).push(p); }
 const money = (v) => v >= 1e9 ? `$${(v / 1e9).toFixed(v >= 1e10 ? 0 : 1).replace(/\.0$/, "")} billion` : `$${Math.round(v / 1e6)} million`;
@@ -243,7 +244,7 @@ for (const p of P) {
   const rcard = (q, label) => `<a class="pcard" href="${url(q)}">${face(q, "md")}<b>${esc(q.name)}</b><small>${esc(label)}</small></a>`;
   const qa = [
     age != null ? [p.died ? `How old was ${p.name}?` : `How old is ${p.name}?`, p.died ? `${esc(p.name)} died on ${niceDate(p.died)} at the age of ${age}. ${esc(p.name)} was born on ${niceDate(p.born)}${p.place ? ` in ${esc(p.place)}` : ""}.` : `${esc(p.name)} is ${age} years old, born on ${niceDate(p.born)}${p.place ? ` in ${esc(p.place)}` : ""}.${nextB}`] : null,
-    cr.length >= 2 ? [`What is ${p.name} known for?`, `The most widely covered ${p.cat === "Music" ? "releases" : "credits"} on record for ${esc(p.name)} are ${cr.slice(0, 5).map(crText).join(", ")}.`] : null,
+    p.notable.length >= 2 ? [`What is ${p.name} known for?`, `${esc(p.name)} is best known for ${esc(list(p.notable.slice(0, 5)))}, according to Wikidata.`] : cr.length >= 2 ? [`What has ${p.name} ${p.cat === "Music" ? "released" : "been in"}?`, `${p.cat === "Music" ? "Releases" : "Credits"} on record for ${esc(p.name)} include ${cr.slice(0, 5).map(crText).join(", ")}.`] : null,
     p.worth ? [`What is ${p.name}'s net worth?`, `Wikidata records an estimated net worth of ${money(p.worth.v)} for ${esc(p.name)}${p.worth.y ? ` (${p.worth.y})` : ""}. Estimates like this differ from source to source.`] : null,
     p.height ? [`How tall ${p.died ? "was" : "is"} ${p.name}?`, `${esc(p.name)} ${p.died ? "was" : "is"} ${tall(p.height)} tall, according to Wikidata.`] : null,
     curSp.length || partner.length || exSp.length ? [p.died ? `Who was ${p.name} married to?` : `Is ${p.name} married?`, [curSp.length ? `${esc(p.name)} is married to ${curSp.map(x => person(x) + since(x)).join(" and ")}.` : "", partner.length ? `${esc(p.name)}'s partner is ${partner.map(person).join(" and ")}.` : "", exSp.length ? `${curSp.length || partner.length ? "Earlier marriages" : p.died ? `${esc(p.name)} was married to` : `${esc(p.name)} was previously married to`}${curSp.length || partner.length ? ": " : " "}${exSp.map(x => person(x) + span(x)).join(", ")}.` : "", "Source: Wikidata."].filter(Boolean).join(" ")] : null,
@@ -306,7 +307,7 @@ ${s.length > 2 ? `<section><div class="shead"><h2>Attention over the last 12 mon
 ${qa.length ? `<div class="qa"><h2>Quick answers about ${esc(p.name)}</h2>${qa.map(([q, a]) => `<h3>${esc(q)}</h3><p>${a}</p>`).join("")}</div>` : ""}
 <div data-live-person="${p.slug}" data-name="${esc(p.name)}"><h2>Latest news</h2>${myNews.length ? `<ul class="nlist">${myNews.map(newsRow).join("")}</ul>` : `<p class="empty">No headlines about ${esc(p.name)} in the last three weeks.</p>`}</div>
 <div data-live-prumors><h2>Rumors and reports</h2>${myRumors.length ? `<div class="rgrid one">${myRumors.map(rumorCard).join("")}</div>` : `<p class="empty">Nothing on the radar for ${esc(p.name)} right now.</p>`}</div>
-${cr.length ? `<div><h2>${p.cat === "Music" ? "Best-known releases" : "Best-known credits"}</h2><ul class="credits">${cr.map(w => `<li><b>${esc(w[0])}</b><small>${[w[2], w[1]].filter(Boolean).join(" · ")}</small></li>`).join("")}</ul><p class="hint">From Wikidata, ordered by how widely each title is covered.</p></div>` : p.works.length ? `<div><h2>Known for</h2><div class="tags">${p.works.map(w => `<span>${esc(w)}</span>`).join("")}</div></div>` : ""}
+${cr.length ? `<div><h2>${p.cat === "Music" ? "Releases" : "Film and TV credits"}</h2><ul class="credits">${cr.map(w => `<li><b>${esc(w[0])}</b><small>${[w[2], w[1]].filter(Boolean).join(" · ")}</small></li>`).join("")}</ul><p class="hint">A selection from Wikidata, not a complete list.</p></div>` : p.works.length ? `<div><h2>Known for</h2><div class="tags">${p.works.map(w => `<span>${esc(w)}</span>`).join("")}</div></div>` : ""}
 </div>
 <aside><h2>Timeline</h2><ol class="tl">${tl.map(t => `<li${t.hot ? ' class="hot"' : ""}><b>${t.y}</b><span>${esc(t.t)}</span><small>${esc(t.n)}</small></li>`).join("")}</ol></aside>
 </section>
