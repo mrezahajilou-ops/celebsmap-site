@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T19:51:14.975Z",
+ "at": "2026-11-30T20:03:34.702Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -15,11 +15,11 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 3
+   "found": 6
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 7
+   "found": 4
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
@@ -28,15 +28,15 @@
  ],
  "fromTrustedOutlets": 16,
  "fromPersonSearches": 14,
- "keptOnRadar": 21,
+ "keptOnRadar": 25,
  "sample": [
   "Polygon.com | Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie",
   "Complex | Whitney Cummings Playfully Shuts Down Miranda Cosgrove and Awkwafina Dating Rumors",
+  "Parade Magazine | Miranda Cosgrove and Awkwafina Are at the Center of Dating Rumors — Whitney Cummings Isn't Having It",
   "Page Six | ‘DWTS’ pro Sharna Burgess finally addresses Brian Austin Green split speculation",
   "Us Weekly | DWTS’ Sharna Burgess and Brian Austin Green Shut Down Split Speculation: ‘Calm Down’",
-  "Entertainment Weekly | ‘DWTS’ pro Rylee Arnold confirms split from Walker Lyons, denies Connor Wood rumors",
-  "Yahoo Sports | LaVine Bluntly Rejects Buyout Rumors, Heat Deal Fades",
-  "Yahoo Sports | Heat’s Zach LaVine Hopes Take Hit After Star’s Blunt Response to Rumors",
-  "People.com | Lorenzo Lamas Denies Plastic Surgery Speculation, Reveals the One Procedure He’s Had Done"
+  "Yahoo News Singapore | Why Do People Think Miranda Cosgrove And Awkwafina Are Dating? The Viral Rumors, Edits And Memes Explained",
+  "Entertainment Weekly | ‘DWTS’ pro Sharna Burgess responds to Brian Austin Green split rumors",
+  "Yahoo | DWTS’ Rylee Arnold, BYU football star Walker Lyons split; deny Connor Wood rumors"
  ]
 }
