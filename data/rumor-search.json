@@ -1,41 +1,42 @@
 {
- "at": "2026-11-30T12:43:05.595Z",
+ "at": "2026-11-30T12:55:24.172Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "error": "Error: HTTP 503"
+   "found": 0
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
-   "error": "Error: HTTP 503"
+   "found": 0
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
-   "error": "Error: HTTP 503"
+   "found": 0
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "error": "Error: HTTP 503"
+   "found": 1
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "error": "Error: HTTP 503"
+   "found": 5
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "error": "Error: HTTP 503"
+   "found": 5
   }
  ],
- "fromTrustedOutlets": 0,
+ "fromTrustedOutlets": 11,
  "fromPersonSearches": 7,
  "keptOnRadar": 8,
  "sample": [
-  "Parade Magazine | Dwayne Johnson Sparks Retirement Rumors After Leaving 2 Personal Items in WWE Ring During Emotional Return",
-  "Collider | David Fincher and Brad Pitt Are Officially Eyeing a Brand-New Movie Genre for Their Next Team-Up",
-  "Yahoo Sports | NFL teams reportedly make decision on Aaron Rodgers after Steelers exit",
-  "Yahoo Sports | Major Update Emerges on Ravens-Aaron Rodgers Rumors",
-  "Yahoo Sports | ‘I’m going to expose everything’: Aaron Rodgers reportedly issued warning to Mike McCarthy",
-  "Yahoo Lifestyle Canada | Russell Brand Reportedly Given Unusual Nickname Behind Bars, According to Sources",
-  "Yahoo | Katy Perry Fears Justin Trudeau Will Eventually Tire of Being Linked to Russell Brand: ‘Horrible Stuff’"
+  "Complex | MGK Brings Oldest Daughter Casie to Dinner With Dakota Johnson",
+  "Yahoo Sports | LaVine Bluntly Rejects Buyout Rumors, Heat Deal Fades",
+  "People.com | Lorenzo Lamas Denies Plastic Surgery Speculation, Reveals the One Procedure He’s Had Done",
+  "Yahoo Sports | Heat’s Zach LaVine Hopes Take Hit After Star’s Blunt Response to Rumors",
+  "Yahoo Sports | Zach LaVine Disputes Report He Wants Trade From Kings",
+  "Yahoo Sports | Kings’ Zach LaVine calls out ‘media with no credibility’ after Bulls insider’s trade report",
+  "Polygon.com | Game of Thrones Star Officially Confirms His Marvel Character's Fate in the MCU",
+  "Yahoo Sports | Tyreek Hill Update: Agent Confirms No Clearance For Chiefs Rumors"
  ]
 }
