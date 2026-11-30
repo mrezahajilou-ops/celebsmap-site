@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T18:49:17.642Z",
+ "at": "2026-11-30T19:01:36.321Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,16 +19,16 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 3
+   "found": 6
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 5
+   "found": 4
   }
  ],
- "fromTrustedOutlets": 14,
- "fromPersonSearches": 14,
- "keptOnRadar": 18,
+ "fromTrustedOutlets": 16,
+ "fromPersonSearches": 15,
+ "keptOnRadar": 19,
  "sample": [
   "Polygon.com | Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie",
   "Complex | Whitney Cummings Playfully Shuts Down Miranda Cosgrove and Awkwafina Dating Rumors",
@@ -37,6 +37,6 @@
   "Page Six | ‘DWTS’ pro Sharna Burgess finally addresses Brian Austin Green split speculation",
   "Complex | MGK Brings Oldest Daughter Casie to Dinner With Dakota Johnson",
   "Yahoo Sports | LaVine Bluntly Rejects Buyout Rumors, Heat Deal Fades",
-  "Yahoo | Al-Ahli star Ivan Toney shuts down Premier League return rumours amid Newcastle, Man Utd and Tottenham links"
+  "Yahoo Sports | Heat’s Zach LaVine Hopes Take Hit After Star’s Blunt Response to Rumors"
  ]
 }
