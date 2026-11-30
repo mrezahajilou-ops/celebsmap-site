@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T23:16:48.065Z",
+ "at": "2026-11-30T23:29:09.031Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -15,28 +15,28 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 7
+   "found": 5
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 4
+   "found": 10
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 3
+   "found": 4
   }
  ],
- "fromTrustedOutlets": 16,
- "fromPersonSearches": 24,
+ "fromTrustedOutlets": 21,
+ "fromPersonSearches": 25,
  "keptOnRadar": 33,
  "sample": [
   "Yahoo Sports | Brewers reportedly in talks with right-hander Nick Pivetta",
   "Polygon.com | Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie",
   "Parade Magazine | Miranda Cosgrove and Awkwafina Are at the Center of Dating Rumors — Whitney Cummings Isn't Having It",
   "Complex | Whitney Cummings Playfully Shuts Down Miranda Cosgrove and Awkwafina Dating Rumors",
-  "Page Six | ‘DWTS’ pro Sharna Burgess finally addresses Brian Austin Green split speculation",
   "Us Weekly | DWTS’ Rylee Arnold Breaks Silence on Connor Wood Romance Rumors After Walker Lyons Split",
+  "Page Six | ‘DWTS’ pro Sharna Burgess finally addresses Brian Austin Green split speculation",
   "Us Weekly | DWTS’ Sharna Burgess and Brian Austin Green Shut Down Split Speculation: ‘Calm Down’",
-  "Entertainment Weekly | ‘DWTS’ pro Sharna Burgess responds to Brian Austin Green split rumors"
+  "Entertainment Weekly | ‘DWTS’ pro Rylee Arnold confirms split from Walker Lyons, denies Connor Wood rumors"
  ]
 }
