@@ -1,9 +1,9 @@
 {
- "at": "2026-11-30T12:05:21.472Z",
+ "at": "2026-11-30T12:29:44.174Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 2
+   "found": 1
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
@@ -26,17 +26,17 @@
    "found": 6
   }
  ],
- "fromTrustedOutlets": 13,
+ "fromTrustedOutlets": 12,
  "fromPersonSearches": 7,
  "keptOnRadar": 8,
  "sample": [
   "Polygon.com | Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie",
-  "Page Six | Exclusive | Crew of ‘Live 2 Die’ film say they’re still unpaid months after aborted shoot",
   "Yahoo Sports | LaVine Bluntly Rejects Buyout Rumors, Heat Deal Fades",
-  "People.com | Lorenzo Lamas Denies Plastic Surgery Speculation, Reveals the One Procedure He’s Had Done",
   "Yahoo Sports | Heat’s Zach LaVine Hopes Take Hit After Star’s Blunt Response to Rumors",
+  "People.com | Lorenzo Lamas Denies Plastic Surgery Speculation, Reveals the One Procedure He’s Had Done",
   "Yahoo Sports | Zach LaVine Disputes Report He Wants Trade From Kings",
   "Yahoo Sports | Kings’ Zach LaVine calls out ‘media with no credibility’ after Bulls insider’s trade report",
-  "Polygon.com | Game of Thrones Star Officially Confirms His Marvel Character's Fate in the MCU"
+  "The Times of India | Aishwarya Sharma unfollows Neil Bhatt on social media, removes pictures together amid divorce rumours",
+  "Yahoo Sports | Tyreek Hill Update: Agent Confirms No Clearance For Chiefs Rumors"
  ]
 }
