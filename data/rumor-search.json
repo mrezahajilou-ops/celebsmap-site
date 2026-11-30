@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T20:03:34.702Z",
+ "at": "2026-11-30T20:15:54.591Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -15,7 +15,7 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 6
+   "found": 7
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
@@ -26,8 +26,8 @@
    "found": 5
   }
  ],
- "fromTrustedOutlets": 16,
- "fromPersonSearches": 14,
+ "fromTrustedOutlets": 17,
+ "fromPersonSearches": 15,
  "keptOnRadar": 25,
  "sample": [
   "Polygon.com | Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie",
@@ -37,6 +37,6 @@
   "Us Weekly | DWTS’ Sharna Burgess and Brian Austin Green Shut Down Split Speculation: ‘Calm Down’",
   "Yahoo News Singapore | Why Do People Think Miranda Cosgrove And Awkwafina Are Dating? The Viral Rumors, Edits And Memes Explained",
   "Entertainment Weekly | ‘DWTS’ pro Sharna Burgess responds to Brian Austin Green split rumors",
-  "Yahoo | DWTS’ Rylee Arnold, BYU football star Walker Lyons split; deny Connor Wood rumors"
+  "Complex | MGK Brings Oldest Daughter Casie to Dinner With Dakota Johnson"
  ]
 }
