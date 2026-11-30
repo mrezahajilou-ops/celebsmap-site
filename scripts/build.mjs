@@ -182,7 +182,13 @@ for (const p of P) {
   const list = (a) => a.length > 1 ? a.slice(0, -1).join(", ") + " and " + a[a.length - 1] : a[0];
   const about = [
     `${p.name} ${p.died ? "was" : "is"} ${/^[aeiou]/i.test(occs[0]) ? "an" : "a"} ${list(occs)}, born ${p.born.length === 4 ? "in " : "on "}${niceDate(p.born)}${p.place ? ` in ${p.place}` : ""}${p.died ? `, who died ${p.died.length === 4 ? "in " : "on "}${niceDate(p.died)}` : ""}.`,
-    p.works.length ? `${p.died ? "Best" : "Best"} known for ${list(p.works.slice(0, 5))}.` : "",
+    p.works.length ? `Best known for ${list(p.works.slice(0, 5))}.` : "",
+    p.team ? `${p.died ? "Played" : "Plays"}${p.pos ? ` as a ${p.pos[0]}` : ""} for ${p.team[0]}.` : "",
+    p.groups ? `${p.died ? "Was" : "Is"} a member of ${list(p.groups)}.` : "",
+    p.genres ? `The music is usually filed under ${list(p.genres)}${p.labels ? `, released through ${list(p.labels)}` : ""}.` : "",
+    p.since ? `Active since ${p.since}.` : "",
+    p.edu ? `Studied at ${list(p.edu)}.` : "",
+    p.awardsN || p.nomsN ? `Wikidata records ${[p.awardsN ? `${p.awardsN} award${p.awardsN === 1 ? "" : "s"}` : "", p.nomsN ? `${p.nomsN} nomination${p.nomsN === 1 ? "" : "s"}` : ""].filter(Boolean).join(" and ")} for ${p.name}.` : "",
     p.awards.length ? `Honours on record include ${list([...new Set(p.awards.map(a => a.t))].slice(0, 4))}.` : "",
     p.stale ? "" : `In ${monthName(people.month)} the Wikipedia article about ${p.name} was opened ${p.views.toLocaleString("en-US")} times, which puts ${p.name} at number ${p.rank} among the ${current.length} names CelebsMap tracks${p.trend != null ? (p.trend >= 999 ? ", more than ten times the month before" : `, ${p.trend >= 0 ? "up" : "down"} ${Math.abs(p.trend)}% on the month before`) : ""}.`
   ].filter(Boolean);
@@ -204,7 +210,7 @@ for (const p of P) {
 <div class="badges">${p.rank ? `<span class="badge${p.rank === 1 && !p.died ? " hot" : ""}">#${p.rank} most searched · ${monthName(people.month)}</span>` : ""}${p.spike >= 2 ? `<span class="badge">In the news · ×${p.spike} a normal day</span>` : ""}<span class="badge">${CAT[p.cat].label}</span></div>
 <h1>${esc(p.name)}${yrs ? ` <small>${yrs}</small>` : ""}</h1>
 <p class="tag">${esc(p.desc ? p.desc[0].toUpperCase() + p.desc.slice(1) : occs.join(", "))}</p>
-<dl class="facts"><div><dt>Born</dt><dd>${niceDate(p.born)}</dd></div>${p.place ? `<div><dt>From</dt><dd>${esc(p.place)}</dd></div>` : ""}${p.country ? `<div><dt>Country</dt><dd>${esc(p.country)}</dd></div>` : ""}<div><dt>Known as</dt><dd>${esc(occs.slice(0, 2).join(" · "))}</dd></div></dl>
+<dl class="facts"><div><dt>Born</dt><dd>${niceDate(p.born)}</dd></div>${p.place ? `<div><dt>From</dt><dd>${esc(p.place)}</dd></div>` : ""}${p.country ? `<div><dt>Country</dt><dd>${esc(p.country)}</dd></div>` : ""}<div><dt>Known as</dt><dd>${esc(occs.slice(0, 2).join(" · "))}</dd></div>${p.since ? `<div><dt>Active since</dt><dd>${p.since}</dd></div>` : ""}${p.team ? `<div><dt>Team</dt><dd>${esc(p.team[0])}</dd></div>` : ""}${p.pos ? `<div><dt>Position</dt><dd>${esc(p.pos[0])}</dd></div>` : ""}${p.groups ? `<div><dt>Member of</dt><dd>${esc(p.groups.join(" · "))}</dd></div>` : ""}${p.genres ? `<div><dt>Genre</dt><dd>${esc(p.genres.slice(0, 2).join(" · "))}</dd></div>` : ""}${p.awardsN ? `<div><dt>Awards on record</dt><dd>${p.awardsN}</dd></div>` : ""}</dl>
 <div class="rate" data-id="${p.id}"><div class="score"><b data-avg>–</b><small data-n>No ratings yet</small></div><div class="stars" role="group" aria-label="Rate ${esc(p.name)}">${[1, 2, 3, 4, 5].map(n => `<button type="button" data-star="${n}" aria-label="Rate ${n} out of 5"><svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg></button>`).join("")}</div><small data-msg>Tap a star to vote</small></div>
 </div>
 </section>
