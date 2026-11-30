@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T14:43:48.082Z",
+ "at": "2026-11-30T17:15:22.107Z",
  "checked": [
   {
    "name": "Huw Edwards",
@@ -7,14 +7,14 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Turned Pretty",
+   "name": "James Bond",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Ann Wilson",
-   "added": true,
-   "note": "Music"
+   "name": "Turned Pretty",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Future Project",
@@ -32,6 +32,41 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Being Heumann",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Netflix Tax",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Roger Waters",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Rihanna Opens Up",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Rihanna Opens",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Opens Up",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Condé Nast",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Strictly Come Dancing",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -45,11 +80,6 @@
    "name": "Come Dancing",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Zach Braff",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Short Film",
@@ -113,11 +143,6 @@
   },
   {
    "name": "Can See",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "James Bond",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -187,6 +212,11 @@
    "note": "Media"
   },
   {
+   "name": "Michael Jackson",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Ian McKellen",
    "added": true,
    "note": "Film"
@@ -212,14 +242,19 @@
    "note": "Music"
   },
   {
+   "name": "Taylor Swift",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Ella Langley",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Tom Hardy",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Freddie Jackson",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Delta Goodrem",
@@ -235,6 +270,11 @@
    "name": "Aaron Rodgers",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Zara Larsson",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Freddie Mercury",
@@ -267,6 +307,16 @@
    "note": "Film"
   },
   {
+   "name": "Ariana Grande",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Sombr",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Pat McAfee",
    "added": true,
    "note": "Sport"
@@ -285,6 +335,11 @@
    "name": "Mariah Carey",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Zach Braff",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Neymar",
@@ -362,6 +417,11 @@
    "note": "Film"
   },
   {
+   "name": "Bad Bunny",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Mike McCarthy",
    "added": true,
    "note": "Sport"
@@ -387,6 +447,11 @@
    "note": "Film"
   },
   {
+   "name": "Joe Milton",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Bob Mortimer",
    "added": true,
    "note": "Film"
@@ -402,6 +467,11 @@
    "note": "Film"
   },
   {
+   "name": "Ann Wilson",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Agit Kabayel",
    "added": true,
    "note": "Sport"
@@ -410,6 +480,11 @@
    "name": "Al Jardine",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Joanna Page",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Bronson Reed",
@@ -438,6 +513,21 @@
   },
   {
    "name": "Adéla",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Britney Spears",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Drake (musician)",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Bruce Springsteen",
    "added": true,
    "note": "Music"
   }
