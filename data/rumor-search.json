@@ -1,9 +1,9 @@
 {
- "at": "2026-11-30T11:44:58.258Z",
+ "at": "2026-11-30T12:05:21.472Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 3
+   "found": 2
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
@@ -11,7 +11,7 @@
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
-   "error": "Error: HTTP 429"
+   "found": 0
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
@@ -19,24 +19,24 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "error": "Error: HTTP 429"
+   "found": 5
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "error": "Error: HTTP 429"
+   "found": 6
   }
  ],
- "fromTrustedOutlets": 3,
- "fromPersonSearches": 5,
- "keptOnRadar": 5,
+ "fromTrustedOutlets": 13,
+ "fromPersonSearches": 7,
+ "keptOnRadar": 8,
  "sample": [
   "Polygon.com | Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie",
   "Page Six | Exclusive | Crew of ‘Live 2 Die’ film say they’re still unpaid months after aborted shoot",
-  "IGN Africa | Channing Tatum Thinks He's 'Too Old' to Play Gambit in the MCU's New X-Men Movie",
-  "Parade Magazine | Dwayne Johnson Sparks Retirement Rumors After Leaving 2 Personal Items in WWE Ring During Emotional Return",
-  "Collider | David Fincher and Brad Pitt Are Officially Eyeing a Brand-New Movie Genre for Their Next Team-Up",
-  "Yahoo Sports | Major Update Emerges on Ravens-Aaron Rodgers Rumors",
-  "Yahoo Lifestyle Canada | Russell Brand Reportedly Given Unusual Nickname Behind Bars, According to Sources",
-  "Yahoo | Katy Perry Fears Justin Trudeau Will Eventually Tire of Being Linked to Russell Brand: ‘Horrible Stuff’"
+  "Yahoo Sports | LaVine Bluntly Rejects Buyout Rumors, Heat Deal Fades",
+  "People.com | Lorenzo Lamas Denies Plastic Surgery Speculation, Reveals the One Procedure He’s Had Done",
+  "Yahoo Sports | Heat’s Zach LaVine Hopes Take Hit After Star’s Blunt Response to Rumors",
+  "Yahoo Sports | Zach LaVine Disputes Report He Wants Trade From Kings",
+  "Yahoo Sports | Kings’ Zach LaVine calls out ‘media with no credibility’ after Bulls insider’s trade report",
+  "Polygon.com | Game of Thrones Star Officially Confirms His Marvel Character's Fate in the MCU"
  ]
 }

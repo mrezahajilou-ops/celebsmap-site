@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T11:15:03.160Z",
+ "at": "2026-11-30T11:56:19.901Z",
  "checked": [
   {
    "name": "Huw Edwards",
@@ -22,9 +22,19 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Denis Villeneuve",
-   "added": true,
-   "note": "Film"
+   "name": "You Can See",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "You Can",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Can See",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "James Bond",
@@ -207,6 +217,11 @@
    "note": "Film"
   },
   {
+   "name": "Denis Villeneuve",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Mike Love",
    "added": true,
    "note": "Music"
@@ -235,6 +250,11 @@
    "name": "Agit Kabayel",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Al Jardine",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Bronson Reed",
