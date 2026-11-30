@@ -20,6 +20,9 @@ for (const p of P) {
   const d = (p.desc || "").toLowerCase(), key = (o) => d.includes(o.toLowerCase()) ? 0 : d.includes(o.toLowerCase().split(" ").pop()) ? 1 : 2;
   p.occ = p.occ.map((o, i) => [o, i]).sort((a, b) => key(a[0]) - key(b[0]) || a[1] - b[1]).map(x => x[0]).slice(0, 3);
   // "Member of" is for bands and groups, not academies, unions or companies.
+  // A team and a position only describe athletes; a band only describes musicians.
+  if (p.cat !== "Sport") { delete p.team; delete p.pos; }
+  if (p.cat !== "Music") delete p.groups;
   if (p.groups) { p.groups = p.groups.filter(g => !/academy|company|society|association|union|guild|order of|committee|federation|institute|college|foundation|council|hall of fame|party|university|church|league/i.test(g)); if (!p.groups.length) delete p.groups; }
 }
 // A death date is the one fact that must never be wrong. If a recent one comes with plenty of headlines and none of them mentions a death, do not show it until one does.
@@ -227,7 +230,7 @@ for (const p of P) {
     curSp.length || partner.length || exSp.length ? [p.died ? `Who was ${p.name} married to?` : `Is ${p.name} married?`, [curSp.length ? `${esc(p.name)} is married to ${curSp.map(x => person(x) + since(x)).join(" and ")}.` : "", partner.length ? `${esc(p.name)}'s partner is ${partner.map(person).join(" and ")}.` : "", exSp.length ? `${curSp.length || partner.length ? "Earlier marriages" : p.died ? `${esc(p.name)} was married to` : `${esc(p.name)} was previously married to`}${curSp.length || partner.length ? ": " : " "}${exSp.map(x => person(x) + span(x)).join(", ")}.` : "", "Source: Wikidata."].filter(Boolean).join(" ")] : null,
     p.kids ? [`How many children ${p.died ? "did" : "does"} ${p.name} have?`, `Wikidata records ${p.kids} ${p.kids === 1 ? "child" : "children"} for ${esc(p.name)}.`] : null,
     p.place || p.country ? [`Where is ${p.name} from?`, `${esc(p.name)} was born in ${esc([p.place, p.country].filter((v, i, a) => v && a.indexOf(v) === i).join(", "))}.`] : null,
-    p.birthName && p.birthName.toLowerCase() !== p.name.toLowerCase() ? [`What is ${p.name}'s real name?`, `${esc(p.name)} was born ${esc(p.birthName)}.`] : null,
+    p.birthName && p.birthName.toLowerCase() !== p.name.toLowerCase() ? [`What is ${p.name}'s full name?`, `${esc(p.name)}'s name at birth was ${esc(p.birthName)}.`] : null,
     sign ? [`What is ${p.name}'s zodiac sign?`, `${esc(p.name)} was born on ${niceDate(p.born).replace(/ \d{4}$/, "")}, under the sign of ${sign}.`] : null,
     !p.stale && p.spike >= 1.5 && p.day ? [`Why is ${p.name} trending?`, `${num(p.day)} people looked up ${esc(p.name)} on ${people.day ? niceDate(people.day) : "the last full day"}, ${p.spike} times a normal day.${wi[0] ? ` The headline most outlets ran: “${esc(wi[0].t)}” (${esc(wi[0].s)}).` : ""}`] : null
   ].filter(Boolean);
