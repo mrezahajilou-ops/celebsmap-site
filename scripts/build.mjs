@@ -34,6 +34,14 @@ for (const p of P) {
   }
 }
 const byId = Object.fromEntries(P.map(p => [p.id, p]));
+const bySlugAll = Object.fromEntries(P.map(p => [p.slug, p]));
+// Written stories (data/articles/*.json): paragraphs with [[slug|Name]] links to profiles, and a list of sources.
+const stories = [];
+for (const f of (await readdir("data/articles").catch(() => [])).filter(f => f.endsWith(".json"))) { try { stories.push(JSON.parse(await readFile("data/articles/" + f, "utf8"))); } catch (e) { console.log("story skipped:", f); } }
+stories.sort((a, b) => b.date.localeCompare(a.date));
+const storyUrl = (a) => `/stories/${a.slug}/`;
+const storyLead = (a) => a.people.map(sl => bySlugAll[sl]).find(p => p?.photo) || null;
+const storyCard = (a) => { const p = storyLead(a); return `<a class="scard" href="${storyUrl(a)}">${p ? face(p, "md") : ""}<span><small>${esc(a.tag)} · <time datetime="${a.date}">${niceDate(a.date.slice(0, 10))}</time></small><b>${esc(a.title)}</b><i>${esc(a.dek)}</i></span></a>`; };
 // Film, TV and music credits (data/works.json), merged with the "notable work" list from Wikidata.
 const worksData = JSON.parse(await readFile("data/works.json", "utf8").catch(() => "{}"));
 // Films and albums lead: cast lists of long-running series include one-off guest parts.
@@ -91,7 +99,7 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\
 <body>
 <header class="top"><div class="wrap bar">
 <a class="logo" href="/">CELEBS<span>MAP</span></a>
-<nav><a href="/trending/">Trending</a><a href="/news/">News</a><a href="/rumors/">Rumor Radar</a><a href="/rankings/">Rankings</a><a href="/birthdays/">Birthdays</a><a href="/map/">Map</a><a href="/star-of-the-month/">Star of the Month</a></nav>
+<nav><a href="/stories/">Stories</a><a href="/trending/">Trending</a><a href="/news/">News</a><a href="/rumors/">Rumor Radar</a><a href="/rankings/">Rankings</a><a href="/birthdays/">Birthdays</a><a href="/map/">Map</a><a href="/star-of-the-month/">Star of the Month</a></nav>
 <div class="search"><label class="sr" for="q">Search a celebrity</label><input id="q" type="search" placeholder="Search a celebrity" autocomplete="off"><div id="qres" class="qres" hidden></div></div>
 </div></header>
 <main class="wrap">
@@ -167,6 +175,7 @@ ${trending.length >= 5 ? `<section class="spot"><div class="shead"><div><h1 clas
 
 <section class="hero">
 <div class="col-main">
+${stories.length ? `<h2 class="kicker">Stories</h2><div class="scards">${stories.slice(0, 3).map(storyCard).join("")}</div>${stories.length > 3 ? `<p><a class="more" href="/stories/">All stories →</a></p>` : ""}` : ""}
 <h2 class="kicker">Latest news</h2>
 <div id="live-lead">${lead ? `<div class="lead">${leadP ? `<a href="${url(leadP)}" class="leadface">${face(leadP, "xl")}</a>` : ""}<div><div class="meta">${esc(lead.s)} · ${when(lead.d)}</div><h2 class="leadh">${ext(lead)}${esc(lead.t)}</a></h2><div class="chips">${chips(lead)}</div></div></div>` : "<p>News feeds are loading.</p>"}</div>
 <ul class="nlist" id="live-list">${more(homeNews.filter(i => i !== lead).slice(0, 30).map(newsRow), 10)}</ul>
@@ -437,6 +446,30 @@ await writeFile("data/share.json", JSON.stringify({ day: people.day, label: peop
 await simple("/share/", "Daily share card", "A ready-made image and caption of today's most searched celebrities.", "Daily share card", "Today's top five as an image for Instagram or X, with a caption. Text only, so it is free to post anywhere.",
   `<div class="sharewrap"><canvas id="card" width="1080" height="1350" role="img" aria-label="Today's five most searched celebrities"></canvas><div><button type="button" class="morebtn" id="dl">Download image</button><h2 style="margin-top:28px">Caption</h2><textarea id="cap" rows="9" readonly></textarea><button type="button" class="morebtn" id="cp">Copy caption</button></div></div><script src="/assets/share.js?v=${VER}" defer></script>`, { noindex: true });
 
+
+// ---------- Stories ----------
+{
+  const inline = (t) => esc(t).replace(/&lt;a href=&quot;(\/[^&]*)&quot;&gt;(.*?)&lt;\/a&gt;/g, '<a href="$1">$2</a>').replace(/\[\[([a-z0-9-]+)\|([^\]]+)\]\]/g, (m, sl, name) => bySlugAll[sl] ? `<a href="${url(bySlugAll[sl])}">${name}</a>` : name);
+  for (const a of stories) {
+    const lead = storyLead(a), ph = lead?.photo, cast = a.people.map(sl => bySlugAll[sl]).filter(Boolean);
+    const words = a.body.map(b => b[1]).join(" ").split(/\s+/).length;
+    explainers.push({ u: storyUrl(a), t: a.title, d: a.dek, pub: a.date, name: lead?.name || "" });
+    await emit(storyUrl(a), page({
+      path: storyUrl(a), type: "article", title: `${a.title} | CelebsMap`, desc: a.dek, img: ph?.srcOg || ph?.src, imgW: ph?.srcOg ? ph.ogW : ph?.w, imgH: ph?.srcOg ? ph.ogH : ph?.h,
+      ld: { "@context": "https://schema.org", "@graph": [{ "@type": "NewsArticle", headline: a.title, description: a.dek, datePublished: a.date, dateModified: a.updated || a.date, mainEntityOfPage: SITE + storyUrl(a), image: ph ? [SITE + (ph.srcOg || ph.src)] : undefined, wordCount: words, about: cast.slice(0, 4).map(p => ({ "@type": "Person", name: p.name, url: SITE + url(p) })), author: { "@type": "Organization", name: "CelebsMap", url: SITE + "/how-it-works/" }, publisher: { "@type": "Organization", name: "CelebsMap", url: SITE } }, crumbs(["Home", "/"], ["Stories", "/stories/"], [a.title, storyUrl(a)])] },
+      body: `<p class="crumb"><a href="/">Home</a> › <a href="/stories/">Stories</a></p>
+<article class="story"><p class="badges"><span class="chip">${esc(a.tag)}</span><span class="chip"><time datetime="${a.date}">${niceDate(a.date.slice(0, 10))}</time></span></p>
+<h1 class="h1">${esc(a.title)}</h1><p class="dek">${esc(a.dek)}</p>
+${lead ? `<figure class="sfig">${face(lead, "hero")}<figcaption>${esc(lead.name)}. Photo: ${esc(ph.artist)} · ${ph.licenceUrl ? `<a href="${esc(ph.licenceUrl)}" rel="license noopener" target="_blank">${esc(ph.licence)}</a>` : esc(ph.licence)} · <a href="${esc(ph.page)}" rel="noopener" target="_blank">via Wikimedia Commons</a></figcaption></figure>` : ""}
+${a.body.map(([k, t]) => k === "h" ? `<h2>${esc(t)}</h2>` : `<p>${inline(t)}</p>`).join("\n")}
+<div class="ssrc"><h2>Sources</h2><ul>${a.sources.map(([n, u]) => `<li>${u ? `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(n)}</a>` : esc(n)}</li>`).join("")}</ul><p class="hint">Written by CelebsMap’s AI editor from the reports listed above and our own search data, in our own words. Spotted a mistake? <a href="/report/">Tell us</a> and we will correct it.</p></div>
+</article>
+${cast.length ? `<section><div class="shead"><h2>People in this story</h2></div><div class="pgrid">${cast.map(card).join("")}</div></section>` : ""}
+${stories.length > 1 ? `<section><div class="shead"><h2>More stories</h2><a class="more" href="/stories/">All stories →</a></div><div class="scards">${stories.filter(o => o !== a).slice(0, 3).map(storyCard).join("")}</div></section>` : ""}`
+    }), (a.updated || a.date).slice(0, 10));
+  }
+  if (stories.length) await simple("/stories/", "Celebrity stories: what happened and why people are searching", `Reported stories behind the most searched names, with sources: ${stories.slice(0, 2).map(a => a.title).join("; ")}.`, "Stories", "What happened, who is involved and what the search numbers show. Every story lists its sources.", `<div class="scards">${stories.map(storyCard).join("")}</div>`, { mod: stories[0].date });
+}
 
 // ---------- Hubs: birthdays, remembered, countries, A-Z ----------
 const prow = (p, text) => `<a class="row" href="${url(p)}">${face(p, "sm")}<span class="who"><b>${esc(p.name)}${years(p)}</b><small>${esc(text)}</small></span></a>`;
