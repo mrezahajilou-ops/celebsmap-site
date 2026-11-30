@@ -10,13 +10,13 @@
     var svg = d3.select(box).append("svg").attr("viewBox", "0 0 " + W + " " + H).attr("role", "img").attr("aria-label", "World map of celebrity birthplaces");
     var g = svg.append("g");
     g.append("path").attr("d", path({ type: "Sphere" })).attr("fill", "#12141A");
-    g.append("path").attr("d", path(land)).attr("fill", "#262A35").attr("stroke", "#3A3F4D").attr("stroke-width", .4);
+    g.append("path").attr("d", path(land)).attr("fill", "#2B303D").attr("stroke", "#474D5E").attr("stroke-width", .4);
     g.selectAll("a").data(places).enter().append("a").attr("href", function (d) { return "/star/" + d[1] + "/"; })
-      .append("circle").attr("r", 4).attr("fill", function (d) { return colors[d[4]] || "#fff"; }).attr("stroke", "#0E0F13").attr("stroke-width", .8)
+      .append("circle").attr("r", 4.5).attr("fill", function (d) { return colors[d[4]] || "#fff"; }).attr("stroke", "#0E0F13").attr("stroke-width", .8)
       .attr("transform", function (d) { var p = proj([d[2], d[3]]); return "translate(" + p[0] + "," + p[1] + ")"; })
       .on("mouseenter focus", function (e, d) { info.textContent = d[0] + (d[5] ? " · born in " + d[5] : ""); })
       .append("title").text(function (d) { return d[0] + (d[5] ? " · " + d[5] : ""); });
-    svg.call(d3.zoom().scaleExtent([1, 12]).translateExtent([[0, 0], [W, H]]).on("zoom", function (e) { g.attr("transform", e.transform); g.selectAll("circle").attr("r", 4 / Math.sqrt(e.transform.k)); }));
-    info.textContent = places.length + " birthplaces. Blue: film & TV, orange: music, green: sport, purple: media. Pinch or scroll to zoom.";
+    svg.call(d3.zoom().scaleExtent([1, 12]).translateExtent([[0, 0], [W, H]]).on("zoom", function (e) { g.attr("transform", e.transform); g.selectAll("circle").attr("r", 4.5 / Math.sqrt(e.transform.k)); }));
+    info.textContent = "Point at a dot to see who was born there.";
   }).catch(function () { info.textContent = "The map could not be loaded."; });
 })();
