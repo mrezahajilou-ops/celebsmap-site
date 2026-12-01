@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T03:15:39.025Z",
+ "at": "2026-12-01T06:21:18.270Z",
  "checked": [
   {
    "name": "Huw Edwards",
@@ -27,14 +27,9 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Updating Live",
+   "name": "Quentin Tarantino",
    "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Hunger Games",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "note": "already in the monthly list"
   },
   {
    "name": "Bola Negra",
@@ -62,32 +57,12 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Macy’s Thanksgiving",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Longtime Manager",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Kate Middleton",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Jogja-Netpac Asian Film",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Jogja-Netpac Asian",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Asian Film",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -107,6 +82,21 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Vin Diesel",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Manager Paul",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Studios Hollywood",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "La Bola Negra",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -122,11 +112,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Quentin Tarantino",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
    "name": "Won’t Be",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -135,11 +120,6 @@
    "name": "Fuerza Regida",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Reza Rahadian",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Winners List",
@@ -187,6 +167,11 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Macy’s Thanksgiving",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Part Three",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -198,6 +183,11 @@
   },
   {
    "name": "Monday Streaming",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Hunger Games",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -218,6 +208,21 @@
   },
   {
    "name": "Can See",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Jogja-Netpac Asian Film",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Jogja-Netpac Asian",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Asian Film",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -327,16 +332,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Outrage Spiral",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Focker In-Law",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Florence Pugh",
    "added": true,
    "note": "Film"
@@ -407,6 +402,11 @@
    "note": "Sport"
   },
   {
+   "name": "Robert Pattinson",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Zara Larsson",
    "added": true,
    "note": "Music"
@@ -472,9 +472,9 @@
    "note": "Film"
   },
   {
-   "name": "Lady Gaga",
-   "added": false,
-   "note": "already in the monthly list"
+   "name": "John Malkovich",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Sombr",
@@ -627,6 +627,11 @@
    "note": "Film"
   },
   {
+   "name": "Brittany Snow",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Carrie Coon",
    "added": true,
    "note": "Film"
@@ -732,6 +737,11 @@
    "note": "Film"
   },
   {
+   "name": "Malin Akerman",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Bob Mortimer",
    "added": true,
    "note": "Film"
@@ -832,9 +842,29 @@
    "note": "Music"
   },
   {
+   "name": "Reza Rahadian",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Adéla",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Lady Gaga",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Olivia Dean",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Jon Stewart",
+   "added": true,
+   "note": "Film"
   }
  ]
 }
