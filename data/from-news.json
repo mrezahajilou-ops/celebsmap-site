@@ -1,13 +1,18 @@
 {
- "at": "2026-12-01T06:21:18.270Z",
+ "at": "2026-12-01T09:31:31.678Z",
  "checked": [
+  {
+   "name": "Cyber Monday",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
   {
    "name": "Huw Edwards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Cyber Monday",
+   "name": "James Bond",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -23,6 +28,21 @@
   },
   {
    "name": "Film Awards",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "You Can See",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "You Can",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Can See",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -72,19 +92,24 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "James Bond",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Turned Pretty",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Vin Diesel",
+   "name": "Richard Madden",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Gugu Mbatha-Raw",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Cannes Market",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Manager Paul",
@@ -123,11 +148,6 @@
   },
   {
    "name": "Winners List",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Gotham Awards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -187,27 +207,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Hunger Games",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "My Blood",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "You Can See",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "You Can",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Can See",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -267,21 +267,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Release Date",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Huw Edwards Doc",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Edwards Doc",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Could Be",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -302,34 +287,9 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Hit No",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "It Was",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Judi Dench",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Rocky Horror Show",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Rocky Horror",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Horror Show",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Florence Pugh",
@@ -385,11 +345,6 @@
    "name": "Tom Hardy",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Delta Goodrem",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Brad Pitt",
@@ -487,6 +442,11 @@
    "note": "Film"
   },
   {
+   "name": "Olivia Dean",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Rihanna",
    "added": true,
    "note": "Film"
@@ -518,6 +478,11 @@
   },
   {
    "name": "Drake (musician)",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Cardi B",
    "added": true,
    "note": "Music"
   },
@@ -578,6 +543,11 @@
   },
   {
    "name": "David Fincher",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Vin Diesel",
    "added": true,
    "note": "Film"
   },
@@ -657,11 +627,6 @@
    "note": "Music"
   },
   {
-   "name": "Brian Wilson",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Lacey Turner",
    "added": true,
    "note": "Film"
@@ -718,6 +683,11 @@
   },
   {
    "name": "Eric Winter",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jon Stewart",
    "added": true,
    "note": "Film"
   },
@@ -812,9 +782,19 @@
    "note": "Film"
   },
   {
+   "name": "AJ Odudu",
+   "added": true,
+   "note": "Media"
+  },
+  {
    "name": "Michael De Luca",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Ben Stokes",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Scott Satterfield",
@@ -852,17 +832,17 @@
    "note": "Music"
   },
   {
+   "name": "Ryan Reynolds",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
    "name": "Lady Gaga",
    "added": false,
    "note": "already in the monthly list"
   },
   {
-   "name": "Olivia Dean",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Jon Stewart",
+   "name": "Jimmy Kimmel",
    "added": true,
    "note": "Film"
   }
