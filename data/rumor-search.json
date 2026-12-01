@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T22:55:05.132Z",
+ "at": "2026-12-01T23:07:47.860Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -23,12 +23,12 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 10
+   "found": 9
   }
  ],
- "fromTrustedOutlets": 19,
+ "fromTrustedOutlets": 18,
  "fromPersonSearches": 44,
- "keptOnRadar": 43,
+ "keptOnRadar": 42,
  "sample": [
   "Us Weekly | DWTS’ Ezra Sosa Reminds Fans to Touch Grass After Rylee Arnold and Connor Wood Romance Rumors",
   "Yahoo | Whitney Cummings Quashes Dating Rumors Between Miranda Cosgrove and Awkwafina",
