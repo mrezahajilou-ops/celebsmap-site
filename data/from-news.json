@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T12:38:45.555Z",
+ "at": "2026-12-01T15:39:33.531Z",
  "checked": [
   {
    "name": "Huw Edwards",
@@ -32,9 +32,34 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Christopher Nolan",
+   "name": "Chris Jansing",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Updating Live",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Harry Potter",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "More Than",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Jenna Coleman",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Michael Sheen",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Part Three",
@@ -57,11 +82,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "James Bond",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
    "name": "Bola Negra",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -82,11 +102,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Longtime Manager",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Kate Middleton",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -97,29 +112,99 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Jon Landau Remembers",
+   "name": "Hunger Games",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Jon Landau",
+   "name": "Snail Mail",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Critics Circle",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Italian Court",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Penis Joke",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Michael Bay",
    "added": true,
-   "note": "Music"
+   "note": "Film"
   },
   {
-   "name": "Landau Remembers",
+   "name": "Reveals Premiere",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Matt Johnson",
+   "name": "Jingle Ball",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Richard Drummie",
+   "name": "Abbott Elementary",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Board Member",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Over Huw Edwards",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Over Huw",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Fun Things",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Bob Iger Book",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Bob Iger",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Iger Book",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Content London",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Banijay Rights",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Michael Palin",
    "added": true,
-   "note": "Music"
+   "note": "Film"
   },
   {
    "name": "Boss Says",
@@ -132,9 +217,9 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Manager Paul",
+   "name": "James Bond",
    "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "note": "already in the monthly list"
   },
   {
    "name": "Studios Hollywood",
@@ -172,16 +257,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Holiday Spectacular",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Kelly Clarkson",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Hulu Bundle Is",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -197,17 +272,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "More Than",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Thomas Noguchi",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Online Free",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -307,77 +372,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Florence Pugh",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Hannah Fry",
-   "added": true,
-   "note": "Media"
-  },
-  {
-   "name": "Michael Jackson",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "James Acaster",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Ian McKellen",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Russell Brand",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Jack Lowden",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Hunter Schafer",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Jamie Miller (singer)",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Taylor Swift",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Ella Langley",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Tom Hardy",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Brad Pitt",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Aaron Rodgers",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Olivia Wilde",
    "added": true,
    "note": "Film"
   },
@@ -387,49 +382,14 @@
    "note": "Film"
   },
   {
-   "name": "Zara Larsson",
+   "name": "Bronson Reed",
    "added": true,
-   "note": "Music"
+   "note": "Sport"
   },
   {
-   "name": "Freddie Mercury",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Olivia Colman",
+   "name": "Sara Boustany",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Madonna",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Jack Nicholson",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Noah Centineo",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Harry Styles",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Ryan Gosling",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Mick Jagger",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Kirk Cousins",
@@ -437,22 +397,37 @@
    "note": "Sport"
   },
   {
-   "name": "Leonardo DiCaprio",
+   "name": "Joe Milton",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Aaron Rodgers",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Mike Love",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Michael Jackson",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Tom Hardy",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Prince (musician)",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Dwayne Johnson",
+   "name": "Ella Langley",
    "added": true,
-   "note": "Film"
+   "note": "Music"
   },
   {
-   "name": "Ariana Grande",
+   "name": "Florence Pugh",
    "added": true,
    "note": "Film"
   },
@@ -462,197 +437,32 @@
    "note": "Film"
   },
   {
-   "name": "Sombr",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Sharon Tate",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Olivia Dean",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Rihanna",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Pat McAfee",
+   "name": "Mike McCarthy",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "Britney Spears",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Andrew Scott (actor)",
+   "name": "Ariana Grande",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Pedro Pascal",
+   "name": "Brad Pitt",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Willem Dafoe",
+   "name": "Ian McKellen",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Daniel Radcliffe",
+   "name": "Jack Lowden",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Drake (musician)",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Cardi B",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Mariah Carey",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Zach Braff",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Sabrina Carpenter",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Neymar",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Maura Higgins",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Kate Winslet",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "John Turturro",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Rose Byrne",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "John Wayne",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Kylie Minogue",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "James Norton (actor)",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Paul Walker",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "David Fincher",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Vin Diesel",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Dave Bautista",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Julia Garner",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Danny Trejo",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Awkwafina",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Natalie Wood",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Bruce Springsteen",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Raphinha",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Sam Darnold",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Elizabeth Banks",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Brittany Snow",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Carrie Coon",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Miranda Cosgrove",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Denis Villeneuve",
+   "name": "Olivia Wilde",
    "added": true,
    "note": "Film"
   },
@@ -662,82 +472,102 @@
    "note": "Film"
   },
   {
-   "name": "David Byrne",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Mike Love",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Lacey Turner",
+   "name": "Henry Cavill",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Bad Bunny",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Joe Rogan",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Jimmy Kimmel",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Mike McCarthy",
+   "name": "Fernando Mendoza",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "John Stamos",
+   "name": "Pedro Pascal",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "MF Doom",
+   "name": "Dwayne Johnson",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Taylor Swift",
    "added": true,
    "note": "Music"
   },
   {
-   "name": "Christine Baranski",
+   "name": "Julia Garner",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Rylee Arnold",
-   "added": true,
-   "note": "Media"
-  },
-  {
-   "name": "David Corenswet",
+   "name": "Denis Villeneuve",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Simon Pegg",
+   "name": "Rose Byrne",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Roger Waters",
+   "name": "Martin McDonagh",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Mariah Carey",
    "added": true,
    "note": "Music"
   },
   {
-   "name": "Eric Winter",
+   "name": "Zara Larsson",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Timothée Chalamet",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Jon Stewart",
+   "name": "Leonardo DiCaprio",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Andrew Scott (actor)",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Ryan Gosling",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Freddie Mercury",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Judi Dench",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Brittany Snow",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jack Nicholson",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Olivia Colman",
    "added": true,
    "note": "Film"
   },
@@ -747,12 +577,12 @@
    "note": "Film"
   },
   {
-   "name": "Joe Milton",
+   "name": "Claire Sweeney",
    "added": true,
-   "note": "Sport"
+   "note": "Music"
   },
   {
-   "name": "Ray Nicholson",
+   "name": "Christopher Nolan",
    "added": true,
    "note": "Film"
   },
@@ -762,62 +592,12 @@
    "note": "Film"
   },
   {
-   "name": "Bob Mortimer",
+   "name": "James Norton (actor)",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Sam Worthington",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Richard Madden",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Dave Chappelle",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Rey Mysterio",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Carly Rae Jepsen",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Jelly Roll (singer)",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Kelly Osbourne",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Ann Wilson",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Gugu Mbatha-Raw",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Al Jardine",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Morfydd Clark",
+   "name": "Daniel Radcliffe",
    "added": true,
    "note": "Film"
   },
@@ -827,17 +607,407 @@
    "note": "Film"
   },
   {
+   "name": "Jamie Miller (singer)",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Awkwafina",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "AJ Odudu",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Harry Styles",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Leomie Anderson",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Madonna",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Hannah Fry",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Morfydd Clark",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Sombr",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Willem Dafoe",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Al Jardine",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Rihanna",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Britney Spears",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Adéla",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "David Fincher",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Elizabeth Banks",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Lady Gaga",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Jahmyr Gibbs",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Natalie Wood",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Ozzy Osbourne",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Sharon Tate",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Neymar",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Pat McAfee",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Christine Baranski",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Kate Winslet",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Sabrina Carpenter",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Miranda Cosgrove",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "John Stamos",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "John Wayne",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Mick Jagger",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Rylee Arnold",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Olivia Dean",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "John Turturro",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Cardi B",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "James Acaster",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Drake (musician)",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Ray Nicholson",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Dave Bautista",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Robert Wagner",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "MF Doom",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Deshaun Watson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Paul Walker",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Kylie Minogue",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Carly Rae Jepsen",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Bob Mortimer",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Shia LaBeouf",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Lacey Turner",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Bruce Springsteen",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Jon Stewart",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jeremiah Smith (American football)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "JoJo Siwa",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Vin Diesel",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Rey Mysterio",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Eric Winter",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Noah Centineo",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Kelly Clarkson",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Joe Rogan",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Zach Braff",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jeremy Clarkson",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Angie Martinez",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Dave Chappelle",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jimmy Kimmel",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Roger Waters",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Bad Bunny",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Sam Darnold",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Simon Pegg",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Agit Kabayel",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Sam Worthington",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Ann Wilson",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Richard Madden",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "David Byrne",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Megan Moroney",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Kyle Juszczyk",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ruth Madeley",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Gugu Mbatha-Raw",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Shedeur Sanders",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Kelly Osbourne",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jelly Roll (singer)",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Paige (wrestler)",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "Meadow Walker",
+   "name": "Nick Emmanwori",
    "added": true,
-   "note": "Media"
+   "note": "Sport"
   },
   {
-   "name": "Bronson Reed",
+   "name": "Tosh Lupoi",
    "added": true,
    "note": "Sport"
   },
@@ -847,34 +1017,34 @@
    "note": "Music"
   },
   {
+   "name": "Richard Drummie",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Meadow Walker",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Richarlison",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Whitney Cummings",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Dylan Mulvaney",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Ruth Madeley",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "AJ Odudu",
-   "added": true,
-   "note": "Media"
-  },
-  {
-   "name": "Michael De Luca",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Ben Stokes",
+   "name": "Ron Rivera",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Paul McGuinness",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Scott Satterfield",
@@ -882,22 +1052,22 @@
    "note": "Sport"
   },
   {
-   "name": "Leomie Anderson",
+   "name": "Ben Stokes",
    "added": true,
-   "note": "Media"
+   "note": "Sport"
   },
   {
-   "name": "Claire Sweeney",
+   "name": "Dylan Mulvaney",
    "added": true,
-   "note": "Music"
+   "note": "Film"
   },
   {
-   "name": "Angie Martinez",
+   "name": "Michael De Luca",
    "added": true,
-   "note": "Music"
+   "note": "Film"
   },
   {
-   "name": "Stretch (rapper)",
+   "name": "Jon Landau",
    "added": true,
    "note": "Music"
   },
@@ -912,14 +1082,44 @@
    "note": "Music"
   },
   {
-   "name": "Adéla",
+   "name": "Riley Green",
    "added": true,
    "note": "Music"
   },
   {
-   "name": "Jeremy Clarkson",
+   "name": "Prince (musician)",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Emma Stone",
    "added": true,
-   "note": "Media"
+   "note": "Film"
+  },
+  {
+   "name": "Maura Higgins",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Lainey Wilson",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Carrie Coon",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Charlie Puth",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Hilary Duff",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Ryan Reynolds",
@@ -927,7 +1127,17 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Lady Gaga",
+   "name": "Denzel Washington",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Hugh Jackman",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Snoop Dogg",
    "added": true,
    "note": "Music"
   }
