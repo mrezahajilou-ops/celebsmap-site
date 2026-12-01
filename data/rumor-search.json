@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T13:58:59.618Z",
+ "at": "2026-12-01T14:11:55.482Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -23,12 +23,12 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 5
+   "found": 3
   }
  ],
- "fromTrustedOutlets": 13,
- "fromPersonSearches": 44,
- "keptOnRadar": 46,
+ "fromTrustedOutlets": 11,
+ "fromPersonSearches": 43,
+ "keptOnRadar": 43,
  "sample": [
   "Yahoo | Whitney Cummings Quashes Dating Rumors Between Miranda Cosgrove and Awkwafina",
   "Complex | Whitney Cummings Playfully Shuts Down Miranda Cosgrove and Awkwafina Dating Rumors",
