@@ -1,9 +1,9 @@
 {
- "at": "2026-12-01T22:04:36.467Z",
+ "at": "2026-12-01T22:17:25.489Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 2
+   "found": 0
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
@@ -19,24 +19,24 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 2
+   "found": 1
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
    "found": 10
   }
  ],
- "fromTrustedOutlets": 21,
+ "fromTrustedOutlets": 18,
  "fromPersonSearches": 45,
  "keptOnRadar": 43,
  "sample": [
-  "IGN Africa | Channing Tatum Thinks He's 'Too Old' to Play Gambit in the MCU's New X-Men Movie",
-  "Digital Spy | Ludwig star linked to iconic James Bond role after being 'seen as the perfect choice'",
   "Us Weekly | DWTS’ Ezra Sosa Reminds Fans to Touch Grass After Rylee Arnold and Connor Wood Romance Rumors",
   "Yahoo | Whitney Cummings Quashes Dating Rumors Between Miranda Cosgrove and Awkwafina",
   "Complex | Whitney Cummings Playfully Shuts Down Miranda Cosgrove and Awkwafina Dating Rumors",
   "Us Weekly | DWTS’ Rylee Arnold Breaks Silence on Connor Wood Romance Rumors After Walker Lyons Split",
   "Page Six | ‘DWTS’ pro Sharna Burgess finally addresses Brian Austin Green split speculation",
-  "Us Weekly | DWTS’ Sharna Burgess and Brian Austin Green Shut Down Split Speculation: ‘Calm Down’"
+  "Us Weekly | DWTS’ Sharna Burgess and Brian Austin Green Shut Down Split Speculation: ‘Calm Down’",
+  "Just Jared | Gypsy-Rose Blanchard Returns to Instagram, Shares New Photo With Nick Lee After Denying Dating Rumors",
+  "Entertainment Weekly | ‘DWTS’ pro Rylee Arnold confirms split from Walker Lyons, denies Connor Wood rumors"
  ]
 }
