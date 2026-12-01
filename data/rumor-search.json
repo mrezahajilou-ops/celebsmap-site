@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T20:25:37.923Z",
+ "at": "2026-12-01T20:38:11.071Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -23,11 +23,11 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 8
+   "found": 2
   }
  ],
- "fromTrustedOutlets": 17,
- "fromPersonSearches": 43,
+ "fromTrustedOutlets": 11,
+ "fromPersonSearches": 42,
  "keptOnRadar": 41,
  "sample": [
   "Yahoo | Chris Hughes Comes Out Swinging Over JoJo Siwa Split Rumors",
