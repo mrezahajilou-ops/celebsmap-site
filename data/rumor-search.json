@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T03:04:15.668Z",
+ "at": "2026-12-01T03:29:04.600Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,16 +19,16 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 4
+   "found": 3
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
    "found": 6
   }
  ],
- "fromTrustedOutlets": 18,
- "fromPersonSearches": 33,
- "keptOnRadar": 38,
+ "fromTrustedOutlets": 17,
+ "fromPersonSearches": 35,
+ "keptOnRadar": 39,
  "sample": [
   "Yahoo Sports | Brewers reportedly in talks with right-hander Nick Pivetta",
   "Page Six | Exclusive | Crew of ‘Live 2 Die’ film say they’re still unpaid months after aborted shoot",

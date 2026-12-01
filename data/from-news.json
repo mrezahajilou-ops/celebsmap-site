@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T00:05:16.150Z",
+ "at": "2026-12-01T03:15:39.025Z",
  "checked": [
   {
    "name": "Huw Edwards",
@@ -12,7 +12,32 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Gotham Film Awards",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Gotham Film",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Film Awards",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Updating Live",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Hunger Games",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Bola Negra",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -82,6 +107,46 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "La Bola Negra",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "La Bola",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Secret Wars",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Quentin Tarantino",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Won’t Be",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Fuerza Regida",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Reza Rahadian",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Winners List",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Gotham Awards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -122,11 +187,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "John Turturro",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Part Three",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -138,11 +198,6 @@
   },
   {
    "name": "Monday Streaming",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Bola Negra",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -208,11 +263,6 @@
   },
   {
    "name": "Release Date",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Short Film",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -283,11 +333,6 @@
   },
   {
    "name": "Focker In-Law",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Sunday Morning",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -428,8 +473,8 @@
   },
   {
    "name": "Lady Gaga",
-   "added": true,
-   "note": "Music"
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Sombr",
@@ -503,6 +548,11 @@
   },
   {
    "name": "Kate Winslet",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "John Turturro",
    "added": true,
    "note": "Film"
   },
@@ -630,6 +680,11 @@
    "name": "John Stamos",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "MF Doom",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Christine Baranski",
