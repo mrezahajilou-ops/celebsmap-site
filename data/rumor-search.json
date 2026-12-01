@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T19:48:07.521Z",
+ "at": "2026-12-01T20:00:37.826Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,16 +19,16 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 3
+   "found": 1
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 6
+   "found": 3
   }
  ],
- "fromTrustedOutlets": 19,
- "fromPersonSearches": 43,
- "keptOnRadar": 42,
+ "fromTrustedOutlets": 14,
+ "fromPersonSearches": 42,
+ "keptOnRadar": 41,
  "sample": [
   "Page Six | Exclusive | Crew of ‘Live 2 Die’ film say they’re still unpaid months after aborted shoot",
   "IGN Africa | Channing Tatum Thinks He's 'Too Old' to Play Gambit in the MCU's New X-Men Movie",
