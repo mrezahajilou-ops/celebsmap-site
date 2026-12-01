@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T04:43:48.078Z",
+ "at": "2026-12-01T04:56:06.427Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -15,18 +15,18 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 6
+   "found": 10
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 11
+   "found": 3
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
    "found": 4
   }
  ],
- "fromTrustedOutlets": 23,
+ "fromTrustedOutlets": 19,
  "fromPersonSearches": 35,
  "keptOnRadar": 40,
  "sample": [
@@ -37,6 +37,6 @@
   "Us Weekly | DWTS’ Rylee Arnold Breaks Silence on Connor Wood Romance Rumors After Walker Lyons Split",
   "Page Six | ‘DWTS’ pro Sharna Burgess finally addresses Brian Austin Green split speculation",
   "Us Weekly | DWTS’ Sharna Burgess and Brian Austin Green Shut Down Split Speculation: ‘Calm Down’",
-  "Just Jared | Gypsy-Rose Blanchard Returns to Instagram, Shares New Photo With Nick Lee After Denying Dating Rumors"
+  "Entertainment Weekly | ‘DWTS’ pro Sharna Burgess responds to Brian Austin Green split rumors"
  ]
 }
