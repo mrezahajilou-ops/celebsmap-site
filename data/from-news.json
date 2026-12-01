@@ -1,20 +1,20 @@
 {
- "at": "2026-12-01T09:31:31.678Z",
+ "at": "2026-12-01T12:38:45.555Z",
  "checked": [
+  {
+   "name": "Huw Edwards",
+   "added": false,
+   "note": "already in the monthly list"
+  },
   {
    "name": "Cyber Monday",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Huw Edwards",
+   "name": "Quentin Tarantino",
    "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "James Bond",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "note": "already in the monthly list"
   },
   {
    "name": "Gotham Film Awards",
@@ -28,6 +28,16 @@
   },
   {
    "name": "Film Awards",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Christopher Nolan",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Part Three",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -47,7 +57,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Quentin Tarantino",
+   "name": "James Bond",
    "added": false,
    "note": "already in the monthly list"
   },
@@ -58,11 +68,6 @@
   },
   {
    "name": "Bad Monkey",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Thomas Noguchi",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -87,24 +92,39 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Being Heumann",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Turned Pretty",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Richard Madden",
-   "added": true,
-   "note": "Film"
+   "name": "Jon Landau Remembers",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Gugu Mbatha-Raw",
+   "name": "Jon Landau",
    "added": true,
-   "note": "Film"
+   "note": "Music"
+  },
+  {
+   "name": "Landau Remembers",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Matt Johnson",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Richard Drummie",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Boss Says",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Cannes Market",
@@ -158,8 +178,8 @@
   },
   {
    "name": "Kelly Clarkson",
-   "added": false,
-   "note": "already in the monthly list"
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Hulu Bundle Is",
@@ -182,17 +202,17 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Thomas Noguchi",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Online Free",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Macy’s Thanksgiving",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Part Three",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -287,11 +307,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Judi Dench",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
    "name": "Florence Pugh",
    "added": true,
    "note": "Film"
@@ -305,6 +320,11 @@
    "name": "Michael Jackson",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "James Acaster",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Ian McKellen",
@@ -357,6 +377,11 @@
    "note": "Sport"
   },
   {
+   "name": "Olivia Wilde",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Robert Pattinson",
    "added": true,
    "note": "Film"
@@ -402,6 +427,11 @@
    "note": "Film"
   },
   {
+   "name": "Mick Jagger",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Kirk Cousins",
    "added": true,
    "note": "Sport"
@@ -413,8 +443,8 @@
   },
   {
    "name": "Prince (musician)",
-   "added": true,
-   "note": "Music"
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Dwayne Johnson",
@@ -472,6 +502,11 @@
    "note": "Film"
   },
   {
+   "name": "Willem Dafoe",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Daniel Radcliffe",
    "added": true,
    "note": "Film"
@@ -508,8 +543,8 @@
   },
   {
    "name": "Maura Higgins",
-   "added": true,
-   "note": "Media"
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Kate Winslet",
@@ -538,6 +573,11 @@
   },
   {
    "name": "James Norton (actor)",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Paul Walker",
    "added": true,
    "note": "Film"
   },
@@ -603,8 +643,8 @@
   },
   {
    "name": "Carrie Coon",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Miranda Cosgrove",
@@ -620,6 +660,11 @@
    "name": "Anthony Ippolito",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "David Byrne",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Mike Love",
@@ -638,6 +683,11 @@
   },
   {
    "name": "Joe Rogan",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jimmy Kimmel",
    "added": true,
    "note": "Film"
   },
@@ -722,6 +772,11 @@
    "note": "Film"
   },
   {
+   "name": "Richard Madden",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Dave Chappelle",
    "added": true,
    "note": "Film"
@@ -737,6 +792,11 @@
    "note": "Music"
   },
   {
+   "name": "Jelly Roll (singer)",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Kelly Osbourne",
    "added": true,
    "note": "Film"
@@ -745,6 +805,11 @@
    "name": "Ann Wilson",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Gugu Mbatha-Raw",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Al Jardine",
@@ -767,6 +832,11 @@
    "note": "Sport"
   },
   {
+   "name": "Meadow Walker",
+   "added": true,
+   "note": "Media"
+  },
+  {
    "name": "Bronson Reed",
    "added": true,
    "note": "Sport"
@@ -778,6 +848,16 @@
   },
   {
    "name": "Whitney Cummings",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Dylan Mulvaney",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Ruth Madeley",
    "added": true,
    "note": "Film"
   },
@@ -827,9 +907,19 @@
    "note": "Film"
   },
   {
+   "name": "Monroe (singer)",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Adéla",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Jeremy Clarkson",
+   "added": true,
+   "note": "Media"
   },
   {
    "name": "Ryan Reynolds",
@@ -838,13 +928,8 @@
   },
   {
    "name": "Lady Gaga",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Jimmy Kimmel",
    "added": true,
-   "note": "Film"
+   "note": "Music"
   }
  ]
 }
