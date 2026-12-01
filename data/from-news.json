@@ -1,8 +1,13 @@
 {
- "at": "2026-11-30T20:55:19.472Z",
+ "at": "2026-12-01T00:05:16.150Z",
  "checked": [
   {
    "name": "Huw Edwards",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Cyber Monday",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -12,27 +17,37 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "De Luca",
+   "name": "Bad Monkey",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Thomas Noguchi",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Percy Jackson",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Streaming Deals",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Macy’s Thanksgiving",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Longtime Manager",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Kate Middleton",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "You Can See",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "You Can",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Can See",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -52,16 +67,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Michael De Luca",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Michael De",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Being Heumann",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -77,7 +82,52 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Longtime Manager",
+   "name": "Gotham Awards",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Holiday Spectacular",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Kelly Clarkson",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Hulu Bundle Is",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Hulu Bundle",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Bundle Is",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "More Than",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Online Free",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "John Turturro",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Part Three",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -92,21 +142,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Streaming Deals",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Cyber Monday",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Percy Jackson",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Bola Negra",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -117,12 +152,17 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Warner Bros",
+   "name": "You Can See",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Pamela Abdy",
+   "name": "You Can",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Can See",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -135,16 +175,6 @@
    "name": "Ventana Sur",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Pam Abdy",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Simon Pegg",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Netflix Tax",
@@ -262,6 +292,11 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Florence Pugh",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Hannah Fry",
    "added": true,
    "note": "Media"
@@ -288,11 +323,6 @@
   },
   {
    "name": "Hunter Schafer",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Dolly Parton",
    "added": true,
    "note": "Film"
   },
@@ -382,6 +412,11 @@
    "note": "Film"
   },
   {
+   "name": "Prince (musician)",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Dwayne Johnson",
    "added": true,
    "note": "Film"
@@ -400,6 +435,11 @@
    "name": "Sombr",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Sharon Tate",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Rihanna",
@@ -455,6 +495,11 @@
    "name": "Neymar",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Maura Higgins",
+   "added": true,
+   "note": "Media"
   },
   {
    "name": "Kate Winslet",
@@ -522,6 +567,11 @@
    "note": "Sport"
   },
   {
+   "name": "Sam Darnold",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Elizabeth Banks",
    "added": true,
    "note": "Film"
@@ -567,6 +617,11 @@
    "note": "Music"
   },
   {
+   "name": "Joe Rogan",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Mike McCarthy",
    "added": true,
    "note": "Sport"
@@ -588,6 +643,11 @@
   },
   {
    "name": "David Corenswet",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Simon Pegg",
    "added": true,
    "note": "Film"
   },
@@ -632,6 +692,11 @@
    "note": "Film"
   },
   {
+   "name": "Rey Mysterio",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Carly Rae Jepsen",
    "added": true,
    "note": "Music"
@@ -662,9 +727,29 @@
    "note": "Film"
   },
   {
+   "name": "Paige (wrestler)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Bronson Reed",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Carnie Wilson",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Whitney Cummings",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Michael De Luca",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Scott Satterfield",
@@ -672,7 +757,17 @@
    "note": "Sport"
   },
   {
+   "name": "Leomie Anderson",
+   "added": true,
+   "note": "Media"
+  },
+  {
    "name": "Claire Sweeney",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Angie Martinez",
    "added": true,
    "note": "Music"
   },
@@ -685,11 +780,6 @@
    "name": "Adéla",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Whitney Cummings",
-   "added": true,
-   "note": "Film"
   }
  ]
 }

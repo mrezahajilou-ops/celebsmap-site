@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T23:53:49.543Z",
+ "at": "2026-12-01T00:23:11.435Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,16 +19,16 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 4
+   "found": 10
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 3
+   "found": 5
   }
  ],
- "fromTrustedOutlets": 14,
- "fromPersonSearches": 25,
- "keptOnRadar": 34,
+ "fromTrustedOutlets": 22,
+ "fromPersonSearches": 35,
+ "keptOnRadar": 38,
  "sample": [
   "Yahoo Sports | Brewers reportedly in talks with right-hander Nick Pivetta",
   "Polygon.com | Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie",
