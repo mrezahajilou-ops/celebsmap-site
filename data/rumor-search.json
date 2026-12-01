@@ -1,9 +1,9 @@
 {
- "at": "2026-12-01T06:39:47.381Z",
+ "at": "2026-12-01T06:52:16.984Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 0
+   "error": "Error: HTTP 429"
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
@@ -15,19 +15,19 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 9
+   "found": 6
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 9
+   "found": 3
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 3
+   "found": 6
   }
  ],
- "fromTrustedOutlets": 21,
- "fromPersonSearches": 37,
+ "fromTrustedOutlets": 15,
+ "fromPersonSearches": 36,
  "keptOnRadar": 42,
  "sample": [
   "Yahoo | Whitney Cummings Quashes Dating Rumors Between Miranda Cosgrove and Awkwafina",
@@ -35,8 +35,8 @@
   "Us Weekly | DWTS’ Rylee Arnold Breaks Silence on Connor Wood Romance Rumors After Walker Lyons Split",
   "Page Six | ‘DWTS’ pro Sharna Burgess finally addresses Brian Austin Green split speculation",
   "Us Weekly | DWTS’ Sharna Burgess and Brian Austin Green Shut Down Split Speculation: ‘Calm Down’",
-  "Entertainment Weekly | ‘DWTS’ pro Sharna Burgess responds to Brian Austin Green split rumors",
-  "Yahoo News Singapore | Why Do People Think Miranda Cosgrove And Awkwafina Are Dating? The Viral Rumors, Edits And Memes Explained",
-  "Yahoo News UK | “DWTS” pro Rylee Arnold confirms split from Walker Lyons, addresses Connor Wood romance rumors"
+  "Just Jared | Gypsy-Rose Blanchard Returns to Instagram, Shares New Photo With Nick Lee After Denying Dating Rumors",
+  "Entertainment Weekly | ‘DWTS’ pro Rylee Arnold confirms split from Walker Lyons, denies Connor Wood rumors",
+  "Yahoo Sports | LaVine Bluntly Rejects Buyout Rumors, Heat Deal Fades"
  ]
 }
