@@ -1,9 +1,9 @@
 {
- "at": "2026-12-02T05:05:26.155Z",
+ "at": "2026-12-02T05:17:54.908Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 0
+   "error": "TypeError: fetch failed"
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
@@ -19,15 +19,15 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 3
+   "found": 2
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
    "found": 6
   }
  ],
- "fromTrustedOutlets": 19,
- "fromPersonSearches": 50,
+ "fromTrustedOutlets": 18,
+ "fromPersonSearches": 49,
  "keptOnRadar": 42,
  "sample": [
   "Yahoo | Alicia Keys to perform during Super Bowl 61 opening ceremony",
