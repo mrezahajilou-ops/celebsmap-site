@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T15:09:07.712Z",
+ "at": "2026-12-02T15:22:05.669Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -23,12 +23,12 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 8
+   "found": 4
   }
  ],
- "fromTrustedOutlets": 25,
+ "fromTrustedOutlets": 21,
  "fromPersonSearches": 54,
- "keptOnRadar": 21,
+ "keptOnRadar": 20,
  "sample": [
   "The Times of India | OpenAI is reportedly in talks to deploy 300 megawatts of its own AI chips at a Texas data centre backed b",
   "Yahoo Sports | Red Sox Postseason Pitching Hero Lands $20 Million Deal With NL East Club",
