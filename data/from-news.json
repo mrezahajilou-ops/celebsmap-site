@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T03:58:13.601Z",
+ "at": "2026-12-02T07:09:43.303Z",
  "checked": [
   {
    "name": "Huw Edwards",
@@ -107,11 +107,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Fuerza Regida",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Country Christmas",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -172,17 +167,32 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Part Three",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Bad Monkey",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Percy Jackson",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Shah Rukh Khan",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Shah Rukh",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Rukh Khan",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Bon Jovi",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -228,6 +238,11 @@
   },
   {
    "name": "Former Berkshire",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Fuerza Regida",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -302,37 +317,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Just Look Up",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Just Look",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Look Up",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Oscar Contender",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Sets Peacock Premiere",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Sets Peacock",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Peacock Premiere",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -398,6 +383,21 @@
   },
   {
    "name": "Over Huw Edwards",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Over Huw",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Bob Iger Book",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Bob Iger",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -497,11 +497,6 @@
    "note": "Film"
   },
   {
-   "name": "Anthony Ippolito",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Henry Cavill",
    "added": true,
    "note": "Film"
@@ -547,11 +542,6 @@
    "note": "Film"
   },
   {
-   "name": "Rose Byrne",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Martin McDonagh",
    "added": true,
    "note": "Film"
@@ -592,17 +582,7 @@
    "note": "Film"
   },
   {
-   "name": "Jack Nicholson",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Olivia Colman",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Meghann Fahy",
    "added": true,
    "note": "Film"
   },
@@ -672,6 +652,11 @@
    "note": "Film"
   },
   {
+   "name": "Alanis Morissette",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Al Jardine",
    "added": true,
    "note": "Music"
@@ -707,7 +692,17 @@
    "note": "Film"
   },
   {
+   "name": "Lana Del Rey",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Morgan Freeman",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Rosamund Pike",
    "added": true,
    "note": "Film"
   },
@@ -715,11 +710,6 @@
    "name": "Jahmyr Gibbs",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Ozzy Osbourne",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Sharon Tate",
@@ -797,7 +787,7 @@
    "note": "Film"
   },
   {
-   "name": "Anthony Hopkins",
+   "name": "Jenny McCarthy",
    "added": true,
    "note": "Film"
   },
@@ -810,11 +800,6 @@
    "name": "Drake (musician)",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Ray Nicholson",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Dave Bautista",
@@ -892,6 +877,11 @@
    "note": "Film"
   },
   {
+   "name": "Daisy Edgar-Jones",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Cara Delevingne",
    "added": true,
    "note": "Film"
@@ -937,6 +927,11 @@
    "note": "Media"
   },
   {
+   "name": "Baker Mayfield",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Blake Shelton",
    "added": true,
    "note": "Music"
@@ -957,6 +952,11 @@
    "note": "Sport"
   },
   {
+   "name": "Jason Wilcox",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Jimmy Fallon",
    "added": true,
    "note": "Film"
@@ -965,11 +965,6 @@
    "name": "Agit Kabayel",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Sam Worthington",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Alicia Keys",
@@ -1052,9 +1047,9 @@
    "note": "Sport"
   },
   {
-   "name": "Kelly Osbourne",
+   "name": "Todd Bowles",
    "added": true,
-   "note": "Film"
+   "note": "Sport"
   },
   {
    "name": "Jelly Roll (singer)",
@@ -1080,6 +1075,11 @@
    "name": "Tosh Lupoi",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Matt Johnson (director)",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Richard Drummie",
@@ -1132,9 +1132,9 @@
    "note": "Sport"
   },
   {
-   "name": "Dylan Mulvaney",
+   "name": "Dave Canales",
    "added": true,
-   "note": "Film"
+   "note": "Sport"
   },
   {
    "name": "Carmela Zumbado",
@@ -1172,7 +1172,7 @@
    "note": "Film"
   },
   {
-   "name": "Jenny McCarthy",
+   "name": "Michael De Luca",
    "added": true,
    "note": "Film"
   },
@@ -1205,6 +1205,11 @@
    "name": "Ryan Reynolds",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "Trisha Krishnan",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Ezra Frech",
