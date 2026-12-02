@@ -1,9 +1,9 @@
 {
- "at": "2026-12-02T09:11:00.021Z",
+ "at": "2026-12-02T09:23:22.023Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 0
+   "found": 3
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
@@ -15,28 +15,28 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "error": "Error: HTTP 429"
+   "found": 9
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 4
+   "found": 3
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "error": "Error: HTTP 429"
+   "found": 9
   }
  ],
- "fromTrustedOutlets": 5,
+ "fromTrustedOutlets": 25,
  "fromPersonSearches": 49,
- "keptOnRadar": 34,
+ "keptOnRadar": 33,
  "sample": [
+  "Yahoo Sports | Red Sox Postseason Pitching Hero Lands $20 Million Deal With NL East Club",
+  "Digital Spy | Ludwig star linked to iconic James Bond role after being 'seen as the perfect choice'",
+  "Yahoo Sports | Brewers Predicted to Steal Star From NL Rival",
   "Yahoo | Alicia Keys to perform during Super Bowl 61 opening ceremony",
-  "Yahoo Lifestyle Singapore | Yao Chen denies dating a \"relationship blogger\"",
-  "Entertainment Weekly | ‘DWTS’ pro Rylee Arnold confirms split from Walker Lyons, denies Connor Wood rumors",
-  "The Hollywood Reporter India | Trisha Krishnan Denies Interest in Joining Politics: 'My Focus Remains on Cinema'",
-  "Goal.com | Al-Ahli star Ivan Toney shuts down Premier League return rumours amid Newcastle, Man Utd and Tottenham links",
-  "Yahoo Sports | WWE Reportedly Skipped a Bronson Reed Tribute on RAW Due to Potential Legal Concerns",
-  "Yahoo Sports | Dwayne Johnson sparks WWE retirement rumors with an emotional gesture at Survivor Series",
-  "Parade Magazine | Dwayne Johnson Sparks Retirement Rumors After Leaving 2 Personal Items in WWE Ring During Emotional Return"
+  "Page Six | Exclusive | Alix Earle and Zack Bia’s relationship status revealed as romance rumors swirl",
+  "Yahoo | 'Southern Charm' Star Austen Kroll Shuts Down Kristin Cavallari Romance Rumors",
+  "Yahoo | Whitney Cummings Quashes Dating Rumors Between Miranda Cosgrove and Awkwafina",
+  "Complex | Whitney Cummings Playfully Shuts Down Miranda Cosgrove and Awkwafina Dating Rumors"
  ]
 }
