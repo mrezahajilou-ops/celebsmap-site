@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T01:32:23.649Z",
+ "at": "2026-12-02T01:44:57.967Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -23,14 +23,14 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 4
+   "found": 10
   }
  ],
- "fromTrustedOutlets": 14,
- "fromPersonSearches": 46,
+ "fromTrustedOutlets": 20,
+ "fromPersonSearches": 47,
  "keptOnRadar": 42,
  "sample": [
-  "Yahoo | Alicia Keys to perform during Super Bowl 61 opening ceremony",
+  "Yahoo Sports | Alicia Keys to perform during Super Bowl 61 opening ceremony",
   "Page Six | Exclusive | Alix Earle and Zack Bia’s relationship status revealed as romance rumors swirl",
   "Us Weekly | DWTS’ Ezra Sosa Reminds Fans to Touch Grass After Rylee Arnold and Connor Wood Romance Rumors",
   "Yahoo | Whitney Cummings Quashes Dating Rumors Between Miranda Cosgrove and Awkwafina",
