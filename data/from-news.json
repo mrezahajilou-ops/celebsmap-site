@@ -1,10 +1,15 @@
 {
- "at": "2026-12-02T07:09:43.303Z",
+ "at": "2026-12-02T10:12:49.468Z",
  "checked": [
   {
    "name": "Huw Edwards",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "Warren Buffett",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "You Can See",
@@ -22,22 +27,12 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Warren Buffett",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Edwards Doc",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Critics Circle",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Cyber Monday",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -52,19 +47,24 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Gotham Film Awards",
+   "name": "Fish Head Curry",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Gotham Film",
+   "name": "Fish Head",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Film Awards",
+   "name": "Head Curry",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Wu Kang-ren",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Versant Chairman David",
@@ -83,21 +83,6 @@
   },
   {
    "name": "Health Reasons",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "La Bola Negra",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "La Bola",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Bola Negra",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -162,7 +147,17 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "More Than",
+   "name": "Gotham Film Awards",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Gotham Film",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Film Awards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -172,9 +167,14 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Percy Jackson",
+   "name": "Gong Li",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Vivian Wu",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Shah Rukh Khan",
@@ -188,11 +188,6 @@
   },
   {
    "name": "Rukh Khan",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Bon Jovi",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -213,6 +208,21 @@
   },
   {
    "name": "Kits Are",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "La Bola Negra",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "La Bola",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Bola Negra",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -262,11 +272,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Deal Is",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Eleanor Wilson",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -292,11 +297,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Warner Bros",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "My Bloody Valentine",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -313,11 +313,6 @@
   },
   {
    "name": "Deb Googe",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Oscar Contender",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -352,22 +347,12 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Hunger Games",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Snail Mail",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Reveals Premiere",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Jingle Ball",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -402,6 +387,21 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Iger Book",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Banijay Rights",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Cannes Market",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Russell Brand",
    "added": true,
    "note": "Film"
@@ -415,6 +415,11 @@
    "name": "Mauricio Pochettino",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Patrick Stewart",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Sylvester Stallone",
@@ -487,6 +492,11 @@
    "note": "Sport"
   },
   {
+   "name": "Ian McKellen",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Jack Lowden",
    "added": true,
    "note": "Film"
@@ -515,6 +525,11 @@
    "name": "Dwayne Johnson",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Bob Dylan",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Jennifer Lopez",
@@ -595,6 +610,11 @@
    "name": "Malin Akerman",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "David Bowie",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Daniel Radcliffe",
@@ -802,9 +822,9 @@
    "note": "Music"
   },
   {
-   "name": "Dave Bautista",
+   "name": "Dannii Minogue",
    "added": true,
-   "note": "Sport"
+   "note": "Music"
   },
   {
    "name": "MF Doom",
@@ -942,6 +962,11 @@
    "note": "Music"
   },
   {
+   "name": "Jon Bon Jovi",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Jimmy Kimmel",
    "added": true,
    "note": "Film"
@@ -1017,6 +1042,11 @@
    "note": "Film"
   },
   {
+   "name": "Trisha Krishnan",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Gugu Mbatha-Raw",
    "added": true,
    "note": "Film"
@@ -1050,11 +1080,6 @@
    "name": "Todd Bowles",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Jelly Roll (singer)",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Paige (wrestler)",
@@ -1132,12 +1157,22 @@
    "note": "Sport"
   },
   {
+   "name": "Elizabeth Yu",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Dave Canales",
    "added": true,
    "note": "Sport"
   },
   {
    "name": "Carmela Zumbado",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Michael De Luca",
    "added": true,
    "note": "Film"
   },
@@ -1150,6 +1185,11 @@
    "name": "Chris Jansing",
    "added": true,
    "note": "Media"
+  },
+  {
+   "name": "Jose Chameleone",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Reza Rahadian",
@@ -1172,9 +1212,9 @@
    "note": "Film"
   },
   {
-   "name": "Michael De Luca",
+   "name": "Jack Antonoff",
    "added": true,
-   "note": "Film"
+   "note": "Music"
   },
   {
    "name": "Andrew Garfield",
@@ -1207,9 +1247,9 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Trisha Krishnan",
+   "name": "Iggy Pop",
    "added": true,
-   "note": "Film"
+   "note": "Music"
   },
   {
    "name": "Ezra Frech",
