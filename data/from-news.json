@@ -1,13 +1,43 @@
 {
- "at": "2026-12-02T20:47:36.724Z",
+ "at": "2026-12-02T21:49:41.976Z",
  "checked": [
   {
-   "name": "Florian_Wirtz",
+   "name": "Bradley_Barcola",
    "added": true,
    "note": "Sport"
   },
   {
    "name": "Liam_Lawson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Koke_(footballer,_born_1992)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Estêvão_Willian",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jacob_Ramsey",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Camilo_Durán",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Meghan_McCain",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Florian_Wirtz",
    "added": true,
    "note": "Sport"
   },
@@ -107,26 +137,6 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Edwards Doc",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "You Can See",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "You Can",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Can See",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Spirit Awards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -167,6 +177,21 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "You Can See",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "You Can",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Can See",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Film Festival",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -187,7 +212,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Huw Edwards Doc",
+   "name": "Edwards Doc",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -195,16 +220,6 @@
    "name": "So Far",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Critics Circle",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Mariella Frostrup",
-   "added": false,
-   "note": "already in the monthly list"
   },
   {
    "name": "National Board",
@@ -253,6 +268,11 @@
   },
   {
    "name": "Spotify Wrapped",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Huw Edwards Doc",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -307,39 +327,19 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Critics Circle",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Angela Russo-Otstot",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Maceo Parker",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Paper Tiger",
+   "name": "Mariella Frostrup",
    "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "James Gray",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Adam Driver",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Mickey Mouse",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Sherry Alberoni",
-   "added": true,
-   "note": "Film"
+   "note": "already in the monthly list"
   },
   {
    "name": "Full List",
@@ -358,11 +358,6 @@
   },
   {
    "name": "Violent Night",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Hunger Games",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -408,11 +403,6 @@
   },
   {
    "name": "Federation Studios",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Exec Producer",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -498,6 +488,21 @@
   },
   {
    "name": "Alex Huston",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Huston Fischer",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Palm Springs",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Experiential Sponsorships",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -612,11 +617,6 @@
    "note": "Film"
   },
   {
-   "name": "Henry Cavill",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Fernando Mendoza",
    "added": true,
    "note": "Sport"
@@ -625,6 +625,11 @@
    "name": "Phoebe Bridgers",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Pedro Pascal",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Alan Ritchson",
@@ -727,11 +732,6 @@
    "note": "Music"
   },
   {
-   "name": "Leomie Anderson",
-   "added": true,
-   "note": "Media"
-  },
-  {
    "name": "Madonna",
    "added": true,
    "note": "Film"
@@ -793,6 +793,11 @@
   },
   {
    "name": "David Tennant",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Adam Driver",
    "added": true,
    "note": "Film"
   },
@@ -877,11 +882,6 @@
    "note": "Music"
   },
   {
-   "name": "Harvey Weinstein",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "James Acaster",
    "added": true,
    "note": "Film"
@@ -912,6 +912,11 @@
    "note": "Film"
   },
   {
+   "name": "Drake (musician)",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Mark Ballas",
    "added": true,
    "note": "Music"
@@ -925,6 +930,16 @@
    "name": "Raphinha",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Pete Davidson",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Quincy Jones",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Dove Cameron",
@@ -1032,17 +1047,7 @@
    "note": "Music"
   },
   {
-   "name": "Baker Mayfield",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Josh Homme",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Blake Shelton",
    "added": true,
    "note": "Music"
   },
@@ -1132,6 +1137,11 @@
    "note": "Film"
   },
   {
+   "name": "Ella Rubin",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Trisha Krishnan",
    "added": true,
    "note": "Film"
@@ -1148,11 +1158,6 @@
   },
   {
    "name": "Von Miller",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Todd Bowles",
    "added": true,
    "note": "Sport"
   },
@@ -1227,14 +1232,14 @@
    "note": "Sport"
   },
   {
+   "name": "Mary Beth Barone",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Stassi Schroeder",
    "added": true,
    "note": "Media"
-  },
-  {
-   "name": "Quincy (actor)",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Andrew Watt",
@@ -1267,9 +1272,9 @@
    "note": "Film"
   },
   {
-   "name": "Chris Jansing",
+   "name": "Maceo Parker",
    "added": true,
-   "note": "Media"
+   "note": "Music"
   },
   {
    "name": "Jose Chameleone",
@@ -1292,6 +1297,11 @@
    "note": "Film"
   },
   {
+   "name": "Sherry Alberoni",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Lainey Wilson",
    "added": false,
    "note": "already in the monthly list"
@@ -1302,9 +1312,9 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Mary Beth Barone",
-   "added": true,
-   "note": "Film"
+   "name": "Bruno Mars",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Prince (musician)",
@@ -1325,21 +1335,6 @@
    "name": "Sandra Bullock",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Drake (musician)",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Pete Davidson",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Ella Rubin",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Ryan Reynolds",
