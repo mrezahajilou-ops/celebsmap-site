@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T20:09:31.353Z",
+ "at": "2026-12-02T20:22:45.019Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -23,19 +23,19 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 4
+   "found": 3
   }
  ],
- "fromTrustedOutlets": 23,
- "fromPersonSearches": 48,
+ "fromTrustedOutlets": 22,
+ "fromPersonSearches": 49,
  "keptOnRadar": 25,
  "sample": [
   "The Times of India | OpenAI is reportedly in talks to deploy 300 megawatts of its own AI chips at a Texas data centre backed b",
-  "Yahoo Sports | Red Sox Postseason Pitching Hero Lands $20 Million Deal With NL East Club",
   "Yahoo Sports | Red Sox Playoff Hero in Talks to Join World Series Champs Before Lockout: Report",
+  "Yahoo Sports | Red Sox Postseason Pitching Hero Lands $20 Million Deal With NL East Club",
   "Yahoo Sports | Brewers Predicted to Steal Star From NL Rival",
+  "Yahoo Sports | Real Madrid and Barcelona in talks for 2027 pre-season Clasico in the USA",
   "Yahoo Sports | Barcelona and Real Madrid in talks over blockbuster U.S. Clasico during 2027/28 pre-season",
-  "Yahoo Sports | Flurry of signings filled Monday as CBA expiration approaches tonight",
   "Yahoo | Alicia Keys to perform during Super Bowl 61 opening ceremony",
   "USA Today | Did JoJo Siwa and Chris Hughes break up? 'Big Brother' star speaks out"
  ]
