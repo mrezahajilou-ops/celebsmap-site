@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T00:48:21.414Z",
+ "at": "2026-12-02T03:58:13.601Z",
  "checked": [
   {
    "name": "Huw Edwards",
@@ -22,6 +22,11 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Warren Buffett",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Edwards Doc",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -33,11 +38,6 @@
   },
   {
    "name": "Cyber Monday",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Warren Buffett",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -67,6 +67,26 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Versant Chairman David",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Versant Chairman",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Chairman David",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Health Reasons",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "La Bola Negra",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -85,11 +105,6 @@
    "name": "Berkshire Hathaway",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Chloe Bailey",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Fuerza Regida",
@@ -172,6 +187,26 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Christmas Special",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Davita Scarlett",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Sets Sights",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Kits Are",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Was So",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -180,31 +215,6 @@
    "name": "Wall Street",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Versant Chairman David",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Versant Chairman",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Chairman David",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Health Reasons",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Tony Gilroy",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Billionaire Investor",
@@ -222,11 +232,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Carmela Zumbado",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Legally Blonde",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -235,16 +240,6 @@
    "name": "Elle Woods",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Alexander Hodge",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Alice Hewkin",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Snowfall Saga",
@@ -402,6 +397,11 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Over Huw Edwards",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Russell Brand",
    "added": true,
    "note": "Film"
@@ -448,11 +448,6 @@
   },
   {
    "name": "Mike Love",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Michael Jackson",
    "added": true,
    "note": "Music"
   },
@@ -742,11 +737,6 @@
    "note": "Sport"
   },
   {
-   "name": "Sabrina Carpenter",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Beyoncé",
    "added": true,
    "note": "Music"
@@ -788,11 +778,6 @@
   },
   {
    "name": "Sienna Spiro",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Cardi B",
    "added": true,
    "note": "Music"
   },
@@ -855,11 +840,6 @@
    "name": "Travis Knight",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Kylie Minogue",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Bob Mortimer",
@@ -928,11 +908,6 @@
   },
   {
    "name": "Matthew Macfadyen",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Noah Centineo",
    "added": true,
    "note": "Film"
   },
@@ -1052,6 +1027,11 @@
    "note": "Film"
   },
   {
+   "name": "Tony Gilroy",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Michael Bay",
    "added": true,
    "note": "Film"
@@ -1065,6 +1045,11 @@
    "name": "Lil Durk",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Von Miller",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Kelly Osbourne",
@@ -1132,6 +1117,11 @@
    "note": "Sport"
   },
   {
+   "name": "Chloe Bailey",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Paul McGuinness",
    "added": true,
    "note": "Music"
@@ -1147,7 +1137,7 @@
    "note": "Film"
   },
   {
-   "name": "Michael De Luca",
+   "name": "Carmela Zumbado",
    "added": true,
    "note": "Film"
   },
@@ -1167,9 +1157,24 @@
    "note": "Film"
   },
   {
+   "name": "Alice Hewkin",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Monroe (singer)",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Alexander Hodge",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jenny McCarthy",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Andrew Garfield",
@@ -1198,6 +1203,11 @@
   },
   {
    "name": "Ryan Reynolds",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Ezra Frech",
    "added": false,
    "note": "already in the monthly list"
   }
