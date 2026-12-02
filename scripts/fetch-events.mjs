@@ -69,7 +69,11 @@ async function resolve(term) {
   return r;
 }
 
+// The site is English-only: skip headlines that are clearly in another language.
+const FOREIGN = /[«»¿¡]|\b(el|los|las|del|para|contra|frente|pero|una|ein|eine|und|der|die|das|nicht|les|des|une|pour|avec|não|uma|che|della|sono)\b/gi;
+const english = (t) => /[«»¿¡]/.test(t) ? false : (t.match(FOREIGN) || []).length < 2 && !/[^\u0000-\u024F\u2010-\u206F\u20AC]/.test(t);
 function upsert(key, base, heads, geo, t) {
+  heads = heads.filter(h => english(h.t));
   const day = iso.slice(0, 10);
   const id = `${key}-${day}`;
   const ev = events[id] ||= { id, ...base, day, first: iso, geos: {}, heads: [] };
