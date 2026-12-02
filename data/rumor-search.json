@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T08:58:19.568Z",
+ "at": "2026-12-02T09:11:00.021Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -15,7 +15,7 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 9
+   "error": "Error: HTTP 429"
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
@@ -23,20 +23,20 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 6
+   "error": "Error: HTTP 429"
   }
  ],
- "fromTrustedOutlets": 20,
+ "fromTrustedOutlets": 5,
  "fromPersonSearches": 49,
- "keptOnRadar": 35,
+ "keptOnRadar": 34,
  "sample": [
   "Yahoo | Alicia Keys to perform during Super Bowl 61 opening ceremony",
-  "Page Six | Exclusive | Alix Earle and Zack Bia’s relationship status revealed as romance rumors swirl",
-  "Yahoo | 'Southern Charm' Star Austen Kroll Shuts Down Kristin Cavallari Romance Rumors",
-  "Yahoo | Whitney Cummings Quashes Dating Rumors Between Miranda Cosgrove and Awkwafina",
-  "Us Weekly | DWTS’ Ezra Sosa Reminds Fans to Touch Grass After Rylee Arnold and Connor Wood Romance Rumors",
-  "Complex | Whitney Cummings Playfully Shuts Down Miranda Cosgrove and Awkwafina Dating Rumors",
-  "Us Weekly | DWTS’ Rylee Arnold Breaks Silence on Connor Wood Romance Rumors After Walker Lyons Split",
-  "Page Six | ‘DWTS’ pro Sharna Burgess finally addresses Brian Austin Green split speculation"
+  "Yahoo Lifestyle Singapore | Yao Chen denies dating a \"relationship blogger\"",
+  "Entertainment Weekly | ‘DWTS’ pro Rylee Arnold confirms split from Walker Lyons, denies Connor Wood rumors",
+  "The Hollywood Reporter India | Trisha Krishnan Denies Interest in Joining Politics: 'My Focus Remains on Cinema'",
+  "Goal.com | Al-Ahli star Ivan Toney shuts down Premier League return rumours amid Newcastle, Man Utd and Tottenham links",
+  "Yahoo Sports | WWE Reportedly Skipped a Bronson Reed Tribute on RAW Due to Potential Legal Concerns",
+  "Yahoo Sports | Dwayne Johnson sparks WWE retirement rumors with an emotional gesture at Survivor Series",
+  "Parade Magazine | Dwayne Johnson Sparks Retirement Rumors After Leaving 2 Personal Items in WWE Ring During Emotional Return"
  ]
 }
