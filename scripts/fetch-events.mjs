@@ -80,7 +80,7 @@ function upsert(key, base, heads, geo, t) {
   ev.last = iso; ev.name = base.name;
   if (geo) ev.geos[geo] = Math.max(ev.geos[geo] || 0, t || 0);
   for (const h of heads) if (h.t && h.u && !ev.heads.some(x => x.u === h.u || x.t === h.t)) ev.heads.push({ ...h, seen: iso });
-  ev.heads = ev.heads.slice(-20);
+  ev.heads = ev.heads.filter(h => english(h.t)).slice(-20);
   ev.death = base.type === "person" && ev.heads.filter(h => OBIT.test(h.t) && subject(ev.name, h.t)).length >= 2 ? 1 : 0;
   return ev;
 }
