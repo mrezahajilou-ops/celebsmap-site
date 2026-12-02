@@ -1,6 +1,31 @@
 {
- "at": "2026-12-02T21:49:41.976Z",
+ "at": "2026-12-02T22:52:48.544Z",
  "checked": [
+  {
+   "name": "Estêvão_Willian",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Justin_Langer",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Marcos_Llorente",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Simon_Edvinsson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Bill_Cosby",
+   "added": true,
+   "note": "Film"
+  },
   {
    "name": "Bradley_Barcola",
    "added": true,
@@ -13,11 +38,6 @@
   },
   {
    "name": "Koke_(footballer,_born_1992)",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Estêvão_Willian",
    "added": true,
    "note": "Sport"
   },
@@ -197,22 +217,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Foo Fighters",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Release Date",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Global Media",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Edwards Doc",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -238,6 +243,11 @@
   },
   {
    "name": "Sue Psychiatrist",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Foo Fighters",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -272,7 +282,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Huw Edwards Doc",
+   "name": "Edwards Doc",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -407,6 +417,11 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Global Media",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Just Look Up",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -423,6 +438,11 @@
   },
   {
    "name": "Jane Austen",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Huw Edwards Doc",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -502,11 +522,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Experiential Sponsorships",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Russell Brand",
    "added": true,
    "note": "Film"
@@ -560,6 +575,11 @@
    "name": "Amanda Seyfried",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Mike Love",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Rob Lowe",
@@ -712,6 +732,11 @@
    "note": "Film"
   },
   {
+   "name": "Malin Akerman",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Hans Zimmer",
    "added": true,
    "note": "Music"
@@ -830,11 +855,6 @@
    "name": "Neymar",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Beyoncé",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "David Harbour",
@@ -982,19 +1002,9 @@
    "note": "Media"
   },
   {
-   "name": "Daisy Edgar-Jones",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Cara Delevingne",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Snoop Dogg",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Colin Firth",
@@ -1052,6 +1062,11 @@
    "note": "Music"
   },
   {
+   "name": "Angie Martinez",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Jimmy Kimmel",
    "added": true,
    "note": "Film"
@@ -1083,6 +1098,11 @@
   },
   {
    "name": "Jimmy Fallon",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Brian Austin Green",
    "added": true,
    "note": "Film"
   },
@@ -1162,6 +1182,11 @@
    "note": "Sport"
   },
   {
+   "name": "Sharna Burgess",
+   "added": true,
+   "note": "Media"
+  },
+  {
    "name": "Shaboozey",
    "added": true,
    "note": "Music"
@@ -1237,6 +1262,11 @@
    "note": "Film"
   },
   {
+   "name": "Dante Moore",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Stassi Schroeder",
    "added": true,
    "note": "Media"
@@ -1307,9 +1337,19 @@
    "note": "already in the monthly list"
   },
   {
+   "name": "Cynthia Erivo",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
    "name": "Maura Higgins",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "Chi McBride",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Bruno Mars",
@@ -1333,11 +1373,6 @@
   },
   {
    "name": "Sandra Bullock",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Ryan Reynolds",
    "added": false,
    "note": "already in the monthly list"
   },
