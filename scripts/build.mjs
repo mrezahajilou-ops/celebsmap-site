@@ -189,9 +189,9 @@ await emit("/", page({
   body: `
 ${trending.length ? `<a class="now" id="live-now" href="${explained.has(trending[0].slug + "-" + people.day) ? `/why/${trending[0].slug}-${people.day}/` : url(trending[0])}"><span class="pulse" aria-hidden="true"></span><b>Happening now</b><span>${esc(trending[0].name)}${trending[0].died ? ` (${trending[0].born.slice(0, 4)}–${trending[0].died.slice(0, 4)})` : ""} drew ${num(trending[0].day)} searches on ${dayLabel}${trending[0].spike >= 1.5 ? `, ${trending[0].spike} times the usual` : ""}.${whyItems(trending[0])[0] ? ` Why: “${esc(whyItems(trending[0])[0].t)}”` : ""}</span></a>` : ""}
 
-${trending.length >= 5 ? `<section class="spot"><div class="shead"><div><h1 class="h1">Who everyone is looking up</h1><p class="hint wide">The five most searched names on ${dayLabel}, with the headline behind each one.</p></div><a class="more" href="/trending/">All trending →</a></div><div class="tiles">${trending.slice(0, 5).map(tile).join("")}</div><p class="hint" style="margin-top:14px">${people.day ? `<a href="/trending/${people.day}/">Explainers for the day's top ten →</a> · ` : ""}<a href="/archive/">Earlier days, weeks and months →</a></p></section>` : ""}
-
 ${liveNow.length ? `<section class="livebox"><div class="shead"><div><h2 class="kicker"><span class="pulse" aria-hidden="true"></span> Live now: what people are searching</h2><p class="hint">From Google's trending searches and our headline feeds, updated about every 12 minutes.</p></div><a class="more" href="/live/">Everything live →</a></div><div class="lgrid">${liveNow.slice(0, 6).map(liveCard).join("")}</div></section>` : ""}
+
+${trending.length >= 5 ? `<section class="spot"><div class="shead"><div><h1 class="h1">Who everyone is looking up</h1><p class="hint wide">The five most searched names on ${dayLabel}, with the headline behind each one.</p></div><a class="more" href="/trending/">All trending →</a></div><div class="tiles">${trending.slice(0, 5).map(tile).join("")}</div><p class="hint" style="margin-top:14px">${people.day ? `<a href="/trending/${people.day}/">Explainers for the day's top ten →</a> · ` : ""}<a href="/archive/">Earlier days, weeks and months →</a></p></section>` : ""}
 
 <section class="hero">
 <div class="col-main">
