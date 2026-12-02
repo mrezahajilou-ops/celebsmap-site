@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T13:00:19.845Z",
+ "at": "2026-12-02T13:12:53.005Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,16 +19,16 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 4
+   "found": 3
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 5
+   "found": 10
   }
  ],
- "fromTrustedOutlets": 23,
+ "fromTrustedOutlets": 27,
  "fromPersonSearches": 52,
- "keptOnRadar": 24,
+ "keptOnRadar": 22,
  "sample": [
   "Yahoo Sports | Red Sox Postseason Pitching Hero Lands $20 Million Deal With NL East Club",
   "Yahoo Sports | Brewers Predicted to Steal Star From NL Rival",
