@@ -1,9 +1,9 @@
 {
- "at": "2026-12-02T11:19:59.805Z",
+ "at": "2026-12-02T11:32:33.111Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 3
+   "found": 4
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
@@ -23,20 +23,20 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 9
+   "found": 6
   }
  ],
- "fromTrustedOutlets": 27,
+ "fromTrustedOutlets": 25,
  "fromPersonSearches": 52,
- "keptOnRadar": 28,
+ "keptOnRadar": 27,
  "sample": [
   "Yahoo Sports | Red Sox Postseason Pitching Hero Lands $20 Million Deal With NL East Club",
   "Digital Spy | Ludwig star linked to iconic James Bond role after being 'seen as the perfect choice'",
   "Yahoo Sports | Brewers Predicted to Steal Star From NL Rival",
+  "Yahoo | Real Madrid and Barcelona in talks for 2027 pre-season Clasico in the USA",
   "Yahoo | Alicia Keys to perform during Super Bowl 61 opening ceremony",
   "USA Today | Did JoJo Siwa and Chris Hughes break up? 'Big Brother' star speaks out",
   "Page Six | Exclusive | Alix Earle and Zack Bia’s relationship status revealed as romance rumors swirl",
-  "Yahoo | 'Southern Charm' Star Austen Kroll Shuts Down Kristin Cavallari Romance Rumors",
-  "Yahoo | Whitney Cummings Quashes Dating Rumors Between Miranda Cosgrove and Awkwafina"
+  "Yahoo | 'Southern Charm' Star Austen Kroll Shuts Down Kristin Cavallari Romance Rumors"
  ]
 }
