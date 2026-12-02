@@ -1,9 +1,9 @@
 {
- "at": "2026-12-02T05:55:44.668Z",
+ "at": "2026-12-02T06:08:08.485Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 0
+   "found": 2
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
@@ -11,7 +11,7 @@
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
-   "found": 0
+   "error": "Error: HTTP 429"
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
@@ -26,17 +26,17 @@
    "found": 6
   }
  ],
- "fromTrustedOutlets": 18,
+ "fromTrustedOutlets": 20,
  "fromPersonSearches": 50,
  "keptOnRadar": 42,
  "sample": [
+  "Yahoo Sports | Brewers Predicted to Steal Star From NL Rival",
+  "Digital Spy | Ludwig star linked to iconic James Bond role after being 'seen as the perfect choice'",
   "Yahoo | Alicia Keys to perform during Super Bowl 61 opening ceremony",
   "Page Six | Exclusive | Alix Earle and Zack Bia’s relationship status revealed as romance rumors swirl",
   "Yahoo | 'Southern Charm' Star Austen Kroll Shuts Down Kristin Cavallari Romance Rumors",
   "Us Weekly | DWTS’ Ezra Sosa Reminds Fans to Touch Grass After Rylee Arnold and Connor Wood Romance Rumors",
   "Yahoo | Whitney Cummings Quashes Dating Rumors Between Miranda Cosgrove and Awkwafina",
-  "Complex | Whitney Cummings Playfully Shuts Down Miranda Cosgrove and Awkwafina Dating Rumors",
-  "Us Weekly | DWTS’ Rylee Arnold Breaks Silence on Connor Wood Romance Rumors After Walker Lyons Split",
-  "Page Six | ‘DWTS’ pro Sharna Burgess finally addresses Brian Austin Green split speculation"
+  "Complex | Whitney Cummings Playfully Shuts Down Miranda Cosgrove and Awkwafina Dating Rumors"
  ]
 }
