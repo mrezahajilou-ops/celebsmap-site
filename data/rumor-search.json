@@ -1,9 +1,9 @@
 {
- "at": "2026-12-02T13:53:11.227Z",
+ "at": "2026-12-02T14:05:55.547Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 2
+   "found": 4
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
@@ -19,24 +19,24 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 4
+   "found": 3
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
    "found": 5
   }
  ],
- "fromTrustedOutlets": 21,
+ "fromTrustedOutlets": 22,
  "fromPersonSearches": 54,
- "keptOnRadar": 25,
+ "keptOnRadar": 24,
  "sample": [
   "The Times of India | OpenAI is reportedly in talks to deploy 300 megawatts of its own AI chips at a Texas data centre backed b",
   "Yahoo Sports | Red Sox Postseason Pitching Hero Lands $20 Million Deal With NL East Club",
+  "Yahoo Sports | Brewers Predicted to Steal Star From NL Rival",
+  "Yahoo Sports | Barcelona and Real Madrid in talks over blockbuster U.S. Clasico during 2027/28 pre-season",
   "Yahoo Sports | Alicia Keys to perform during Super Bowl 61 opening ceremony",
   "USA Today | Did JoJo Siwa and Chris Hughes break up? 'Big Brother' star speaks out",
   "Page Six | Exclusive | Alix Earle and Zack Bia’s relationship status revealed as romance rumors swirl",
-  "Yahoo | 'Southern Charm' Star Austen Kroll Shuts Down Kristin Cavallari Romance Rumors",
-  "Yahoo | Whitney Cummings Quashes Dating Rumors Between Miranda Cosgrove and Awkwafina",
-  "Complex | Whitney Cummings Playfully Shuts Down Miranda Cosgrove and Awkwafina Dating Rumors"
+  "Yahoo | 'Southern Charm' Star Austen Kroll Shuts Down Kristin Cavallari Romance Rumors"
  ]
 }
