@@ -1,6 +1,31 @@
 {
- "at": "2026-12-02T16:24:39.578Z",
+ "at": "2026-12-02T17:29:05.124Z",
  "checked": [
+  {
+   "name": "Richard_Hadlee",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ahaan_Panday",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Andy_Lee_(comedian)",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Joel_Davies",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Melanie_Sykes",
+   "added": true,
+   "note": "Media"
+  },
   {
    "name": "Huw Edwards",
    "added": false,
@@ -12,7 +37,32 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Spirit Awards",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Warren Buffett",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Critics Circle",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Release Date",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Global Media",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Huw Edwards Doc",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -32,27 +82,52 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Critics Circle",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Global Media",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Huw Edwards Doc",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Film Festival",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "So Far",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Foo Fighters",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Elle Woods",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Legally Blonde",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Spirit Awards Nominations",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Awards Nominations",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Your Mother Your",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Your Mother",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Mother Your",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Mother Your Mother",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -68,6 +143,11 @@
   },
   {
    "name": "Gong Li",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Film Festival",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -127,17 +207,42 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Slayyyter Announces",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Tour Dates",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Silicon Valley",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Lee Chang-dong",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Possible Love",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "First-Look Photos",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Premiere Date",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Spirit Awards",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Foo Fighters",
+   "name": "Sets Release",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -168,11 +273,6 @@
   },
   {
    "name": "Ahead Of",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Release Date",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -223,16 +323,6 @@
   },
   {
    "name": "Former Berkshire",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Legally Blonde",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Elle Woods",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -322,11 +412,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Quentin Tarantino",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
    "name": "Abbott Elementary",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -338,21 +423,6 @@
   },
   {
    "name": "Over Huw Edwards",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Over Huw",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Banijay Rights",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Cannes Market",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -417,14 +487,14 @@
    "note": "Music"
   },
   {
+   "name": "Rob Lowe",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Ella Langley",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Ade Adepitan",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Zendaya",
@@ -435,11 +505,6 @@
    "name": "John Malkovich",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Mike McCarthy",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Ariana Grande",
@@ -483,6 +548,11 @@
   },
   {
    "name": "Alan Ritchson",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Kristen Bell",
    "added": true,
    "note": "Film"
   },
@@ -532,11 +602,6 @@
    "note": "Film"
   },
   {
-   "name": "Freddie Mercury",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Judi Dench",
    "added": true,
    "note": "Film"
@@ -548,6 +613,11 @@
   },
   {
    "name": "Olivia Colman",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Matt Damon",
    "added": true,
    "note": "Film"
   },
@@ -572,21 +642,6 @@
    "note": "Film"
   },
   {
-   "name": "Jamie Miller (singer)",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Awkwafina",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "AJ Odudu",
-   "added": true,
-   "note": "Media"
-  },
-  {
    "name": "Paul McCartney",
    "added": true,
    "note": "Music"
@@ -602,11 +657,6 @@
    "note": "Film"
   },
   {
-   "name": "Hannah Fry",
-   "added": true,
-   "note": "Media"
-  },
-  {
    "name": "Morfydd Clark",
    "added": true,
    "note": "Film"
@@ -615,6 +665,26 @@
    "name": "Julia Roberts",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Prince (musician)",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Guy Ritchie",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Andrew Garfield",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Sandra Bullock",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Hugh Jackman",
@@ -642,6 +712,11 @@
    "note": "Music"
   },
   {
+   "name": "Justin Timberlake",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Britney Spears",
    "added": true,
    "note": "Music"
@@ -650,6 +725,11 @@
    "name": "Riley Green",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Steve Martin",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "David Fincher",
@@ -697,19 +777,9 @@
    "note": "Sport"
   },
   {
-   "name": "Pat McAfee",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Beyoncé",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Miranda Cosgrove",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "David Harbour",
@@ -772,16 +842,6 @@
    "note": "Sport"
   },
   {
-   "name": "Dannii Minogue",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Paul Walker",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Travis Knight",
    "added": true,
    "note": "Film"
@@ -790,11 +850,6 @@
    "name": "Raphinha",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Bob Mortimer",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Dove Cameron",
@@ -827,6 +882,11 @@
    "note": "Sport"
   },
   {
+   "name": "Tiger Woods",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "JoJo Siwa",
    "added": true,
    "note": "Media"
@@ -835,11 +895,6 @@
    "name": "Stella Lefty",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Vin Diesel",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Daisy Edgar-Jones",
@@ -962,19 +1017,9 @@
    "note": "Music"
   },
   {
-   "name": "Luther Vandross",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Ann Wilson",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Richard Madden",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "David Byrne",
@@ -1013,11 +1058,6 @@
   },
   {
    "name": "Trisha Krishnan",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Gugu Mbatha-Raw",
    "added": true,
    "note": "Film"
   },
@@ -1083,11 +1123,6 @@
   },
   {
    "name": "Mark Pope",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Ron Rivera",
    "added": true,
    "note": "Sport"
   },
@@ -1162,29 +1197,34 @@
    "note": "Film"
   },
   {
-   "name": "Andrew Garfield",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Guy Ritchie",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Sandra Bullock",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Prince (musician)",
+   "name": "Andrew Watt",
    "added": true,
    "note": "Music"
   },
   {
+   "name": "Cardi B",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Janet Jackson",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Steve Coogan",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Lainey Wilson",
-   "added": false,
-   "note": "already in the monthly list"
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Quincy (actor)",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Ryan Reynolds",
@@ -1192,9 +1232,9 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Tiger Woods",
-   "added": true,
-   "note": "Sport"
+   "name": "Tom Hanks",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Ezra Frech",
