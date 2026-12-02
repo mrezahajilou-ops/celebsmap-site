@@ -22,7 +22,8 @@ const newsItems = JSON.parse(await readFile("data/news.json", "utf8").catch(() =
 // Also keep everyone already tracked who has had a headline in the last two days, so they do not drop out between refreshes.
 const stillInNews = new Set(newsItems.filter(i => Date.now() - new Date(i.d) < 48 * 36e5).flatMap(i => i.p || []));
 const keep = old.people.filter(p => stillInNews.has(p.slug)).map(p => p.wiki.replace(/_/g, " "));
-const extraTitles = [...new Set([...headlineNames(newsItems), ...keep])];
+const trendNames = JSON.parse(await readFile("data/trend-names.json", "utf8").catch(() => "[]"));
+const extraTitles = [...new Set([...trendNames, ...headlineNames(newsItems), ...keep])];
 console.log("names seen in recent headlines, to check:", extraTitles.length, extraTitles.slice(0, 12).join(", "));
 // The 150 earlier people whose data is oldest get refreshed too, so no profile goes out of date.
 // data/always.json: household names the site should have a profile for even when they are not in the news.

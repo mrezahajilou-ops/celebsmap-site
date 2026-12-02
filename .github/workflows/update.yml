@@ -24,6 +24,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Live events (Google Trends in 8 countries + headline clusters)
+        run: node scripts/fetch-events.mjs
+        continue-on-error: true
+        timeout-minutes: 6
+      - name: Tell Bing about pages published last round (IndexNow)
+        run: node scripts/ping.mjs
+        continue-on-error: true
+        timeout-minutes: 2
       - name: Is the big refresh due? (people, photos, page views - every 3 hours)
         id: due
         run: |

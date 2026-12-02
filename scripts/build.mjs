@@ -35,6 +35,18 @@ for (const p of P) {
 }
 const byId = Object.fromEntries(P.map(p => [p.id, p]));
 const bySlugAll = Object.fromEntries(P.map(p => [p.slug, p]));
+// Live events (scripts/fetch-events.mjs): one page per person or title per day, at the same address as the daily explainer.
+const liveData = JSON.parse(await readFile("data/events.json", "utf8").catch(() => '{"events":[]}'));
+const SENS_LIVE = /surger|health|weight|pounds|diagnos|cancer|rehab|overdose|pregnan|illness|hospital|abuse|assault|arrest|lawsuit|\bsued?\b|charged|trial|suicide|custody|divorce filing/i;
+const liveEvents = liveData.events.filter(e => e.heads?.length >= 1 && (e.type === "title" || e.heads.length >= 1)).map(e => ({ ...e, url: `/why/${e.key}-${e.day}/`, g: Object.values(e.geos || {}).reduce((a, b) => a + b, 0), outlets: [...new Set(e.heads.map(h => h.s))] }));
+const liveBy = Object.fromEntries(liveEvents.map(e => [`${e.key}-${e.day}`, e]));
+const liveNow = liveEvents.filter(e => Date.now() - Date.parse(e.last) < 12 * 36e5 && (e.g >= 500 || e.outlets.length >= 3)).sort((a, b) => (b.g + b.outlets.length * 2000) - (a.g + a.outlets.length * 2000));
+const subjOf = (name, t) => { const n = name.toLowerCase(); return t.toLowerCase().split(/\s[:|\u2013\u2014-]\s|:\s/).some(seg => seg.replace(/^(sir|dame|dr) /, "").startsWith(n)) ? 1 : 0; };
+const gfmt = (n) => n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + "M+" : n >= 1e3 ? Math.round(n / 1e3) + "K+" : n + "+";
+const ago = (d) => { const m = Math.max(1, Math.round((Date.now() - Date.parse(d)) / 6e4)); return m < 60 ? m + " min ago" : m < 1440 ? Math.round(m / 60) + " h ago" : Math.round(m / 1440) + " d ago"; };
+// Stock Analiz: the sister site, promoted across CelebsMap.
+const SA = "https://stockanaliz.com";
+const saBox = (lead) => `<aside class="sabox"><div><b>${lead || "Following the money?"}</b><p>Stock Analiz is our free site for US stocks: a five-part score, fair value, ten years of financials and what the super investors are buying.</p></div><a class="sabtn" href="${SA}/" rel="noopener">Open Stock Analiz →</a></aside>`;
 // Net worth estimates with a named source (data/worth.json) replace the older Wikidata figure.
 const worthData = JSON.parse(await readFile("data/worth.json", "utf8").catch(() => "{}"));
 for (const [sl, w] of Object.entries(worthData)) if (bySlugAll[sl]) bySlugAll[sl].worth = w;
@@ -43,6 +55,7 @@ const stories = [];
 for (const f of (await readdir("data/articles").catch(() => [])).filter(f => f.endsWith(".json"))) { try { stories.push(JSON.parse(await readFile("data/articles/" + f, "utf8"))); } catch (e) { console.log("story skipped:", f); } }
 stories.sort((a, b) => b.date.localeCompare(a.date));
 const storyUrl = (a) => `/stories/${a.slug}/`;
+const liveCard = (e) => { const p = bySlugAll[e.key], h = e.heads.filter(x => !SENS_LIVE.test(x.t)).slice(-1)[0] || e.heads.slice(-1)[0]; return `<a class="lcard" href="${e.url}">${p?.photo ? face(p, "md") : `<span class="face md mono lmono">${esc(e.name.split(" ").map(w => w[0]).slice(0, 2).join(""))}</span>`}<span><small>${e.type === "title" ? esc(e.kind || "title") : esc(p ? CAT[p.cat]?.label || "" : CAT[e.cat]?.label || "")}${e.g ? ` · ${gfmt(e.g)} searches` : ""} · ${ago(e.first)}</small><b>${esc(e.name)}</b>${h ? `<i>${esc(h.t)} <em>${esc(h.s)}</em></i>` : ""}</span></a>`; };
 const netStory = {}; for (const a of stories) if (a.tag === "Net worth" && a.people.length && a.slug.startsWith(a.people[0])) netStory[a.people[0]] = storyUrl(a);
 const storyLead = (a) => a.people.map(sl => bySlugAll[sl]).find(p => p?.photo) || null;
 const storyCard = (a) => { const p = storyLead(a); return `<a class="scard" href="${storyUrl(a)}">${p ? face(p, "md") : ""}<span><small>${esc(a.tag)} · <time datetime="${a.date}">${niceDate(a.date.slice(0, 10))}</time></small><b>${esc(a.title)}</b><i>${esc(a.dek)}</i></span></a>`; };
@@ -103,14 +116,15 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\
 <body>
 <header class="top"><div class="wrap bar">
 <a class="logo" href="/">CELEBS<span>MAP</span></a>
-<nav><a href="/stories/">Stories</a><a href="/trending/">Trending</a><a href="/news/">News</a><a href="/rumors/">Rumor Radar</a><a href="/rankings/">Rankings</a><a href="/birthdays/">Birthdays</a><a href="/map/">Map</a><a href="/star-of-the-month/">Star of the Month</a></nav>
+<nav><a href="/live/" class="navlive">Live</a><a href="/stories/">Stories</a><a href="/trending/">Trending</a><a href="/news/">News</a><a href="/rumors/">Rumor Radar</a><a href="/rankings/">Rankings</a><a href="/birthdays/">Birthdays</a><a href="/map/">Map</a><a href="/star-of-the-month/">Star of the Month</a></nav>
 <div class="search"><label class="sr" for="q">Search a celebrity</label><input id="q" type="search" placeholder="Search a celebrity" autocomplete="off"><div id="qres" class="qres" hidden></div></div>
 </div></header>
 <main class="wrap">
 ${body}
 </main>
 <footer class="foot"><div class="wrap">
-<span>© CelebsMap</span><a href="/people/">All celebrities A–Z</a><a href="/birthdays/">Birthdays</a><a href="/remembered/">Remembered</a><a href="/archive/">Archive</a><a href="/compare/">Compare</a><a href="/photo-credits/">Photo credits &amp; licences</a><a href="/how-it-works/">How rankings work</a><a href="/report/">Report a photo or a story</a><a href="/privacy/">Privacy</a><a href="/impressum/">Imprint</a>
+<span>© CelebsMap</span><a href="/live/">Live now</a><a href="/people/">All celebrities A–Z</a><a href="/birthdays/">Birthdays</a><a href="/remembered/">Remembered</a><a href="/archive/">Archive</a><a href="/compare/">Compare</a><a href="/photo-credits/">Photo credits &amp; licences</a><a href="/how-it-works/">How rankings work</a><a href="/report/">Report a photo or a story</a><a href="/privacy/">Privacy</a><a href="/impressum/">Imprint</a>
+<p class="sister">Also from us: <a href="${SA}/" rel="noopener"><b>Stock Analiz</b></a> — free US stock analysis, scores and fair value.</p>
 <p>Page-view data: Wikimedia Foundation. Facts: Wikidata (CC0). Headlines link to the outlets that published them. Updated ${niceDate(people.updated.slice(0, 10))}.</p>
 </div></footer>
 <script src="/assets/app.js?v=${VER}" defer></script>
@@ -177,6 +191,8 @@ ${trending.length ? `<a class="now" id="live-now" href="${explained.has(trending
 
 ${trending.length >= 5 ? `<section class="spot"><div class="shead"><div><h1 class="h1">Who everyone is looking up</h1><p class="hint wide">The five most searched names on ${dayLabel}, with the headline behind each one.</p></div><a class="more" href="/trending/">All trending →</a></div><div class="tiles">${trending.slice(0, 5).map(tile).join("")}</div><p class="hint" style="margin-top:14px">${people.day ? `<a href="/trending/${people.day}/">Explainers for the day's top ten →</a> · ` : ""}<a href="/archive/">Earlier days, weeks and months →</a></p></section>` : ""}
 
+${liveNow.length ? `<section class="livebox"><div class="shead"><div><h2 class="kicker"><span class="pulse" aria-hidden="true"></span> Live now: what people are searching</h2><p class="hint">From Google's trending searches and our headline feeds, updated about every 12 minutes.</p></div><a class="more" href="/live/">Everything live →</a></div><div class="lgrid">${liveNow.slice(0, 6).map(liveCard).join("")}</div></section>` : ""}
+
 <section class="hero">
 <div class="col-main">
 ${stories.length ? `<h2 class="kicker">Stories</h2><div class="scards">${stories.slice(0, 3).map(storyCard).join("")}</div>${stories.length > 3 ? `<p><a class="more" href="/stories/">All stories →</a></p>` : ""}` : ""}
@@ -216,6 +232,7 @@ ${trending.length ? `<section><div class="shead"><div><h2>Trending today</h2><p 
 
 ${risers.length ? `<section><div class="shead"><div><h2>Fastest rising</h2><p class="hint">Biggest jump in searches from the month before.</p></div><a class="more" href="/rankings/">Full ranking →</a></div><div class="pgrid">${risers.map(p => `<a class="pcard" href="${url(p)}">${face(p, "md")}<b>${esc(p.name)}</b><small>${trend(p).replace(/<[^>]+>/g, "")} · ${num(p.views)} views</small></a>`).join("")}</div></section>` : ""}
 
+<section>${saBox("Celebrities get rich. So can investors.")}</section>
 ${birthdays.length ? `<section><div class="shead"><div><h2>Birthdays this week</h2><p class="hint">Stars with a birthday in the next seven days.</p></div><a class="more" href="/birthdays/">All birthdays →</a></div><div class="pgrid">${birthdays.map(bdayCard).join("")}</div></section>` : ""}
 
 <section class="two">
@@ -302,7 +319,7 @@ for (const p of P) {
 <div class="badges">${p.rank ? `<span class="badge${p.rank === 1 && !p.died ? " hot" : ""}">#${p.rank} most searched · ${monthName(people.month)}</span>` : ""}${p.spike >= 2 ? `<span class="badge">In the news · ×${p.spike} a normal day</span>` : ""}<span class="badge">${CAT[p.cat].label}</span></div>
 <h1>${esc(p.name)}${yrs ? ` <small>${yrs}</small>` : ""}</h1>
 <p class="tag">${esc(p.desc ? p.desc[0].toUpperCase() + p.desc.slice(1) : occs.join(", "))}</p>
-<dl class="facts">${age != null ? `<div><dt>${p.died ? "Died aged" : "Age"}</dt><dd>${age}</dd></div>` : ""}<div><dt>Born</dt><dd>${p.born.length === 10 ? `<a href="/birthdays/${MONTHS[+p.born.slice(5, 7) - 1].toLowerCase()}/">${niceDate(p.born)}</a>` : niceDate(p.born)}</dd></div>${p.died ? `<div><dt>Died</dt><dd>${niceDate(p.died)}</dd></div>` : ""}${p.place ? `<div><dt>From</dt><dd>${esc(p.place)}</dd></div>` : ""}${p.country ? `<div><dt>Country</dt><dd>${countryPages.has(p.country) ? `<a href="/from/${slugOf(p.country)}/">${esc(p.country)}</a>` : esc(p.country)}</dd></div>` : ""}${p.height ? `<div><dt>Height</dt><dd>${tall(p.height)}</dd></div>` : ""}${curSp.length ? `<div><dt>Married to</dt><dd>${curSp.map(person).join(" · ")}</dd></div>` : partner.length ? `<div><dt>Partner</dt><dd>${partner.map(person).join(" · ")}</dd></div>` : ""}${p.kids ? `<div><dt>Children</dt><dd>${p.kids}</dd></div>` : ""}${p.worth ? `<div><dt>Net worth (est.)</dt><dd>${money(p.worth.v)} <small>${[p.worth.src, p.worth.y].filter(Boolean).join(" ")}</small></dd></div>` : ""}${sign ? `<div><dt>Zodiac sign</dt><dd>${sign}</dd></div>` : ""}<div><dt>Known as</dt><dd>${esc(occs.slice(0, 2).join(" · "))}</dd></div>${p.since ? `<div><dt>Active since</dt><dd>${p.since}</dd></div>` : ""}${p.team ? `<div><dt>Team</dt><dd>${esc(p.team[0])}</dd></div>` : ""}${p.pos ? `<div><dt>Position</dt><dd>${esc(p.pos[0])}</dd></div>` : ""}${p.groups ? `<div><dt>Member of</dt><dd>${esc(p.groups.join(" · "))}</dd></div>` : ""}${p.genres ? `<div><dt>Genre</dt><dd>${esc(p.genres.slice(0, 2).join(" · "))}</dd></div>` : ""}${p.awardsN ? `<div><dt>Awards on record</dt><dd>${p.awardsN}</dd></div>` : ""}</dl>
+<dl class="facts">${age != null ? `<div><dt>${p.died ? "Died aged" : "Age"}</dt><dd>${age}</dd></div>` : ""}<div><dt>Born</dt><dd>${p.born.length === 10 ? `<a href="/birthdays/${MONTHS[+p.born.slice(5, 7) - 1].toLowerCase()}/">${niceDate(p.born)}</a>` : niceDate(p.born)}</dd></div>${p.died ? `<div><dt>Died</dt><dd>${niceDate(p.died)}</dd></div>` : ""}${p.place ? `<div><dt>From</dt><dd>${esc(p.place)}</dd></div>` : ""}${p.country ? `<div><dt>Country</dt><dd>${countryPages.has(p.country) ? `<a href="/from/${slugOf(p.country)}/">${esc(p.country)}</a>` : esc(p.country)}</dd></div>` : ""}${p.height ? `<div><dt>Height</dt><dd>${tall(p.height)}</dd></div>` : ""}${curSp.length ? `<div><dt>Married to</dt><dd>${curSp.map(person).join(" · ")}</dd></div>` : partner.length ? `<div><dt>Partner</dt><dd>${partner.map(person).join(" · ")}</dd></div>` : ""}${p.kids ? `<div><dt>Children</dt><dd>${p.kids}</dd></div>` : ""}${p.worth ? `<div><dt>Net worth (est.)</dt><dd>${money(p.worth.v)} <small>${[p.worth.src, p.worth.y].filter(Boolean).join(" ")}</small> <a class="salink" href="${SA}/" rel="noopener">Invest like a star →</a></dd></div>` : ""}${sign ? `<div><dt>Zodiac sign</dt><dd>${sign}</dd></div>` : ""}<div><dt>Known as</dt><dd>${esc(occs.slice(0, 2).join(" · "))}</dd></div>${p.since ? `<div><dt>Active since</dt><dd>${p.since}</dd></div>` : ""}${p.team ? `<div><dt>Team</dt><dd>${esc(p.team[0])}</dd></div>` : ""}${p.pos ? `<div><dt>Position</dt><dd>${esc(p.pos[0])}</dd></div>` : ""}${p.groups ? `<div><dt>Member of</dt><dd>${esc(p.groups.join(" · "))}</dd></div>` : ""}${p.genres ? `<div><dt>Genre</dt><dd>${esc(p.genres.slice(0, 2).join(" · "))}</dd></div>` : ""}${p.awardsN ? `<div><dt>Awards on record</dt><dd>${p.awardsN}</dd></div>` : ""}</dl>
 <div class="rate" data-id="${p.id}"><div class="score"><b data-avg>–</b><small data-n>No ratings yet</small></div><div class="stars" role="group" aria-label="Rate ${esc(p.name)}">${[1, 2, 3, 4, 5].map(n => `<button type="button" data-star="${n}" aria-label="Rate ${n} out of 5"><svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg></button>`).join("")}</div><small data-msg>Tap a star to vote</small></div>
 <p class="plinks">${links.map(l => `<a class="plink" href="${esc(l[1])}" target="_blank" rel="noopener nofollow">${l[0]}</a>`).join("")}<a class="more" href="/compare/?a=${p.slug}">Compare ${esc(p.name)} with another star →</a></p>
 </div>
@@ -395,7 +412,8 @@ for (const snap of days) {
     `<div class="cols2">${snap.top.map((e, i) => snapRow(e, i, `<span class="val">${num(e.day)}</span><span class="trend up">${e.spike >= 1.2 && e.views >= 30000 ? "×" + (e.spike >= 10 ? Math.round(e.spike) : e.spike) : ""}</span>`)).join("")}</div>
 <h2 style="margin-top:40px">Explainers</h2><ul class="nlist">${top10.map(e => `<li class="nrow"><a class="nt" href="${whyUrl(e, D)}">Why was ${esc(e.name)} trending?</a><span class="meta">${big(e.day)} searches</span></li>`).join("")}</ul><p class="hint" style="margin-top:20px"><a href="/archive/">All days, weeks and months →</a></p>`);
   for (const [i, e] of top10.entries()) {
-    const p = bySlug[e.slug], w = e.why || [], sp = e.views >= 30000 && e.spike >= 1.5 ? (e.spike >= 10 ? Math.round(e.spike) : e.spike) : null;
+    const ev = liveBy[`${e.slug}-${D}`]; if (ev) ev.merged = true;
+    const p = bySlug[e.slug], w = [...(e.why || []), ...(ev ? ev.heads.filter(h => !(e.why || []).some(x => x.u === h.u || x.t === h.t)).map(h => ({ t: h.t, u: h.u, s: h.s })) : [])], sp = e.views >= 30000 && e.spike >= 1.5 ? (e.spike >= 10 ? Math.round(e.spike) : e.spike) : null;
     const q = w.filter(h => !/surger|health|weight|pounds|diagnos|cancer|rehab|overdose|pregnan|illness|hospital|abuse|assault|arrest|lawsuit|\bsued?\b|charged|trial|suicide|net worth/i.test(h.t)).slice(0, 2);
     const diedThen = p.died && p.died.length === 10 && Math.abs(Date.parse(D) - Date.parse(p.died)) < 8 * 864e5;
     const age = p.died && p.born.length === 10 && p.died.length === 10 ? Math.floor((Date.parse(p.died) - Date.parse(p.born)) / (365.25 * 864e5)) : null;
@@ -410,7 +428,7 @@ for (const snap of days) {
       also.length ? `Searches also rose the same day for ${list(also.map(o => o.name))}.` : "",
       p.views ? `For scale, the same article was opened ${big(p.views)} times in the whole of ${monthName(people.month)}.` : ""
     ].filter(Boolean);
-    const pub = new Date(Date.parse(D + "T00:00:00Z") + 864e5 + 6 * 36e5).toISOString().slice(0, 19) + "+00:00";
+    const pub = ev ? ev.first.slice(0, 19) + "+00:00" : new Date(Date.parse(D + "T00:00:00Z") + 864e5 + 6 * 36e5).toISOString().slice(0, 19) + "+00:00";
     explainers.push({ u: whyUrl(e, D), t: `Why was ${p.name} trending on ${niceDate(D)}?`, d: `${p.name} drew ${big(e.day)} searches on ${niceDate(D)}${sp ? `, ${sp} times the usual` : ""}.${q[0] ? ` ${q[0].s}: “${q[0].t}”` : ""}`, pub, name: p.name });
     await emit(whyUrl(e, D), page({
       path: whyUrl(e, D), img: p.photo?.srcOg || p.photo?.src, imgW: p.photo?.srcOg ? p.photo.ogW : p.photo?.w, imgH: p.photo?.srcOg ? p.photo.ogH : p.photo?.h, type: "article", title: `Why was ${p.name} trending on ${niceDate(D)}? | CelebsMap`,
@@ -425,6 +443,43 @@ ${also.length ? `<section><h2>Also trending that day</h2><div class="pgrid">${al
     }), D);
   }
 }
+// Live event pages not already covered by a daily explainer.
+for (const ev of liveEvents) {
+  if (ev.merged) continue;
+  const p = bySlugAll[ev.key], D = ev.day, isTitle = ev.type === "title";
+  const heads = ev.heads.slice().reverse(), safe = ev.heads.filter(h => !SENS_LIVE.test(h.t)).sort((a, b) => (subjOf(ev.name, b.t) - subjOf(ev.name, a.t)) || String(a.seen).localeCompare(String(b.seen)));
+  const diedNow = p?.died && p.died.length === 10 && Math.abs(Date.parse(D) - Date.parse(p.died)) < 8 * 864e5, dAge = diedNow ? ageOf(p) : null;
+  const countries = Object.entries(ev.geos || {}).sort((a, b) => b[1] - a[1]);
+  const CN = { US: "the US", GB: "the UK", CA: "Canada", AU: "Australia", IN: "India", IE: "Ireland", NZ: "New Zealand", ZA: "South Africa" };
+  const label = isTitle ? `${esc(ev.name)}${ev.kind ? ` (${esc(ev.kind)})` : ""}` : esc(ev.name);
+  const who = p ? `${esc(p.name)} ${p.died ? "was" : "is"} ${/^[aeiou]/i.test(p.occ[0] || "") ? "an" : "a"} ${esc(p.occ[0] || CAT[p.cat]?.label || "")}${p.place ? ` from ${esc(p.place)}` : ""}${p.works?.length ? `, known for ${esc(p.works.slice(0, 3).join(", "))}` : ""}.` : "";
+  const lines = [
+    countries.length ? `${label} ${ev.day === todayISO ? "is" : "was"} one of the most searched topics on Google in ${countries.map(([g]) => CN[g] || g).join(", ").replace(/, ([^,]*)$/, " and $1")} on ${niceDate(D)}${ev.g ? `, with more than ${big(ev.g)} searches counted by Google Trends` : ""}. First spotted ${new Date(ev.first).toUTCString().slice(17, 22)} UTC.` : `${label} ${ev.day === todayISO ? "is" : "was"} in the headlines of ${ev.outlets.length} outlets within a few hours on ${niceDate(D)}.`,
+    diedNow ? `${esc(p.name)} died on ${niceDate(p.died)}${dAge != null ? ` at the age of ${dAge}` : ""}. ${safe[0] ? `${esc(safe[0].s)}: “${esc(safe[0].t)}”.` : ""}` : ev.death ? `Several outlets are reporting the death of ${esc(ev.name)}. The reports are linked below; this page will follow as details are confirmed.` : safe[0] ? `The coverage behind it: ${esc(safe[0].s)} reported “${esc(safe[0].t)}”${safe[1] ? `, and ${esc(safe[1].s)} ran “${esc(safe[1].t)}”` : ""}.` : `The coverage is linked below.`,
+    who,
+    `This page updates on its own as new reports come in. Last update: ${ago(ev.last)}.`
+  ].filter(Boolean);
+  const title = isTitle ? `Why is ${ev.name} trending? (${niceDate(D)})` : `Why is ${ev.name} trending? (${niceDate(D)})`;
+  explainers.push({ u: ev.url, t: title, d: (safe[0] ? `${safe[0].s}: “${safe[0].t}”` : `${ev.name} is trending on Google.`), pub: ev.first.slice(0, 19) + "+00:00", name: ev.name });
+  await emit(ev.url, page({
+    path: ev.url, type: "article", title: `${title} | CelebsMap`, img: p?.photo?.srcOg || p?.photo?.src, imgW: p?.photo?.srcOg ? p.photo.ogW : p?.photo?.w, imgH: p?.photo?.srcOg ? p.photo.ogH : p?.photo?.h,
+    desc: `${ev.name} is trending${ev.g ? ` with ${gfmt(ev.g)} Google searches` : ""}. ${safe[0] ? `${safe[0].s}: “${safe[0].t}”.` : "What happened, with sources."}`.slice(0, 300),
+    ld: { "@context": "https://schema.org", "@graph": [{ "@type": "NewsArticle", headline: title, datePublished: ev.first.slice(0, 19) + "+00:00", dateModified: ev.last.slice(0, 19) + "+00:00", mainEntityOfPage: SITE + ev.url, image: p?.photo ? [SITE + (p.photo.srcOg || p.photo.src)] : undefined, about: isTitle ? { "@type": ev.kind === "film" ? "Movie" : ev.kind === "album" ? "MusicAlbum" : "CreativeWork", name: ev.name } : { "@type": "Person", name: ev.name, url: p ? SITE + url(p) : undefined }, author: { "@type": "Organization", name: "CelebsMap", url: SITE + "/how-it-works/" }, publisher: { "@type": "Organization", name: "CelebsMap", url: SITE } }, crumbs(["Home", "/"], ["Live", "/live/"], [ev.name, ev.url])] },
+    body: `<p class="crumb"><a href="/">Home</a> › <a href="/live/">Live</a> › ${esc(ev.name)}</p>
+<section class="expl"><div class="exhead">${p ? `<a href="${url(p)}" class="exface">${face(p, "xl")}</a>` : ""}<div><p class="kicker"><span class="pulse" aria-hidden="true"></span> Live · ${niceDate(D)} · updated ${ago(ev.last)}</p><h1 class="h1">Why is ${label} trending?</h1><div class="badges">${ev.g ? `<span class="badge hot">${gfmt(ev.g)} Google searches</span>` : ""}<span class="badge">${ev.outlets.length} ${ev.outlets.length === 1 ? "outlet" : "outlets"} reporting</span>${countries.length ? `<span class="badge">${countries.length} ${countries.length === 1 ? "country" : "countries"}</span>` : ""}</div></div></div>
+<div class="prose exbody">${lines.map(t => `<p>${t}</p>`).join("")}</div>
+<h2>Latest reports</h2><ul class="nlist">${heads.map(it => `<li class="nrow">${ext(it, "nt")}${esc(it.t)}</a><span class="meta">${esc(it.s)}${it.seen ? ` · ${ago(it.seen)}` : ""}</span></li>`).join("")}</ul>
+<p class="exlinks">${p ? `<a class="more" href="${url(p)}">Full profile of ${esc(p.name)} →</a>` : ""}<a class="more" href="/live/">Everything trending now →</a></p></section>
+${saBox()}`
+  }), ev.last);
+}
+await simple("/live/", "Live: the celebrities and shows people are searching right now", `What people are searching right now${liveNow.length ? `: ${liveNow.slice(0, 3).map(e => e.name).join(", ")}` : ""}. From Google's trending searches and live headlines, updated about every 12 minutes.`, "Live now", "The celebrities, films and shows people are searching right now, from Google's trending searches in eight countries and our live headline feeds. Updated about every 12 minutes.",
+  `${liveNow.length ? `<div class="lgrid">${liveNow.map(liveCard).join("")}</div>` : `<p class="empty">Nothing is trending strongly right now. Check back in a few minutes.</p>`}
+${liveEvents.filter(e => !liveNow.includes(e)).length ? `<h2 style="margin-top:36px">Earlier this week</h2><ul class="nlist">${liveEvents.filter(e => !liveNow.includes(e)).slice(0, 60).map(e => `<li class="nrow"><a class="nt" href="${e.url}">Why ${e.day === todayISO ? "is" : "was"} ${esc(e.name)} trending?</a><span class="meta">${niceDate(e.day)}${e.g ? ` · ${gfmt(e.g)} searches` : ""}</span></li>`).join("")}</ul>` : ""}
+${saBox()}`, { mod: liveData.updated || todayISO });
+for (const pth of ["/live/"]) lastmod[pth] = (liveData.updated || todayISO).slice(0, 10);
+await writeFile("data/fresh-urls.json", JSON.stringify(explainers.filter(e => Date.now() - Date.parse(e.pub) < 48 * 36e5).map(e => SITE + e.u)) + "\n");
+
 // Weeks (Monday to Sunday), built from the daily snapshots.
 const weekKey = (D) => { const d = new Date(D + "T00:00:00Z"), dow = (d.getUTCDay() + 6) % 7; d.setUTCDate(d.getUTCDate() - dow + 3); const y = d.getUTCFullYear(), w = 1 + Math.round(((d - Date.UTC(y, 0, 4)) / 864e5 - 3 + ((new Date(Date.UTC(y, 0, 4)).getUTCDay() + 6) % 7)) / 7); return `${y}-W${String(w).padStart(2, "0")}`; };
 const weeks = {}; for (const snap of days) (weeks[weekKey(snap.day)] ||= []).push(snap);
@@ -458,7 +513,7 @@ await simple("/share/", "Daily share card", "A ready-made image and caption of t
 
 // ---------- Stories ----------
 {
-  const inline = (t) => esc(t).replace(/&lt;a href=&quot;(\/[^&]*)&quot;&gt;(.*?)&lt;\/a&gt;/g, '<a href="$1">$2</a>').replace(/&lt;br&gt;/g, "<br>").replace(/\[\[([a-z0-9-]+)\|([^\]]+)\]\]/g, (m, sl, name) => bySlugAll[sl] ? `<a href="${url(bySlugAll[sl])}">${name}</a>` : name);
+  const inline = (t) => esc(t).replace(/&lt;a href=&quot;(\/[^&]*)&quot;&gt;(.*?)&lt;\/a&gt;/g, '<a href="$1">$2</a>').replace(/&lt;br&gt;/g, "<br>").replace(/\$\$([A-Z.]{1,6})/g, (m, tk) => `<a href="${SA}/stock/#${tk}" rel="noopener">${tk}</a>`).replace(/\[\[([a-z0-9-]+)\|([^\]]+)\]\]/g, (m, sl, name) => bySlugAll[sl] ? `<a href="${url(bySlugAll[sl])}">${name}</a>` : name);
   for (const a of stories) {
     const lead = storyLead(a), ph = lead?.photo, cast = a.people.map(sl => bySlugAll[sl]).filter(Boolean);
     const words = a.body.map(b => b[1]).join(" ").split(/\s+/).length;
@@ -471,6 +526,7 @@ await simple("/share/", "Daily share card", "A ready-made image and caption of t
 <h1 class="h1">${esc(a.title)}</h1><p class="dek">${esc(a.dek)}</p>
 ${lead ? `<figure class="sfig">${face(lead, "hero")}<figcaption>${esc(lead.name)}. Photo: ${esc(ph.artist)} · ${ph.licenceUrl ? `<a href="${esc(ph.licenceUrl)}" rel="license noopener" target="_blank">${esc(ph.licence)}</a>` : esc(ph.licence)} · <a href="${esc(ph.page)}" rel="noopener" target="_blank">via Wikimedia Commons</a></figcaption></figure>` : ""}
 ${a.body.map(([k, t]) => k === "h" ? `<h2>${esc(t)}</h2>` : `<p>${inline(t)}</p>`).join("\n")}
+${saBox(a.tag === "Net worth" ? "Where does money like this grow?" : "")}
 <div class="ssrc"><h2>Sources</h2><ul>${a.sources.map(([n, u]) => `<li>${u ? `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(n)}</a>` : esc(n)}</li>`).join("")}</ul><p class="hint">Written by CelebsMap’s AI editor from the reports listed above and our own search data, in our own words. Spotted a mistake? <a href="/report/">Tell us</a> and we will correct it.</p></div>
 </article>
 ${cast.length ? `<section><div class="shead"><h2>People in this story</h2></div><div class="pgrid">${cast.map(card).join("")}</div></section>` : ""}
