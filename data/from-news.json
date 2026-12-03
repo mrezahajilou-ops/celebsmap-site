@@ -1,6 +1,86 @@
 {
- "at": "2026-12-03T03:12:56.138Z",
+ "at": "2026-12-03T04:18:15.180Z",
  "checked": [
+  {
+   "name": "Ziaire_Williams",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Bones_Hyland",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Zion_Williamson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Rudy_Gobert",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Kobe_Sanders",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Niecy_Nash-Betts",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Blueface",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Lou_Vincent",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Tim_Tszyu",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Andrei_Vasilevskiy",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Victor_Wembanyama",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Braden_Smith_(basketball)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Michael_Porter_Jr.",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Luka_Dončić",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Joan_Beringer",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "DeSean_Jackson",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Jamie_Dornan",
    "added": true,
@@ -712,6 +792,11 @@
    "note": "Music"
   },
   {
+   "name": "Florence Pugh",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Anne Hathaway",
    "added": true,
    "note": "Film"
@@ -772,6 +857,11 @@
    "note": "Sport"
   },
   {
+   "name": "Dua Lipa",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Alan Ritchson",
    "added": true,
    "note": "Film"
@@ -798,6 +888,11 @@
   },
   {
    "name": "Tom Cruise",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Denis Villeneuve",
    "added": true,
    "note": "Film"
   },
@@ -890,11 +985,6 @@
    "name": "Julia Roberts",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Tom Hanks",
-   "added": false,
-   "note": "already in the monthly list"
   },
   {
    "name": "Gemma Chan",
@@ -1227,6 +1317,11 @@
    "note": "Film"
   },
   {
+   "name": "Ciara",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Iggy Pop",
    "added": true,
    "note": "Music"
@@ -1272,12 +1367,22 @@
    "note": "Music"
   },
   {
+   "name": "Harlan Coben",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Katherine LaNasa",
    "added": true,
    "note": "Film"
   },
   {
    "name": "Ella Rubin",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Chuck Lorre",
    "added": true,
    "note": "Film"
   },
@@ -1342,6 +1447,11 @@
    "note": "Music"
   },
   {
+   "name": "Rick Astley",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Rian Johnson",
    "added": true,
    "note": "Film"
@@ -1387,6 +1497,16 @@
    "note": "Film"
   },
   {
+   "name": "Warren Sapp",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Dick Clark",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Hiro Murai",
    "added": true,
    "note": "Film"
@@ -1410,6 +1530,11 @@
    "name": "Simon Edvinsson",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Bryan Fuller",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Andrew Watt",
@@ -1472,9 +1597,19 @@
    "note": "Film"
   },
   {
+   "name": "Kamille (musician)",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Adrienne Kennedy",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Tom Hanks",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Lainey Wilson",
@@ -1490,16 +1625,6 @@
    "name": "Maura Higgins",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Harlan Coben",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Chuck Lorre",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Bruno Mars",
@@ -1518,16 +1643,6 @@
   },
   {
    "name": "Sandra Bullock",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Bryan Fuller",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Ezra Frech",
    "added": false,
    "note": "already in the monthly list"
   }
