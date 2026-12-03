@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T09:02:09.910Z",
+ "at": "2026-12-03T09:15:05.722Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -7,15 +7,15 @@
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
-   "error": "Error: HTTP 429"
+   "found": 3
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
-   "found": 2
+   "found": 1
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "error": "Error: HTTP 429"
+   "found": 7
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
@@ -23,10 +23,10 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 4
+   "found": 3
   }
  ],
- "fromTrustedOutlets": 13,
+ "fromTrustedOutlets": 21,
  "fromPersonSearches": 60,
  "keptOnRadar": 36,
  "sample": [
@@ -35,8 +35,8 @@
   "Yahoo Sports | Brewers Predicted to Steal Star From NL Rival",
   "Yahoo Sports | Barcelona and Real Madrid in talks over blockbuster U.S. Clasico during 2027/28 pre-season",
   "Just Jared | Is Brandon Perea Playing Beast In ‘X-Men’? Actor Addresses Casting Rumors in Direct Statement",
-  "Yahoo News UK | Pink and Carey Hart’s marriage is reportedly ‘done’ after 20 years",
-  "Yahoo | Singer’s husband reportedly spotted on dating app after 20 years of marriage",
-  "Yahoo Lifestyle Singapore | Yao Chen denies dating a \"relationship blogger\""
+  "IGN Southeast Asia | GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million on Songs",
+  "Yahoo | Alicia Keys to perform during Super Bowl 61 opening ceremony",
+  "BBC | The 1975 Glastonbury 2025 - How to watch on TV and iPlayer and listen on Radio and BBC Sounds"
  ]
 }
