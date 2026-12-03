@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T02:22:19.402Z",
+ "at": "2026-12-03T02:35:19.026Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -7,7 +7,7 @@
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
-   "found": 3
+   "error": "Error: HTTP 429"
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
@@ -15,7 +15,7 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 8
+   "found": 7
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
@@ -23,11 +23,11 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 4
+   "found": 7
   }
  ],
- "fromTrustedOutlets": 24,
- "fromPersonSearches": 56,
+ "fromTrustedOutlets": 23,
+ "fromPersonSearches": 54,
  "keptOnRadar": 30,
  "sample": [
   "The Times of India | OpenAI is reportedly in talks to deploy 300 megawatts of its own AI chips at a Texas data centre backed b",
@@ -35,8 +35,8 @@
   "Yahoo Sports | Barcelona and Real Madrid in talks over blockbuster U.S. Clasico during 2027/28 pre-season",
   "Yahoo Sports | Flurry of signings filled Monday as CBA expiration approaches tonight",
   "Just Jared | Is Brandon Perea Playing Beast In ‘X-Men’? Actor Addresses Casting Rumors in Direct Statement",
-  "IGN Southeast Asia | GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million on Songs",
-  "Yahoo | Alicia Keys to perform during Super Bowl 61 opening ceremony",
-  "USA Today | Did JoJo Siwa and Chris Hughes break up? 'Big Brother' star speaks out"
+  "Yahoo News UK | Pink and Carey Hart’s marriage is reportedly ‘done’ after 20 years",
+  "Yahoo | Singer’s husband reportedly spotted on dating app after 20 years of marriage",
+  "Page Six | Exclusive | The truth behind Connor Wood romance rumors after 'DWTS' partner Rylee Arnold's breakup"
  ]
 }
