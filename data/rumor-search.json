@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T22:07:30.932Z",
+ "at": "2026-12-03T22:20:16.801Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,19 +19,19 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 9
+   "found": 4
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
    "found": 1
   }
  ],
- "fromTrustedOutlets": 26,
+ "fromTrustedOutlets": 21,
  "fromPersonSearches": 53,
  "keptOnRadar": 43,
  "sample": [
-  "The Guardian | Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
   "Yahoo Sports | Red Sox Postseason Pitching Hero Lands $20 Million Deal With NL East Club",
+  "The Guardian | Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
   "The Times of India | OpenAI is reportedly in talks to deploy 300 megawatts of its own AI chips at a Texas data centre backed b",
   "Yahoo Sports | Barcelona and Real Madrid in talks over blockbuster U.S. Clasico during 2027/28 pre-season",
   "Just Jared | Is Brandon Perea Playing Beast In ‘X-Men’? Actor Addresses Casting Rumors in Direct Statement",
