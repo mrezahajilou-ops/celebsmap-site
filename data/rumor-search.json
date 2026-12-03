@@ -1,13 +1,13 @@
 {
- "at": "2026-12-03T13:23:46.681Z",
+ "at": "2026-12-03T13:36:59.423Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 5
+   "error": "Error: HTTP 429"
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
-   "found": 2
+   "found": 3
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
@@ -19,24 +19,24 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 5
+   "error": "Error: HTTP 429"
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 0
+   "found": 1
   }
  ],
- "fromTrustedOutlets": 21,
+ "fromTrustedOutlets": 13,
  "fromPersonSearches": 62,
  "keptOnRadar": 39,
  "sample": [
-  "Yahoo Sports | Red Sox Postseason Pitching Hero Lands $20 Million Deal With NL East Club",
-  "The Times of India | OpenAI is reportedly in talks to deploy 300 megawatts of its own AI chips at a Texas data centre backed b",
-  "Yahoo Sports | Brewers Predicted to Steal Star From NL Rival",
-  "Yahoo Sports | Barcelona and Real Madrid in talks over blockbuster U.S. Clasico during 2027/28 pre-season",
-  "Just Jared | Is Brandon Perea Playing Beast In ‘X-Men’? Actor Addresses Casting Rumors in Direct Statement",
   "IGN Southeast Asia | GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million on Songs",
   "Yahoo | Alicia Keys to perform during Super Bowl 61 opening ceremony",
-  "Yahoo News UK | Pink and Carey Hart’s marriage is reportedly ‘done’ after 20 years"
+  "BBC | The 1975 Glastonbury 2025 - How to watch on TV and iPlayer and listen on Radio and BBC Sounds",
+  "Yahoo News UK | Pink and Carey Hart’s marriage is reportedly ‘done’ after 20 years",
+  "Yahoo | Singer’s husband reportedly spotted on dating app after 20 years of marriage",
+  "Page Six | Exclusive | The truth behind Connor Wood romance rumors after 'DWTS' partner Rylee Arnold's breakup",
+  "Yahoo | The truth behind Connor Wood romance rumors after ‘DWTS’ partner Rylee Arnold’s breakup",
+  "Yahoo News Singapore | Sharna Burgess Just Subtly Responded to Those Brian Austin Green Split Rumors"
  ]
 }
