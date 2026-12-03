@@ -1,17 +1,17 @@
 {
- "at": "2026-12-03T14:48:58.556Z",
+ "at": "2026-12-03T15:02:13.887Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 4
+   "found": 6
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
-   "found": 2
+   "error": "Error: HTTP 429"
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
-   "found": 2
+   "error": "Error: HTTP 429"
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
@@ -19,24 +19,24 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 5
+   "found": 2
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "error": "Error: HTTP 429"
+   "found": 3
   }
  ],
- "fromTrustedOutlets": 21,
- "fromPersonSearches": 60,
+ "fromTrustedOutlets": 19,
+ "fromPersonSearches": 59,
  "keptOnRadar": 40,
  "sample": [
-  "The Times of India | OpenAI is reportedly in talks to deploy 300 megawatts of its own AI chips at a Texas data centre backed b",
   "Yahoo Sports | Red Sox Postseason Pitching Hero Lands $20 Million Deal With NL East Club",
+  "The Times of India | OpenAI is reportedly in talks to deploy 300 megawatts of its own AI chips at a Texas data centre backed b",
+  "The Guardian | Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
   "Yahoo Sports | Brewers Predicted to Steal Star From NL Rival",
   "Yahoo Sports | Barcelona and Real Madrid in talks over blockbuster U.S. Clasico during 2027/28 pre-season",
-  "Yahoo | Alicia Keys to perform during Super Bowl 61 opening ceremony",
-  "IGN Southeast Asia | GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million on Songs",
-  "Yahoo News UK | Pink and Carey Hart’s marriage is reportedly ‘done’ after 20 years",
-  "Yahoo | Singer’s husband reportedly spotted on dating app after 20 years of marriage"
+  "Just Jared | Is Brandon Perea Playing Beast In ‘X-Men’? Actor Addresses Casting Rumors in Direct Statement",
+  "Page Six | Exclusive | The truth behind Connor Wood romance rumors after 'DWTS' partner Rylee Arnold's breakup",
+  "Yahoo | The truth behind Connor Wood romance rumors after ‘DWTS’ partner Rylee Arnold’s breakup"
  ]
 }
