@@ -1,6 +1,36 @@
 {
- "at": "2026-12-02T23:59:34.328Z",
+ "at": "2026-12-03T01:05:06.645Z",
  "checked": [
+  {
+   "name": "Tacko_Fall",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Cedric_Coward",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Kentavious_Caldwell-Pope",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Kostya_Tszyu",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Mario_Lopez",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Justin_Edwards_(actor)",
+   "added": true,
+   "note": "Film"
+  },
   {
    "name": "Estêvão_Willian",
    "added": true,
@@ -237,11 +267,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Film Festival",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Release Date",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -268,6 +293,11 @@
   },
   {
    "name": "Sue Psychiatrist",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Film Festival",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -368,6 +398,26 @@
   },
   {
    "name": "Angela Russo-Otstot",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Adrienne Kennedy",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Holiday Special Online",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Holiday Special",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Special Online",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -492,11 +542,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Kits Are",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Billionaire Investor",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -537,11 +582,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Palm Springs",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Russell Brand",
    "added": true,
    "note": "Film"
@@ -565,11 +605,6 @@
    "name": "Sylvester Stallone",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Kirk Cousins",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Joe Milton",
@@ -782,6 +817,11 @@
    "note": "Film"
   },
   {
+   "name": "Tom Hanks",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
    "name": "Gemma Chan",
    "added": true,
    "note": "Film"
@@ -987,11 +1027,6 @@
    "note": "Film"
   },
   {
-   "name": "Jon Stewart",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Tyler Perry",
    "added": true,
    "note": "Film"
@@ -1182,6 +1217,11 @@
    "note": "Sport"
   },
   {
+   "name": "Dianna Russini",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Sharna Burgess",
    "added": true,
    "note": "Media"
@@ -1367,6 +1407,16 @@
    "note": "already in the monthly list"
   },
   {
+   "name": "Jordan Firstman",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Amelia Dimoldenberg",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Bruno Mars",
    "added": false,
    "note": "already in the monthly list"
@@ -1387,14 +1437,14 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Dianna Russini",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Tom Hanks",
+   "name": "Emily Blunt",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Role Model (singer)",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Ezra Frech",
