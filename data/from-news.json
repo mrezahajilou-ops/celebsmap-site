@@ -1,11 +1,6 @@
 {
- "at": "2026-12-03T08:38:28.390Z",
+ "at": "2026-12-03T09:39:51.920Z",
  "checked": [
-  {
-   "name": "Zion_Williamson",
-   "added": true,
-   "note": "Sport"
-  },
   {
    "name": "Jalen_Green",
    "added": true,
@@ -17,9 +12,49 @@
    "note": "Sport"
   },
   {
+   "name": "Majella_O'Donnell",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Phil_Keoghan",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Beth_Mooney",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Charles_Martin_Smith",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Zion_Williamson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Catherine_Zeta-Jones",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Niecy_Nash-Betts",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Meghan,_Duchess_of_Sussex",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Joe_Louis",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Darius_Garland",
@@ -105,11 +140,6 @@
    "name": "Kobe_Sanders",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Niecy_Nash-Betts",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Tim_Tszyu",
@@ -447,14 +477,14 @@
    "note": "Media"
   },
   {
-   "name": "Huw Edwards",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
    "name": "Spirit Awards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Huw Edwards",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Warren Buffett",
@@ -480,6 +510,11 @@
    "name": "Release Date",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Mariella Frostrup",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "National Board",
@@ -572,7 +607,17 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Country Christmas",
+   "name": "Netflix Tax",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Jack Skipper",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "David Beckham",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -587,29 +632,9 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Holiday Special Online",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Holiday Special",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Special Online",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "You Can",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Mariella Frostrup",
-   "added": false,
-   "note": "already in the monthly list"
   },
   {
    "name": "Full List",
@@ -708,11 +733,6 @@
   },
   {
    "name": "Former Berkshire",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Snowfall Saga",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -990,6 +1010,11 @@
    "name": "Justin Timberlake",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Sharvari",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Britney Spears",
@@ -1357,11 +1382,6 @@
    "note": "Music"
   },
   {
-   "name": "Kyle Juszczyk",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Felicity Huffman",
    "added": true,
    "note": "Film"
@@ -1437,11 +1457,6 @@
    "note": "Music"
   },
   {
-   "name": "Nick Emmanwori",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Rachel Sennott",
    "added": true,
    "note": "Film"
@@ -1475,6 +1490,11 @@
    "name": "Mark Pope",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Vedang Raina",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "James Ortiz",
@@ -1625,6 +1645,16 @@
    "name": "Tom Hanks",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "Margot Robbie",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Vin Diesel",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Lainey Wilson",
