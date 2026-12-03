@@ -1,8 +1,18 @@
 {
- "at": "2026-12-03T06:26:10.092Z",
+ "at": "2026-12-03T07:34:34.126Z",
  "checked": [
   {
-   "name": "Ziaire_Williams",
+   "name": "Jalen_Green",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Meghan,_Duchess_of_Sussex",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Clayton_Keller",
    "added": true,
    "note": "Sport"
   },
@@ -12,7 +22,17 @@
    "note": "Sport"
   },
   {
-   "name": "Jalen_Green",
+   "name": "Darius_Garland",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Stuart_Law",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ziaire_Williams",
    "added": true,
    "note": "Sport"
   },
@@ -27,17 +47,7 @@
    "note": "Sport"
   },
   {
-   "name": "Meghan,_Duchess_of_Sussex",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Trey_Lyles",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Darius_Garland",
    "added": true,
    "note": "Sport"
   },
@@ -442,11 +452,6 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "You Can",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Spirit Awards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -487,22 +492,12 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "You Can See",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Can See",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Release Date",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "So Far",
+   "name": "You Can",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -532,16 +527,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Elle Woods",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Legally Blonde",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Spirit Awards Nominations",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -558,11 +543,6 @@
   },
   {
    "name": "Spotify Wrapped",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Edwards Doc",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -602,31 +582,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Everything We Know",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Everything We",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "We Know",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Critics Circle",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Angela Russo-Otstot",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Family Series",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -657,12 +612,12 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Streaming Debut",
+   "name": "You Can See",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Tax Incentive",
+   "name": "Can See",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -702,12 +657,17 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Possible Love",
+   "name": "Elle Woods",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Updating Live",
+   "name": "Legally Blonde",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Possible Love",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -717,12 +677,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Jane Austen",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Huw Edwards Doc",
+   "name": "Edwards Doc",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1127,6 +1082,11 @@
    "note": "Film"
   },
   {
+   "name": "Josh Johnson (quarterback)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Jane Fonda",
    "added": true,
    "note": "Film"
@@ -1292,6 +1252,11 @@
    "note": "Film"
   },
   {
+   "name": "Snoop Dogg",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Martin Freeman",
    "added": true,
    "note": "Film"
@@ -1363,11 +1328,6 @@
   },
   {
    "name": "Jeff Goldblum",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Jimmy Fallon",
    "added": true,
    "note": "Film"
   },
@@ -1527,21 +1487,6 @@
    "note": "Film"
   },
   {
-   "name": "Josh Safdie",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Mark Pope",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "James Ortiz",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
    "name": "Chloe Bailey",
    "added": true,
    "note": "Music"
@@ -1678,6 +1623,21 @@
   },
   {
    "name": "Adrienne Kennedy",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Josh Safdie",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Mark Pope",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "James Ortiz",
    "added": true,
    "note": "Film"
   },
