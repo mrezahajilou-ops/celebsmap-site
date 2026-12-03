@@ -1,15 +1,15 @@
 {
- "at": "2026-12-03T07:34:34.126Z",
+ "at": "2026-12-03T08:38:28.390Z",
  "checked": [
   {
-   "name": "Jalen_Green",
+   "name": "Zion_Williamson",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "Meghan,_Duchess_of_Sussex",
+   "name": "Jalen_Green",
    "added": true,
-   "note": "Film"
+   "note": "Sport"
   },
   {
    "name": "Clayton_Keller",
@@ -17,9 +17,9 @@
    "note": "Sport"
   },
   {
-   "name": "Zion_Williamson",
+   "name": "Meghan,_Duchess_of_Sussex",
    "added": true,
-   "note": "Sport"
+   "note": "Film"
   },
   {
    "name": "Darius_Garland",
@@ -462,21 +462,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Project Hail Mary",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Project Hail",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Hail Mary",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Mother Your Mother",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -497,12 +482,22 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "You Can",
+   "name": "National Board",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "National Board",
+   "name": "Project Hail Mary",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Project Hail",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Hail Mary",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -582,6 +577,11 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Jane Austen",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Family Series",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -602,22 +602,17 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "You Can",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Mariella Frostrup",
    "added": false,
    "note": "already in the monthly list"
   },
   {
    "name": "Full List",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "You Can See",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Can See",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -677,11 +672,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Edwards Doc",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Shah Rukh Khan",
    "added": false,
    "note": "already in the monthly list"
@@ -723,26 +713,6 @@
   },
   {
    "name": "Snowfall Saga",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Eleanor Wilson",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Alex Huston Fischer",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Alex Huston",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Huston Fischer",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -843,6 +813,11 @@
   },
   {
    "name": "Ian McKellen",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jack Lowden",
    "added": true,
    "note": "Film"
   },
@@ -1197,6 +1172,11 @@
    "note": "Music"
   },
   {
+   "name": "Emma Corrin",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Raphinha",
    "added": true,
    "note": "Sport"
@@ -1232,11 +1212,6 @@
    "note": "Film"
   },
   {
-   "name": "Hilary Duff",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Tiger Woods",
    "added": true,
    "note": "Sport"
@@ -1260,6 +1235,11 @@
    "name": "Martin Freeman",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Shane MacGowan",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Kelly Clarkson",
@@ -1487,6 +1467,21 @@
    "note": "Film"
   },
   {
+   "name": "Josh Safdie",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Mark Pope",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "James Ortiz",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Chloe Bailey",
    "added": true,
    "note": "Music"
@@ -1623,21 +1618,6 @@
   },
   {
    "name": "Adrienne Kennedy",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Josh Safdie",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Mark Pope",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "James Ortiz",
    "added": true,
    "note": "Film"
   },
