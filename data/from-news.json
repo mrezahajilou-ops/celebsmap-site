@@ -1,15 +1,10 @@
 {
- "at": "2026-12-03T10:43:58.667Z",
+ "at": "2026-12-03T11:48:59.831Z",
  "checked": [
   {
    "name": "David_Warner_(actor)",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Majella_O'Donnell",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Phil_Keoghan",
@@ -20,6 +15,16 @@
    "name": "Vogue_Williams",
    "added": true,
    "note": "Media"
+  },
+  {
+   "name": "Abdeslam_Ouaddou",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Majella_O'Donnell",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Charles_Martin_Smith",
@@ -492,11 +497,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Warren Buffett",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Foo Fighters",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -525,6 +525,11 @@
    "name": "Huw Edwards",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "You Can",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Violent Night",
@@ -597,7 +602,17 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Berkshire Hathaway",
+   "name": "Warren Buffett",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "You Can See",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Can See",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -623,11 +638,6 @@
   },
   {
    "name": "Family Series",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "You Can",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -663,16 +673,6 @@
   },
   {
    "name": "Fighters Plot",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Elle Woods",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Legally Blonde",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -723,21 +723,6 @@
   },
   {
    "name": "Health Reasons",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Billionaire Investor",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Former Berkshire Hathaway",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Former Berkshire",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1167,11 +1152,6 @@
    "note": "Film"
   },
   {
-   "name": "Samuel L. Jackson",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Anthony Hopkins",
    "added": true,
    "note": "Film"
@@ -1310,6 +1290,11 @@
    "name": "Josh Homme",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Sandra Hüller",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Angie Martinez",
@@ -1582,6 +1567,11 @@
    "note": "Film"
   },
   {
+   "name": "Rebel (wrestler)",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Maceo Parker",
    "added": true,
    "note": "Music"
@@ -1622,7 +1612,7 @@
    "note": "Film"
   },
   {
-   "name": "Sandra Hüller",
+   "name": "Jack Champion",
    "added": true,
    "note": "Film"
   },
