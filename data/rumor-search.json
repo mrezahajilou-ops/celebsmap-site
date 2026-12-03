@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T14:22:44.974Z",
+ "at": "2026-12-03T14:36:03.239Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -7,7 +7,7 @@
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
-   "found": 3
+   "found": 2
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
@@ -23,10 +23,10 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 1
+   "found": 3
   }
  ],
- "fromTrustedOutlets": 22,
+ "fromTrustedOutlets": 23,
  "fromPersonSearches": 61,
  "keptOnRadar": 40,
  "sample": [
@@ -36,7 +36,7 @@
   "Yahoo Sports | Brewers Predicted to Steal Star From NL Rival",
   "Yahoo Sports | Barcelona and Real Madrid in talks over blockbuster U.S. Clasico during 2027/28 pre-season",
   "Just Jared | Is Brandon Perea Playing Beast In ‘X-Men’? Actor Addresses Casting Rumors in Direct Statement",
-  "IGN Southeast Asia | GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million on Songs",
-  "Yahoo | Alicia Keys to perform during Super Bowl 61 opening ceremony"
+  "Yahoo | Alicia Keys to perform during Super Bowl 61 opening ceremony",
+  "IGN Southeast Asia | GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million on Songs"
  ]
 }
