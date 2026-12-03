@@ -1,8 +1,18 @@
 {
- "at": "2026-12-03T14:01:59.604Z",
+ "at": "2026-12-03T15:14:18.225Z",
  "checked": [
   {
-   "name": "Brooklyn_Poggenpoel",
+   "name": "Chrissie_Swan",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Duma_Ndlovu",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Liam_Livingstone",
    "added": true,
    "note": "Sport"
   },
@@ -12,12 +22,12 @@
    "note": "Film"
   },
   {
-   "name": "Chrissie_Swan",
+   "name": "Steve_Clarke",
    "added": true,
-   "note": "Media"
+   "note": "Sport"
   },
   {
-   "name": "Steve_Clarke",
+   "name": "Brooklyn_Poggenpoel",
    "added": true,
    "note": "Sport"
   },
@@ -522,6 +532,11 @@
    "note": "Media"
   },
   {
+   "name": "Release Date",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Spirit Awards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -547,14 +562,19 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Release Date",
+   "name": "Huw Edwards",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Jane Austen",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Huw Edwards",
+   "name": "Film Festival",
    "added": false,
-   "note": "already in the monthly list"
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "You Can",
@@ -632,6 +652,31 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Prime Video",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Netflix’s Pride",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Wonka’s Chocolate",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Sets Release Date",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Sets Release",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "To Be",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -682,11 +727,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Jane Austen",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Family Series",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -708,11 +748,6 @@
   },
   {
    "name": "Reiner Plans",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Film Festival",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -902,12 +937,12 @@
    "note": "Film"
   },
   {
-   "name": "Denis Villeneuve",
+   "name": "Olivia Rodrigo",
    "added": true,
-   "note": "Film"
+   "note": "Music"
   },
   {
-   "name": "Dolly Parton",
+   "name": "Denis Villeneuve",
    "added": true,
    "note": "Film"
   },
@@ -997,14 +1032,34 @@
    "note": "Film"
   },
   {
+   "name": "Jennifer Aniston",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Paul McCartney",
    "added": true,
    "note": "Music"
   },
   {
+   "name": "Lamine Yamal",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Julia Roberts",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Cynthia Erivo",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Maura Higgins",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Gemma Chan",
@@ -1042,6 +1097,11 @@
    "note": "Music"
   },
   {
+   "name": "Adéla",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Jordan Firstman",
    "added": true,
    "note": "Film"
@@ -1063,6 +1123,11 @@
   },
   {
    "name": "Michael Caine",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Chris Evans (actor)",
    "added": true,
    "note": "Film"
   },
@@ -1115,11 +1180,6 @@
    "name": "Peyton Manning",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Neymar",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "David Harbour",
@@ -1317,11 +1377,6 @@
    "note": "Music"
   },
   {
-   "name": "Demi Lovato",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Jimmy Kimmel",
    "added": true,
    "note": "Film"
@@ -1340,6 +1395,11 @@
    "name": "Jeff Goldblum",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Sam Darnold",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Brian Austin Green",
@@ -1427,11 +1487,6 @@
    "note": "Film"
   },
   {
-   "name": "Nathan Lane",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Von Miller",
    "added": true,
    "note": "Sport"
@@ -1485,11 +1540,6 @@
    "name": "Vedang Raina",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Chloe Bailey",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Paweł Pawlikowski",
@@ -1562,11 +1612,6 @@
    "note": "Film"
   },
   {
-   "name": "Carmela Zumbado",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Leonie Benesch",
    "added": true,
    "note": "Film"
@@ -1617,24 +1662,59 @@
    "note": "Film"
   },
   {
+   "name": "Paul Dano",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Katie Holmes",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jeremy Clarkson",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Joshua Jackson",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "David Byrne",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Lin-Manuel Miranda",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Reese Witherspoon",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Alanis Morissette",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Tom Hanks",
    "added": false,
    "note": "already in the monthly list"
   },
   {
-   "name": "Sam Darnold",
+   "name": "Charli XCX",
    "added": true,
-   "note": "Sport"
+   "note": "Music"
   },
   {
-   "name": "Cynthia Erivo",
+   "name": "David Jonsson",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Maura Higgins",
-   "added": true,
-   "note": "Media"
   },
   {
    "name": "Bruno Mars",
@@ -1650,6 +1730,11 @@
    "name": "Guy Ritchie",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "Billy Crystal",
+   "added": true,
+   "note": "Film"
   }
  ]
 }
