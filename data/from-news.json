@@ -1,8 +1,33 @@
 {
- "at": "2026-12-02T22:52:48.544Z",
+ "at": "2026-12-02T23:59:34.328Z",
  "checked": [
   {
    "name": "Estêvão_Willian",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Yassir_Zabiri",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Robert_Irwin",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Patrick_Bamford",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Cade_Tyson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Marcos_Llorente",
    "added": true,
    "note": "Sport"
   },
@@ -12,7 +37,7 @@
    "note": "Sport"
   },
   {
-   "name": "Marcos_Llorente",
+   "name": "Thomas_Frank_(football_manager)",
    "added": true,
    "note": "Sport"
   },
@@ -157,6 +182,11 @@
    "note": "already in the monthly list"
   },
   {
+   "name": "You Can",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Spirit Awards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -198,11 +228,6 @@
   },
   {
    "name": "You Can See",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "You Can",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -417,11 +442,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Global Media",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Just Look Up",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -547,11 +567,6 @@
    "note": "Film"
   },
   {
-   "name": "Bronson Reed",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Kirk Cousins",
    "added": true,
    "note": "Sport"
@@ -632,11 +647,6 @@
    "note": "Film"
   },
   {
-   "name": "Jack Lowden",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Fernando Mendoza",
    "added": true,
    "note": "Sport"
@@ -650,6 +660,11 @@
    "name": "Pedro Pascal",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Josh Allen",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Alan Ritchson",
@@ -907,6 +922,11 @@
    "note": "Film"
   },
   {
+   "name": "Samuel L. Jackson",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Anthony Hopkins",
    "added": true,
    "note": "Film"
@@ -940,11 +960,6 @@
    "name": "Mark Ballas",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Travis Knight",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Raphinha",
@@ -1007,17 +1022,7 @@
    "note": "Film"
   },
   {
-   "name": "Colin Firth",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Martin Freeman",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Matthew Macfadyen",
    "added": true,
    "note": "Film"
   },
@@ -1088,11 +1093,6 @@
   },
   {
    "name": "Sam Darnold",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jason Wilcox",
    "added": true,
    "note": "Sport"
   },
@@ -1217,6 +1217,11 @@
    "note": "Music"
   },
   {
+   "name": "Rian Johnson",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Josh Safdie",
    "added": true,
    "note": "Film"
@@ -1242,6 +1247,11 @@
    "note": "Film"
   },
   {
+   "name": "Chi McBride",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Paul McGuinness",
    "added": true,
    "note": "Music"
@@ -1257,6 +1267,11 @@
    "note": "Sport"
   },
   {
+   "name": "Hiro Murai",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Mary Beth Barone",
    "added": true,
    "note": "Film"
@@ -1270,6 +1285,11 @@
    "name": "Stassi Schroeder",
    "added": true,
    "note": "Media"
+  },
+  {
+   "name": "Simon Edvinsson",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Andrew Watt",
@@ -1347,11 +1367,6 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Chi McBride",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Bruno Mars",
    "added": false,
    "note": "already in the monthly list"
@@ -1367,19 +1382,19 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Andrew Garfield",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
    "name": "Sandra Bullock",
    "added": false,
    "note": "already in the monthly list"
   },
   {
+   "name": "Dianna Russini",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Tom Hanks",
-   "added": false,
-   "note": "already in the monthly list"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Ezra Frech",
