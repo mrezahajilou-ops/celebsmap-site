@@ -1,8 +1,53 @@
 {
- "at": "2026-12-03T04:18:15.180Z",
+ "at": "2026-12-03T05:23:33.376Z",
  "checked": [
   {
    "name": "Ziaire_Williams",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Dejounte_Murray",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Will_Ospreay",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Zion_Williamson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Meghan,_Duchess_of_Sussex",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Alijah_Arenas",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Vladimir_Guerrero_Jr.",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jalen_Green",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Terrence_Shannon_Jr.",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ayo_Dosunmu",
    "added": true,
    "note": "Sport"
   },
@@ -12,7 +57,12 @@
    "note": "Sport"
   },
   {
-   "name": "Zion_Williamson",
+   "name": "Blueface",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Lou_Vincent",
    "added": true,
    "note": "Sport"
   },
@@ -30,16 +80,6 @@
    "name": "Niecy_Nash-Betts",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Blueface",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Lou_Vincent",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Tim_Tszyu",
@@ -108,11 +148,6 @@
   },
   {
    "name": "Jamal_Shead",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Will_Ospreay",
    "added": true,
    "note": "Sport"
   },
@@ -577,6 +612,11 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Family Series",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Holiday Special Online",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -1002,11 +1042,6 @@
    "note": "Film"
   },
   {
-   "name": "Alanis Morissette",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Justin Timberlake",
    "added": true,
    "note": "Music"
@@ -1332,6 +1367,11 @@
    "note": "Music"
   },
   {
+   "name": "Naomi Scott",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Ann Wilson",
    "added": true,
    "note": "Music"
@@ -1345,6 +1385,11 @@
    "name": "Lisa Rinna",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Keith Urban",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Kyle Juszczyk",
@@ -1510,6 +1555,11 @@
    "name": "Hiro Murai",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Hardy (singer)",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Mary Beth Barone",
