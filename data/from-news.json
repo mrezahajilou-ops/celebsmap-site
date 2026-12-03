@@ -1,15 +1,10 @@
 {
- "at": "2026-12-03T09:39:51.920Z",
+ "at": "2026-12-03T10:43:58.667Z",
  "checked": [
   {
-   "name": "Jalen_Green",
+   "name": "David_Warner_(actor)",
    "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Clayton_Keller",
-   "added": true,
-   "note": "Sport"
+   "note": "Film"
   },
   {
    "name": "Majella_O'Donnell",
@@ -22,14 +17,29 @@
    "note": "Film"
   },
   {
-   "name": "Beth_Mooney",
+   "name": "Vogue_Williams",
    "added": true,
-   "note": "Sport"
+   "note": "Media"
   },
   {
    "name": "Charles_Martin_Smith",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Jalen_Green",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Clayton_Keller",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Beth_Mooney",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Zion_Williamson",
@@ -482,12 +492,12 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Huw Edwards",
+   "name": "Warren Buffett",
    "added": false,
-   "note": "already in the monthly list"
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Warren Buffett",
+   "name": "Foo Fighters",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -508,6 +518,16 @@
   },
   {
    "name": "Release Date",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Huw Edwards",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Violent Night",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -552,11 +572,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Foo Fighters",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Spirit Awards Nominations",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -578,26 +593,6 @@
   },
   {
    "name": "Gong Li",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Versant Chairman David",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Versant Chairman",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Chairman David",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Health Reasons",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -638,11 +633,6 @@
   },
   {
    "name": "Full List",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Violent Night",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -712,12 +702,27 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Christmas Special",
+   "name": "Davita Scarlett",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Davita Scarlett",
+   "name": "Versant Chairman David",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Versant Chairman",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Chairman David",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Health Reasons",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -750,11 +755,6 @@
    "name": "David Walliams",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Mauricio Pochettino",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Sylvester Stallone",
@@ -802,6 +802,11 @@
    "note": "Film"
   },
   {
+   "name": "Ade Adepitan",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Anne Hathaway",
    "added": true,
    "note": "Film"
@@ -825,11 +830,6 @@
    "name": "Scarlett Johansson",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Sam Hartman",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Ian McKellen",
@@ -933,6 +933,11 @@
   },
   {
    "name": "Elle Fanning",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Elizabeth Debicki",
    "added": true,
    "note": "Film"
   },
@@ -1102,6 +1107,11 @@
    "note": "Sport"
   },
   {
+   "name": "Seth Rogen",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "David Harbour",
    "added": true,
    "note": "Film"
@@ -1118,6 +1128,11 @@
   },
   {
    "name": "Amelia Dimoldenberg",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Margot Robbie",
    "added": true,
    "note": "Film"
   },
@@ -1142,11 +1157,6 @@
    "note": "Music"
   },
   {
-   "name": "Meg Ryan",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Jack Antonoff",
    "added": true,
    "note": "Music"
@@ -1168,11 +1178,6 @@
   },
   {
    "name": "Jenny McCarthy",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Julianne Moore",
    "added": true,
    "note": "Film"
   },
@@ -1247,6 +1252,11 @@
    "note": "Media"
   },
   {
+   "name": "Vin Diesel",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Cara Delevingne",
    "added": true,
    "note": "Film"
@@ -1290,11 +1300,6 @@
    "name": "Doja Cat",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Troy Aikman",
-   "added": true,
-   "note": "Media"
   },
   {
    "name": "Slayyyter",
@@ -1342,11 +1347,6 @@
    "note": "Film"
   },
   {
-   "name": "Ciara",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Iggy Pop",
    "added": true,
    "note": "Music"
@@ -1367,11 +1367,6 @@
    "note": "Music"
   },
   {
-   "name": "David Byrne",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Lisa Rinna",
    "added": true,
    "note": "Film"
@@ -1383,11 +1378,6 @@
   },
   {
    "name": "Felicity Huffman",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Nick Robinson (American actor)",
    "added": true,
    "note": "Film"
   },
@@ -1432,9 +1422,9 @@
    "note": "Film"
   },
   {
-   "name": "Lil Durk",
+   "name": "Nathan Lane",
    "added": true,
-   "note": "Music"
+   "note": "Film"
   },
   {
    "name": "Von Miller",
@@ -1482,22 +1472,12 @@
    "note": "Film"
   },
   {
-   "name": "Josh Safdie",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Mark Pope",
    "added": true,
    "note": "Sport"
   },
   {
    "name": "Vedang Raina",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "James Ortiz",
    "added": true,
    "note": "Film"
   },
@@ -1642,19 +1622,14 @@
    "note": "Film"
   },
   {
+   "name": "Sandra Hüller",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Tom Hanks",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Margot Robbie",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Vin Diesel",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Lainey Wilson",
