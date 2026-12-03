@@ -1,10 +1,10 @@
 {
- "at": "2026-12-03T11:48:59.831Z",
+ "at": "2026-12-03T12:58:13.709Z",
  "checked": [
   {
-   "name": "David_Warner_(actor)",
+   "name": "Brooklyn_Poggenpoel",
    "added": true,
-   "note": "Film"
+   "note": "Sport"
   },
   {
    "name": "Phil_Keoghan",
@@ -12,14 +12,44 @@
    "note": "Film"
   },
   {
-   "name": "Vogue_Williams",
+   "name": "Chrissie_Swan",
    "added": true,
    "note": "Media"
+  },
+  {
+   "name": "Kandi_Burruss",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Jeff_Stelling",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "David_Warner_(actor)",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Abdeslam_Ouaddou",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Vladimir_Guerrero_Jr.",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Rashad_McCants",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Vogue_Williams",
+   "added": true,
+   "note": "Media"
   },
   {
    "name": "Majella_O'Donnell",
@@ -103,11 +133,6 @@
   },
   {
    "name": "Will_Ospreay",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Vladimir_Guerrero_Jr.",
    "added": true,
    "note": "Sport"
   },
@@ -602,7 +627,17 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Warren Buffett",
+   "name": "Tim Cunningham",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Silent Witness",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Ahead Of",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -698,31 +733,6 @@
   },
   {
    "name": "Rukh Khan",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Davita Scarlett",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Versant Chairman David",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Versant Chairman",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Chairman David",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Health Reasons",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -867,11 +877,6 @@
    "note": "Music"
   },
   {
-   "name": "Jennifer Lopez",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Taylor Swift",
    "added": true,
    "note": "Music"
@@ -970,11 +975,6 @@
    "name": "Paul McCartney",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Madonna",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Julia Roberts",
@@ -1090,11 +1090,6 @@
    "name": "Neymar",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Seth Rogen",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "David Harbour",
@@ -1367,6 +1362,11 @@
    "note": "Film"
   },
   {
+   "name": "Mira Sorvino",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Cameron Winter",
    "added": true,
    "note": "Music"
@@ -1542,6 +1542,11 @@
    "note": "Music"
   },
   {
+   "name": "Jack Champion",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Carmela Zumbado",
    "added": true,
    "note": "Film"
@@ -1582,16 +1587,6 @@
    "note": "Music"
   },
   {
-   "name": "Alice Hewkin",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Alexander Hodge",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Wu Kang-ren",
    "added": true,
    "note": "Film"
@@ -1612,14 +1607,19 @@
    "note": "Film"
   },
   {
-   "name": "Jack Champion",
+   "name": "Kenneth Walker III",
    "added": true,
-   "note": "Film"
+   "note": "Sport"
   },
   {
    "name": "Tom Hanks",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "Stanley Tucci",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Lainey Wilson",
@@ -1648,11 +1648,6 @@
   },
   {
    "name": "Guy Ritchie",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Sandra Bullock",
    "added": false,
    "note": "already in the monthly list"
   }
