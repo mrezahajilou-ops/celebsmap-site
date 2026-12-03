@@ -1,18 +1,8 @@
 {
- "at": "2026-12-03T05:23:33.376Z",
+ "at": "2026-12-03T06:26:10.092Z",
  "checked": [
   {
    "name": "Ziaire_Williams",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Dejounte_Murray",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Will_Ospreay",
    "added": true,
    "note": "Sport"
   },
@@ -22,12 +12,37 @@
    "note": "Sport"
   },
   {
+   "name": "Jalen_Green",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Bones_Hyland",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Zyon_Pullin",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Meghan,_Duchess_of_Sussex",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Alijah_Arenas",
+   "name": "Trey_Lyles",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Darius_Garland",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Will_Ospreay",
    "added": true,
    "note": "Sport"
   },
@@ -37,7 +52,17 @@
    "note": "Sport"
   },
   {
-   "name": "Jalen_Green",
+   "name": "Alijah_Arenas",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Adam_Lowry",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Dejounte_Murray",
    "added": true,
    "note": "Sport"
   },
@@ -48,11 +73,6 @@
   },
   {
    "name": "Ayo_Dosunmu",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Bones_Hyland",
    "added": true,
    "note": "Sport"
   },
@@ -507,11 +527,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Film Festival",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Foo Fighters",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -668,6 +683,11 @@
   },
   {
    "name": "Reiner Plans",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Film Festival",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -855,11 +875,6 @@
    "name": "Mike McCarthy",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Ariana Grande",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Scarlett Johansson",
@@ -1067,6 +1082,11 @@
    "note": "Film"
   },
   {
+   "name": "Thomas Sadoski",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Michael Caine",
    "added": true,
    "note": "Film"
@@ -1238,6 +1258,11 @@
   },
   {
    "name": "Agatha Christie",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Benedict Cumberbatch",
    "added": true,
    "note": "Film"
   },
@@ -1503,18 +1528,18 @@
   },
   {
    "name": "Josh Safdie",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Mark Pope",
-   "added": true,
-   "note": "Sport"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "James Ortiz",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Chloe Bailey",

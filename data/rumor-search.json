@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T06:14:04.174Z",
+ "at": "2026-12-03T06:43:33.766Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -27,8 +27,8 @@
   }
  ],
  "fromTrustedOutlets": 23,
- "fromPersonSearches": 60,
- "keptOnRadar": 34,
+ "fromPersonSearches": 63,
+ "keptOnRadar": 35,
  "sample": [
   "The Times of India | OpenAI is reportedly in talks to deploy 300 megawatts of its own AI chips at a Texas data centre backed b",
   "Yahoo Sports | Red Sox Postseason Pitching Hero Lands $20 Million Deal With NL East Club",
