@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T08:12:22.749Z",
+ "at": "2026-12-03T08:26:25.877Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -11,11 +11,11 @@
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
-   "found": 1
+   "found": 2
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 7
+   "found": 8
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
@@ -23,11 +23,11 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 2
+   "found": 3
   }
  ],
- "fromTrustedOutlets": 19,
- "fromPersonSearches": 62,
+ "fromTrustedOutlets": 22,
+ "fromPersonSearches": 63,
  "keptOnRadar": 35,
  "sample": [
   "The Times of India | OpenAI is reportedly in talks to deploy 300 megawatts of its own AI chips at a Texas data centre backed b",
