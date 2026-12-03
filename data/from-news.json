@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T01:05:06.645Z",
+ "at": "2026-12-03T02:07:45.157Z",
  "checked": [
   {
    "name": "Tacko_Fall",
@@ -8,6 +8,56 @@
   },
   {
    "name": "Cedric_Coward",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Julius_Randle",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Naz_Reid",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Dan_Marino",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Nate_Bittle",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Scottie_Barnes",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Stephen_Petitpas",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Patrick_Huard",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Justin_Edwards_(actor)",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Will_Ospreay",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Bryce_McGowens",
    "added": true,
    "note": "Sport"
   },
@@ -23,11 +73,6 @@
   },
   {
    "name": "Mario_Lopez",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Justin_Edwards_(actor)",
    "added": true,
    "note": "Film"
   },
@@ -402,11 +447,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Adrienne Kennedy",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Holiday Special Online",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -488,21 +528,6 @@
   },
   {
    "name": "Federation Studios",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Just Look Up",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Just Look",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Look Up",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -762,6 +787,11 @@
    "note": "Film"
   },
   {
+   "name": "Elle Fanning",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Brittany Snow",
    "added": true,
    "note": "Film"
@@ -817,17 +847,17 @@
    "note": "Film"
   },
   {
-   "name": "Tom Hanks",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
    "name": "Gemma Chan",
    "added": true,
    "note": "Film"
   },
   {
    "name": "Hugh Jackman",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Emily Blunt",
    "added": true,
    "note": "Film"
   },
@@ -845,6 +875,11 @@
    "name": "Britney Spears",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Jordan Firstman",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Steve Martin",
@@ -925,6 +960,11 @@
    "name": "Rylee Arnold",
    "added": true,
    "note": "Media"
+  },
+  {
+   "name": "Amelia Dimoldenberg",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Olivia Dean",
@@ -1197,6 +1237,11 @@
    "note": "Film"
   },
   {
+   "name": "Role Model (singer)",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Trisha Krishnan",
    "added": true,
    "note": "Film"
@@ -1392,6 +1437,16 @@
    "note": "Film"
   },
   {
+   "name": "Adrienne Kennedy",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Tom Hanks",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Lainey Wilson",
    "added": false,
    "note": "already in the monthly list"
@@ -1405,16 +1460,6 @@
    "name": "Maura Higgins",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Jordan Firstman",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Amelia Dimoldenberg",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Bruno Mars",
@@ -1435,16 +1480,6 @@
    "name": "Sandra Bullock",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Emily Blunt",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Role Model (singer)",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Ezra Frech",
