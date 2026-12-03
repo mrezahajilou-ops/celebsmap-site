@@ -1,10 +1,40 @@
 {
- "at": "2026-12-03T21:41:51.939Z",
+ "at": "2026-12-03T22:45:05.457Z",
  "checked": [
   {
    "name": "Diane_Rehm",
    "added": true,
    "note": "Media"
+  },
+  {
+   "name": "Calvin_Bassey",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Arvid_Lindblad",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ryan_Nugent-Hopkins",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Bernd_Leno",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Lucas_Bergvall",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Chris_Columbus_(filmmaker)",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Malik_Monk",
@@ -502,41 +532,6 @@
    "note": "Sport"
   },
   {
-   "name": "Simon_Edvinsson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Bill_Cosby",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Bradley_Barcola",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Liam_Lawson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Koke_(footballer,_born_1992)",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jacob_Ramsey",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Camilo_Durán",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Cliff Booth",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -560,26 +555,6 @@
    "name": "You Can",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Mother Your Mother",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Mother Your",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Your Mother",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Mariella Frostrup",
-   "added": false,
-   "note": "already in the monthly list"
   },
   {
    "name": "Play Rocky",
@@ -657,22 +632,22 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Lee Chang-dong",
+   "name": "Critics Choice",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Spirit Awards",
+   "name": "Publicists Awards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Your Mother Your",
+   "name": "Toy Story",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Jack Skipper",
+   "name": "Its Own",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -688,11 +663,6 @@
   },
   {
    "name": "Oscar Contender",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Pictures Developing",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -743,11 +713,6 @@
   },
   {
    "name": "Acquires Methodical",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Spotify Wrapped",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -817,11 +782,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Release Date",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "To Be",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -832,32 +792,17 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Mariella Frostrup",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
    "name": "Nick Reiner",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Sue Psychiatrist",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Orion Pictures",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Spirit Awards Nominations",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Awards Nominations",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Possible Love",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -948,11 +893,6 @@
   },
   {
    "name": "Scarlett Johansson",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Ian McKellen",
    "added": true,
    "note": "Film"
   },
@@ -1072,14 +1012,14 @@
    "note": "Film"
   },
   {
+   "name": "Claire Sweeney",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Michael Jordan",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Matt Damon",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Christopher Nolan",
@@ -1192,11 +1132,6 @@
    "note": "Film"
   },
   {
-   "name": "Justin Timberlake",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Sharvari",
    "added": true,
    "note": "Film"
@@ -1223,6 +1158,11 @@
   },
   {
    "name": "Steve Martin",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "David Fincher",
    "added": true,
    "note": "Film"
   },
@@ -1307,6 +1247,11 @@
    "note": "Film"
   },
   {
+   "name": "Kendall Jenner",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "David Harbour",
    "added": true,
    "note": "Film"
@@ -1363,6 +1308,11 @@
   },
   {
    "name": "David Jason",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Julianne Moore",
    "added": true,
    "note": "Film"
   },
@@ -1537,17 +1487,17 @@
    "note": "Music"
   },
   {
+   "name": "Jesse Eisenberg",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Jamie Foxx",
    "added": true,
    "note": "Film"
   },
   {
    "name": "Jimmy Kimmel",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Steve Coogan",
    "added": true,
    "note": "Film"
   },
@@ -1562,6 +1512,11 @@
    "note": "Sport"
   },
   {
+   "name": "Dylan McDermott",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Joel Edgerton",
    "added": true,
    "note": "Film"
@@ -1570,6 +1525,11 @@
    "name": "Brian Austin Green",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "PinkPantheress",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Joshua Jackson",
@@ -1637,6 +1597,11 @@
    "note": "Music"
   },
   {
+   "name": "David E. Kelley",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Mika Abdalla",
    "added": true,
    "note": "Film"
@@ -1687,7 +1652,17 @@
    "note": "Music"
   },
   {
+   "name": "Brandi Carlile",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Tony Gilroy",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Eva Marie Saint",
    "added": true,
    "note": "Film"
   },
@@ -1832,11 +1807,6 @@
    "note": "Music"
   },
   {
-   "name": "Hiro Murai",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Hardy (singer)",
    "added": true,
    "note": "Music"
@@ -1860,6 +1830,11 @@
    "name": "Stassi Schroeder",
    "added": true,
    "note": "Media"
+  },
+  {
+   "name": "Alex Newell",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Simon Edvinsson",
@@ -1927,9 +1902,9 @@
    "note": "Film"
   },
   {
-   "name": "PinkPantheress",
-   "added": true,
-   "note": "Music"
+   "name": "Channing Tatum",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Cynthia Erivo",
@@ -1942,39 +1917,14 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Dylan McDermott",
+   "name": "Troy Aikman",
    "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Julianne Moore",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Alex Newell",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "David E. Kelley",
-   "added": true,
-   "note": "Film"
+   "note": "Media"
   },
   {
    "name": "Tom Hanks",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "David Fincher",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Jesse Eisenberg",
-   "added": true,
-   "note": "Film"
   }
  ]
 }

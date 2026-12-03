@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T22:33:07.478Z",
+ "at": "2026-12-03T22:58:07.815Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,16 +19,16 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 4
+   "found": 9
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
    "found": 1
   }
  ],
- "fromTrustedOutlets": 21,
- "fromPersonSearches": 53,
- "keptOnRadar": 43,
+ "fromTrustedOutlets": 26,
+ "fromPersonSearches": 57,
+ "keptOnRadar": 42,
  "sample": [
   "Yahoo Sports | Red Sox Postseason Pitching Hero Lands $20 Million Deal With NL East Club",
   "The Guardian | Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
