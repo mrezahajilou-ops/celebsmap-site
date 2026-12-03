@@ -1,42 +1,42 @@
 {
- "at": "2026-12-03T21:02:45.790Z",
+ "at": "2026-12-03T21:17:09.758Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 6
+   "error": "Error: HTTP 503"
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
-   "found": 1
+   "error": "Error: HTTP 503"
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
-   "found": 2
+   "error": "Error: HTTP 503"
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 10
+   "error": "Error: HTTP 503"
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 9
+   "error": "Error: HTTP 503"
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 1
+   "error": "Error: HTTP 503"
   }
  ],
- "fromTrustedOutlets": 29,
+ "fromTrustedOutlets": 0,
  "fromPersonSearches": 59,
- "keptOnRadar": 45,
+ "keptOnRadar": 44,
  "sample": [
-  "Yahoo Sports | Red Sox Postseason Pitching Hero Lands $20 Million Deal With NL East Club",
-  "The Guardian | Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
-  "The Times of India | OpenAI is reportedly in talks to deploy 300 megawatts of its own AI chips at a Texas data centre backed b",
-  "Yahoo Sports | Brewers Predicted to Steal Star From NL Rival",
-  "Yahoo | Barcelona and Real Madrid in talks over blockbuster U.S. Clasico during 2027/28 pre-season",
-  "Just Jared | Is Brandon Perea Playing Beast In ‘X-Men’? Actor Addresses Casting Rumors in Direct Statement",
-  "IGN Southeast Asia | GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million on Songs",
-  "Yahoo | Popular singer, husband reportedly split after 20 years: ‘They are done’"
+  "Yahoo Sports | Dwayne Johnson sparks WWE retirement rumors with an emotional gesture at Survivor Series",
+  "Parade Magazine | Dwayne Johnson Sparks Retirement Rumors After Leaving 2 Personal Items in WWE Ring During Emotional Return",
+  "USA Today | Sylvester Stallone talks 'Rocky' at 50 and teases next chapter",
+  "Yahoo | Amanda Seyfried and Thomas Sadoski Are Reportedly Divorcing: What Happens to Their Two Kids?",
+  "Yahoo | Malin Akerman and Brittany Snow Confirm The Hunting Wives Season 3 Shoots Soon",
+  "Yahoo | Malin Akerman and Brittany Snow Confirm The Hunting Wives Season 3 Shoots Soon",
+  "The Times of India | Rey Mysterio retirement tour: When will it start, last WWE match, rumored final opponent, and more",
+  "The Times of India | WWE legend JBL teases potential in-ring return for Rey Mysterio's retirement match in 2027 in Mexico"
  ]
 }
