@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T12:58:13.709Z",
+ "at": "2026-12-03T14:01:59.604Z",
  "checked": [
   {
    "name": "Brooklyn_Poggenpoel",
@@ -15,6 +15,11 @@
    "name": "Chrissie_Swan",
    "added": true,
    "note": "Media"
+  },
+  {
+   "name": "Steve_Clarke",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Kandi_Burruss",
@@ -627,6 +632,16 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "To Be",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Part Three",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Tim Cunningham",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -907,6 +922,11 @@
    "note": "Music"
   },
   {
+   "name": "Tom Brady",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Timothée Chalamet",
    "added": true,
    "note": "Film"
@@ -972,6 +992,11 @@
    "note": "Film"
   },
   {
+   "name": "John Travolta",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Paul McCartney",
    "added": true,
    "note": "Music"
@@ -993,6 +1018,11 @@
   },
   {
    "name": "Emily Blunt",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Stanley Tucci",
    "added": true,
    "note": "Film"
   },
@@ -1197,22 +1227,12 @@
    "note": "Music"
   },
   {
-   "name": "Dove Cameron",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Agatha Christie",
    "added": true,
    "note": "Film"
   },
   {
    "name": "Benedict Cumberbatch",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Tyler Perry",
    "added": true,
    "note": "Film"
   },
@@ -1417,6 +1437,11 @@
    "note": "Sport"
   },
   {
+   "name": "Kenneth Walker III",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Dianna Russini",
    "added": true,
    "note": "Sport"
@@ -1425,11 +1450,6 @@
    "name": "Sharna Burgess",
    "added": true,
    "note": "Media"
-  },
-  {
-   "name": "Shaboozey",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Rachel Sennott",
@@ -1495,11 +1515,6 @@
    "name": "Warren Sapp",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Dick Clark",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Hiro Murai",
@@ -1572,11 +1587,6 @@
    "note": "Film"
   },
   {
-   "name": "Rebel (wrestler)",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Maceo Parker",
    "added": true,
    "note": "Music"
@@ -1607,34 +1617,24 @@
    "note": "Film"
   },
   {
-   "name": "Kenneth Walker III",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Tom Hanks",
    "added": false,
    "note": "already in the monthly list"
   },
   {
-   "name": "Stanley Tucci",
+   "name": "Sam Darnold",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Cynthia Erivo",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Lainey Wilson",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Cynthia Erivo",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
    "name": "Maura Higgins",
-   "added": false,
-   "note": "already in the monthly list"
+   "added": true,
+   "note": "Media"
   },
   {
    "name": "Bruno Mars",
