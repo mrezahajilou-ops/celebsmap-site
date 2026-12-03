@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T00:14:38.217Z",
+ "at": "2026-12-03T00:27:37.199Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,14 +19,14 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 3
+   "found": 2
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 2
+   "found": 5
   }
  ],
- "fromTrustedOutlets": 21,
+ "fromTrustedOutlets": 23,
  "fromPersonSearches": 50,
  "keptOnRadar": 26,
  "sample": [
