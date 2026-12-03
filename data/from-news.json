@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T15:14:18.225Z",
+ "at": "2026-12-03T16:17:18.005Z",
  "checked": [
   {
    "name": "Chrissie_Swan",
@@ -7,9 +7,34 @@
    "note": "Media"
   },
   {
+   "name": "Phil_Keoghan",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Duma_Ndlovu",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Mduduzi_Shabalala",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "David_Wiese",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Kayvon_Thibodeaux",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Sunil_Narine",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Liam_Livingstone",
@@ -17,9 +42,9 @@
    "note": "Sport"
   },
   {
-   "name": "Phil_Keoghan",
+   "name": "Neil_McCann",
    "added": true,
-   "note": "Film"
+   "note": "Sport"
   },
   {
    "name": "Steve_Clarke",
@@ -567,6 +592,21 @@
    "note": "already in the monthly list"
   },
   {
+   "name": "Mariella Frostrup",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Warner Records",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Urban Music",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Jane Austen",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -585,11 +625,6 @@
    "name": "Violent Night",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Mariella Frostrup",
-   "added": false,
-   "note": "already in the monthly list"
   },
   {
    "name": "National Board",
@@ -650,6 +685,46 @@
    "name": "Gong Li",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Jensen Huang",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Harry Potter",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Image Awards",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Jack Skipper",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Tunji Balogun",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Her Own",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Factory Tour",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Kevin Morby",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Prime Video",
@@ -713,11 +788,6 @@
   },
   {
    "name": "Netflix Tax",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Jack Skipper",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -802,14 +872,14 @@
    "note": "Film"
   },
   {
-   "name": "Sylvester Stallone",
+   "name": "Mckenna Grace",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Joe Milton",
+   "name": "Sylvester Stallone",
    "added": true,
-   "note": "Sport"
+   "note": "Film"
   },
   {
    "name": "Aaron Rodgers",
@@ -972,11 +1042,6 @@
    "note": "Film"
   },
   {
-   "name": "Ryan Gosling",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Elle Fanning",
    "added": true,
    "note": "Film"
@@ -1052,16 +1117,6 @@
    "note": "Film"
   },
   {
-   "name": "Cynthia Erivo",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Maura Higgins",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
    "name": "Gemma Chan",
    "added": true,
    "note": "Film"
@@ -1075,6 +1130,11 @@
    "name": "Emily Blunt",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Alanis Morissette",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Stanley Tucci",
@@ -1148,6 +1208,11 @@
   },
   {
    "name": "Adam Driver",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Reese Witherspoon",
    "added": true,
    "note": "Film"
   },
@@ -1297,9 +1362,19 @@
    "note": "Film"
   },
   {
+   "name": "Charli XCX",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Tiger Woods",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Katie Holmes",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "JoJo Siwa",
@@ -1308,6 +1383,11 @@
   },
   {
    "name": "Vin Diesel",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Daisy Edgar-Jones",
    "added": true,
    "note": "Film"
   },
@@ -1357,6 +1437,21 @@
    "note": "Music"
   },
   {
+   "name": "Lin-Manuel Miranda",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Paul Dano",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jeremy Clarkson",
+   "added": true,
+   "note": "Media"
+  },
+  {
    "name": "Slayyyter",
    "added": true,
    "note": "Music"
@@ -1375,6 +1470,11 @@
    "name": "Angie Martinez",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Jamie Foxx",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Jimmy Kimmel",
@@ -1407,9 +1507,19 @@
    "note": "Film"
   },
   {
+   "name": "Joshua Jackson",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Iggy Pop",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Billy Crystal",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Alicia Keys",
@@ -1423,6 +1533,11 @@
   },
   {
    "name": "Ann Wilson",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "David Byrne",
    "added": true,
    "note": "Music"
   },
@@ -1497,6 +1612,11 @@
    "note": "Sport"
   },
   {
+   "name": "David Jonsson",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Dianna Russini",
    "added": true,
    "note": "Sport"
@@ -1508,11 +1628,6 @@
   },
   {
    "name": "Rachel Sennott",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Matt Johnson (director)",
    "added": true,
    "note": "Film"
   },
@@ -1535,6 +1650,11 @@
    "name": "Mark Pope",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Swizz Beatz",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Vedang Raina",
@@ -1662,42 +1782,52 @@
    "note": "Film"
   },
   {
-   "name": "Paul Dano",
+   "name": "Cynthia Erivo",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Maura Higgins",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Monica Barbaro",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Katie Holmes",
+   "name": "Ciarán Hinds",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Jeremy Clarkson",
-   "added": true,
-   "note": "Media"
-  },
-  {
-   "name": "Joshua Jackson",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "David Byrne",
+   "name": "Barry Manilow",
    "added": true,
    "note": "Music"
   },
   {
-   "name": "Lin-Manuel Miranda",
+   "name": "Josh Safdie",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Reese Witherspoon",
+   "name": "Ozzy Osbourne",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Ike Barinholtz",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Alanis Morissette",
+   "name": "Paige (wrestler)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Clive Davis",
    "added": true,
    "note": "Music"
   },
@@ -1707,32 +1837,22 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Charli XCX",
+   "name": "Bruno Mars",
    "added": true,
    "note": "Music"
   },
   {
-   "name": "David Jonsson",
+   "name": "Prince (musician)",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Guy Ritchie",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Bruno Mars",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Prince (musician)",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Guy Ritchie",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Billy Crystal",
+   "name": "Andrew Garfield",
    "added": true,
    "note": "Film"
   }
