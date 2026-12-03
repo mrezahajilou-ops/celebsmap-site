@@ -1,6 +1,61 @@
 {
- "at": "2026-12-03T02:07:45.157Z",
+ "at": "2026-12-03T03:12:56.138Z",
  "checked": [
+  {
+   "name": "Jamie_Dornan",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "David_Reinbacher",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Isaiah_Stewart",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Daniss_Jenkins",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Adem_Bona",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jamal_Shead",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Will_Ospreay",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Tim_Allen",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jamal_Murray",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Aaron_Gordon",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Trey_Murphy_III",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Tacko_Fall",
    "added": true,
@@ -50,11 +105,6 @@
    "name": "Justin_Edwards_(actor)",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Will_Ospreay",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Bryce_McGowens",
@@ -512,11 +562,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Silicon Valley",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Possible Love",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -847,6 +892,11 @@
    "note": "Film"
   },
   {
+   "name": "Tom Hanks",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
    "name": "Gemma Chan",
    "added": true,
    "note": "Film"
@@ -1077,11 +1127,6 @@
    "note": "Film"
   },
   {
-   "name": "Jeremiah Smith (American football)",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Tiger Woods",
    "added": true,
    "note": "Sport"
@@ -1147,6 +1192,11 @@
    "note": "Music"
   },
   {
+   "name": "Demi Lovato",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Jimmy Kimmel",
    "added": true,
    "note": "Film"
@@ -1165,11 +1215,6 @@
    "name": "Jeff Goldblum",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Sam Darnold",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Jimmy Fallon",
@@ -1282,11 +1327,6 @@
    "note": "Sport"
   },
   {
-   "name": "Tosh Lupoi",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Rachel Sennott",
    "added": true,
    "note": "Film"
@@ -1345,11 +1385,6 @@
    "name": "Bert Kreischer",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Scott Satterfield",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Hiro Murai",
@@ -1442,11 +1477,6 @@
    "note": "Film"
   },
   {
-   "name": "Tom Hanks",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Lainey Wilson",
    "added": false,
    "note": "already in the monthly list"
@@ -1460,6 +1490,16 @@
    "name": "Maura Higgins",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "Harlan Coben",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Chuck Lorre",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Bruno Mars",
@@ -1480,6 +1520,11 @@
    "name": "Sandra Bullock",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "Bryan Fuller",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Ezra Frech",
