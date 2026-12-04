@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T09:39:49.058Z",
+ "at": "2026-12-04T10:41:58.575Z",
  "checked": [
   {
    "name": "Jesper_Wallstedt",
@@ -15,6 +15,11 @@
    "name": "Urzila_Carlson",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Josh_Hart",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Jitesh_Sharma",
@@ -407,21 +412,6 @@
    "note": "Film"
   },
   {
-   "name": "Jalen_Green",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Clayton_Keller",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Beth_Mooney",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Harry Potter",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -492,9 +482,29 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "James Corden",
-   "added": true,
-   "note": "Film"
+   "name": "Fox Under",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Pink Moon",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Trump Administration",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Netflix Tax",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Clarkson’s Farm",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Ahead Of",
@@ -717,11 +727,6 @@
    "note": "Sport"
   },
   {
-   "name": "Anne Hathaway",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Zendaya",
    "added": true,
    "note": "Film"
@@ -797,6 +802,11 @@
    "note": "Music"
   },
   {
+   "name": "Tom Cruise",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Olivia Rodrigo",
    "added": true,
    "note": "Music"
@@ -805,11 +815,6 @@
    "name": "Denis Villeneuve",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Maya Jama",
-   "added": true,
-   "note": "Media"
   },
   {
    "name": "Mariah Carey",
@@ -833,6 +838,11 @@
   },
   {
    "name": "Timothée Chalamet",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Ryan Gosling",
    "added": true,
    "note": "Film"
   },
@@ -1037,11 +1047,6 @@
    "note": "Sport"
   },
   {
-   "name": "Adam Driver",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Reese Witherspoon",
    "added": true,
    "note": "Film"
@@ -1132,11 +1137,6 @@
    "note": "Music"
   },
   {
-   "name": "Ronaldo (Brazilian footballer)",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Cardi B",
    "added": true,
    "note": "Music"
@@ -1158,11 +1158,6 @@
   },
   {
    "name": "Drake (musician)",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Mark Ballas",
    "added": true,
    "note": "Music"
   },
@@ -1467,6 +1462,11 @@
    "note": "Music"
   },
   {
+   "name": "James Corden",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Tony Gilroy",
    "added": true,
    "note": "Film"
@@ -1553,18 +1553,18 @@
   },
   {
    "name": "Rian Johnson",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Josh Safdie",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Mark Pope",
-   "added": true,
-   "note": "Sport"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Abby Elliott",
@@ -1715,11 +1715,6 @@
    "name": "Diane Rehm",
    "added": true,
    "note": "Media"
-  },
-  {
-   "name": "Sherry Alberoni",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Adrienne Kennedy",
