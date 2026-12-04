@@ -49,8 +49,11 @@ if (newsAge == null || newsAge > 4) warn.push(`newest headline is ${newsAge ?? "
 const current = (people.people || []).filter(p => !p.stale);
 const noPhoto = current.filter(p => !p.photo).length;
 
+let files = 0; try { files = +(await import("node:child_process")).execSync("git ls-files --cached --others --exclude-standard | wc -l").toString().trim(); } catch (e) {}
+if (files > 19900) fail.push(`${files} files: Cloudflare Pages refuses deployments above 20,000`);
+else if (files > 18500) warn.push(`${files} files, close to Cloudflare's 20,000 limit`);
 const now = new Date().toISOString();
-const report = { checkedAt: now, ok: !fail.length, fail, warn, urls: urls.length, stars, current: current.length, tracked: (people.people || []).length, withPhoto: current.length - noPhoto, peopleUpdated: people.updated || null, newestHeadline: (news.items || [])[0]?.d || null, day: people.day || null };
+const report = { checkedAt: now, ok: !fail.length, fail, warn, files, urls: urls.length, stars, current: current.length, tracked: (people.people || []).length, withPhoto: current.length - noPhoto, peopleUpdated: people.updated || null, newestHeadline: (news.items || [])[0]?.d || null, day: people.day || null };
 console.log(JSON.stringify(report, null, 1));
 if (fail.length) { console.error("CHECK FAILED - nothing will be published:\n- " + fail.join("\n- ")); process.exit(1); }
 

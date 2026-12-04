@@ -90,7 +90,7 @@ const initials = (n) => n.split(/\s+/).filter(w => /^\p{L}/u.test(w)).map(w => w
 const url = (p) => `/star/${p.slug}/`;
 const years = (p) => p.died ? ` <small class="yrs">${p.born.slice(0, 4)}–${p.died.slice(0, 4)}</small>` : "";
 const face = (p, cls = "") => p.photo
-  ? `<span class="face ${cls}"><img src="${cls === "sm" ? p.photo.srcS || p.photo.src : p.photo.src}" alt="${esc(p.name)}" ${/hero|tilef|xl/.test(cls) ? (cls === "hero" ? 'fetchpriority="high"' : 'loading="eager"') : 'loading="lazy"'} width="${p.photo.w}" height="${p.photo.h}"></span>`
+  ? `<span class="face ${cls}"><img src="${p.photo.src}" alt="${esc(p.name)}" ${/hero|tilef|xl/.test(cls) ? (cls === "hero" ? 'fetchpriority="high"' : 'loading="eager"') : 'loading="lazy"'} width="${p.photo.w}" height="${p.photo.h}"></span>`
   : `<span class="face mono ${cls}" style="background:${CAT[p.cat].c}" aria-hidden="true">${esc(initials(p.name))}</span>`;
 const trend = (p) => p.trend == null ? "" : `<span class="trend ${p.trend >= 0 ? "up" : "down"}">${p.trend >= 999 ? "▲ 10×+" : `${p.trend >= 0 ? "▲" : "▼"} ${Math.abs(p.trend)}%`}</span>`;
 const when = (d) => `<time datetime="${d}" data-rel>${niceDate(d.slice(0, 10))}</time>`;
@@ -119,6 +119,7 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\
 <nav><a href="/live/" class="navlive">Live</a><a href="/stories/">Stories</a><a href="/trending/">Trending</a><a href="/news/">News</a><a href="/rumors/">Rumor Radar</a><a href="/rankings/">Rankings</a><a href="/birthdays/">Birthdays</a><a href="/map/">Map</a><a href="/star-of-the-month/">Star of the Month</a></nav>
 <div class="search"><label class="sr" for="q">Search a celebrity</label><input id="q" type="search" placeholder="Search a celebrity" autocomplete="off"><div id="qres" class="qres" hidden></div></div>
 </div></header>
+<a class="sabar" href="https://stockanaliz.com/" rel="noopener"><span><b>Stock Analiz</b> · free scores, fair value and 10 years of financials for every US stock</span><em>Open →</em></a>
 <main class="wrap">
 ${body}
 </main>
@@ -223,7 +224,7 @@ ${trending.length ? `<section><div class="shead"><div><h2>Trending today</h2><p 
 
 <section class="three">
 <div><h2>Most searched</h2><p class="hint">Wikipedia page views, ${monthName(people.month)}. Attention, not approval.</p>${more(current.slice(0, 30).map(p => row(p, `<span class="val">${num(p.views)}</span>${trend(p)}`)), 10)}<a class="more" href="/rankings/">Full ranking →</a></div>
-<div><h2>Most loved</h2><p class="hint">Fan ratings this month, out of 5.</p><div id="loved" data-names='${esc(JSON.stringify(Object.fromEntries(current.slice(0, 400).map(p => [p.id, [p.name, p.slug, p.cat, initials(p.name), p.photo?.srcS || p.photo?.src || ""]]))))}'><p class="empty">No ratings yet this month. Be the first: rate someone below.</p></div>
+<div><h2>Most loved</h2><p class="hint">Fan ratings this month, out of 5.</p><div id="loved" data-names='${esc(JSON.stringify(Object.fromEntries(current.slice(0, 400).map(p => [p.id, [p.name, p.slug, p.cat, initials(p.name), p.photo?.src || ""]]))))}'><p class="empty">No ratings yet this month. Be the first: rate someone below.</p></div>
 <a class="month${star.died ? " calm" : ""}" href="${url(star)}" style="margin-top:18px"><span class="kick2">Most searched · ${monthName(people.month)}</span><b>${esc(star.name)}${years(star)}</b><span>${star.died ? `The most looked-up name of the month. ${esc(star.name)} died ${star.died.length === 4 ? "in" : "on"} ${niceDate(star.died)}.` : `The most looked-up name of the month, with ${num(star.views)} page views.`}</span><span class="go">See the full profile →</span></a></div>
 </section>
 
@@ -596,7 +597,7 @@ const onDay = (md) => dated.filter(p => p.born.slice(5) === md).sort(byViews);
 
 // ---------- Data files, sitemap ----------
 await writeFile("data/search.json", JSON.stringify(P.map(p => [p.name, p.slug, CAT[p.cat].label])));
-await writeFile("data/faces.json", JSON.stringify(Object.fromEntries(P.map(p => [p.slug, [p.name, p.cat, initials(p.name), p.photo?.src || "", p.photo?.srcS || p.photo?.src || ""]]))));
+await writeFile("data/faces.json", JSON.stringify(Object.fromEntries(P.map(p => [p.slug, [p.name, p.cat, initials(p.name), p.photo?.src || "", p.photo?.src || ""]]))));
 await writeFile("data/ids.json", JSON.stringify(P.map(p => p.id)));
 await writeFile("data/places.json", JSON.stringify(current.filter(p => p.ll).map(p => [p.name, p.slug, p.ll[0], p.ll[1], p.cat, p.place])));
 const indexable = out.filter(p => !["/privacy/", "/impressum/", "/share/"].includes(p));

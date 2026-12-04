@@ -26,14 +26,19 @@ const trendNames = JSON.parse(await readFile("data/trend-names.json", "utf8").ca
 const extraTitles = [...new Set([...trendNames, ...headlineNames(newsItems), ...keep])];
 console.log("names seen in recent headlines, to check:", extraTitles.length, extraTitles.slice(0, 12).join(", "));
 // The 150 earlier people whose data is oldest get refreshed too, so no profile goes out of date.
+// Cloudflare Pages accepts at most 20,000 files per deployment. Above 18,000, stop adding people from the
+// backfill and the "always" list (each adds a page and photos); people in today's news are still added.
+const { execSync } = await import("node:child_process");
+let fileCount = 0; try { fileCount = +execSync("git ls-files | wc -l").toString().trim(); } catch (e) {}
+const full = fileCount > 18000;
+if (full) console.log(`file budget: ${fileCount} files, near Cloudflare's 20,000 limit - no backfill this round`);
 // data/always.json: household names the site should have a profile for even when they are not in the news.
 const always = JSON.parse(await readFile("data/always.json", "utf8").catch(() => "[]")), knownWiki = new Set(old.people.map(p => p.wiki));
-const refresh = [...always.filter(t => !knownWiki.has(t)).slice(0, 60), ...old.people.filter(p => p.stale).sort((a, b) => String(a.seen || "").localeCompare(String(b.seen || ""))).slice(0, 150).map(p => p.wiki)];
-const data = await collectPeople(getJson, { refresh, limit: 300, extraTitles, days: 10, extraLimit: 600, backfill: 150, known: new Set(old.people.map(p => p.wiki)), log: console.log });
+const refresh = [...(full ? [] : always.filter(t => !knownWiki.has(t)).slice(0, 60)), ...old.people.filter(p => p.stale).sort((a, b) => String(a.seen || "").localeCompare(String(b.seen || ""))).slice(0, 150).map(p => p.wiki)];
+const data = await collectPeople(getJson, { refresh, limit: 300, extraTitles, days: 10, extraLimit: 600, backfill: full ? 0 : 150, known: new Set(old.people.map(p => p.wiki)), log: console.log });
 if (data.people.length < 80) { console.log("too few people, keeping the previous file"); process.exit(0); }
 
 // Copy each accepted photo (640 px wide) into img/. A failed download simply leaves the designed initials card.
-await mkdir("img/s", { recursive: true });
 await mkdir("data", { recursive: true });
 const oldBySlug = Object.fromEntries(old.people.map(p => [p.slug, p]));
 let got = 0, kept = 0, failed = 0, i = 0;
@@ -46,11 +51,11 @@ async function save(from, to) {
 await Promise.all(Array.from({ length: 3 }, async () => {
   while (i < data.people.length) {
     const p = data.people[i++]; if (!p.photo) continue;
-    const src = `/img/${p.slug}.${extOf(p.photo.thumb)}`, srcS = p.photo.thumbS ? `/img/s/${p.slug}.${extOf(p.photo.thumbS)}` : null, prev = oldBySlug[p.slug]?.photo;
+    const src = `/img/${p.slug}.${extOf(p.photo.thumb)}`, prev = oldBySlug[p.slug]?.photo;
     try {
-      if (prev?.file === p.photo.file && prev.src === src && prev.srcS === srcS && await exists("." + src) && (!srcS || await exists("." + srcS))) kept++;
-      else { await save(p.photo.thumb, src); if (srcS) await save(p.photo.thumbS, srcS).catch(() => { p.photo.thumbS = null; }); got++; }
-      p.photo.src = src; p.photo.srcS = p.photo.thumbS ? srcS : src; delete p.photo.thumb; delete p.photo.thumbS;
+      if (prev?.file === p.photo.file && prev.src === src && await exists("." + src)) kept++;
+      else { await save(p.photo.thumb, src); got++; }
+      p.photo.src = src; delete p.photo.srcS; delete p.photo.thumb; delete p.photo.thumbS;
     } catch (e) { failed++; delete p.photo; }
   }
 }));
