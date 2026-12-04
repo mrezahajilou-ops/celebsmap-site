@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T16:00:58.277Z",
+ "at": "2026-12-04T17:05:08.352Z",
  "checked": [
   {
    "name": "Urzila_Carlson",
@@ -7,12 +7,32 @@
    "note": "Film"
   },
   {
+   "name": "Martin_Brundle",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Noah_Dobson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Randeep_Hooda",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Adam_Azim",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Harry_Hamlin",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Noah_Dobson",
+   "name": "Tristan_Stubbs",
    "added": true,
    "note": "Sport"
   },
@@ -342,41 +362,6 @@
    "note": "Music"
   },
   {
-   "name": "Jay_Bhanushali",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "David_Wiese",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Mduduzi_Shabalala",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Güllü_(singer)",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Duma_Ndlovu",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Kayvon_Thibodeaux",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Sunil_Narine",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Celine Dion",
    "added": true,
    "note": "Music"
@@ -388,6 +373,11 @@
   },
   {
    "name": "Cliff Booth",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Backstreet Boys",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -407,11 +397,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Backstreet Boys",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Hyde Park",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -423,16 +408,6 @@
   },
   {
    "name": "Bake Off",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Part Three",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "American Idol",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -457,12 +432,37 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Guest Performer",
+   "name": "Max Streaming Release",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Pink Floyd",
+   "name": "Max Streaming",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Streaming Release",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Gets Deep",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "News Roundup",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Violent Night",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Guest Performer",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -478,6 +478,11 @@
   },
   {
    "name": "Come Dancing",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Pink Floyd",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -537,17 +542,17 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Part Three",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Tax Credit",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Drag Race",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Songs Chart",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -572,11 +577,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "News Roundup",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Widow’s Bay",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -593,6 +593,11 @@
   },
   {
    "name": "Bob’s Burgers",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "American Idol",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -827,6 +832,11 @@
    "note": "Music"
   },
   {
+   "name": "Diane Morgan",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Tom Cruise",
    "added": true,
    "note": "Film"
@@ -843,6 +853,11 @@
   },
   {
    "name": "Dolly Parton",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Martin McDonagh",
    "added": true,
    "note": "Film"
   },
@@ -867,11 +882,6 @@
    "note": "Music"
   },
   {
-   "name": "Timothée Chalamet",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Wayne Rooney",
    "added": true,
    "note": "Sport"
@@ -893,6 +903,11 @@
   },
   {
    "name": "Olivia Colman",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Lily Collins",
    "added": true,
    "note": "Film"
   },
@@ -955,6 +970,11 @@
    "name": "Paul McCartney",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Madonna",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Lamine Yamal",
@@ -1032,11 +1052,6 @@
    "note": "Film"
   },
   {
-   "name": "Thomas Sadoski",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Michael Caine",
    "added": true,
    "note": "Film"
@@ -1068,11 +1083,6 @@
   },
   {
    "name": "Canelo Álvarez",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Josh Johnson (quarterback)",
    "added": true,
    "note": "Sport"
   },
@@ -1123,6 +1133,11 @@
   },
   {
    "name": "Salma Hayek",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "John Wayne",
    "added": true,
    "note": "Film"
   },
@@ -1268,11 +1283,6 @@
   },
   {
    "name": "Shane MacGowan",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Kelly Clarkson",
    "added": true,
    "note": "Music"
   },
@@ -1562,6 +1572,11 @@
    "note": "Media"
   },
   {
+   "name": "Kellie Pickler",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Ronny Chieng",
    "added": true,
    "note": "Film"
@@ -1605,6 +1620,11 @@
    "name": "Adrian Grenier",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Burna Boy",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Vedang Raina",
@@ -1745,6 +1765,26 @@
    "name": "Patrick Mahomes",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "Cynthia Erivo",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Adewale Akinnuoye-Agbaje",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Patrick Schwarzenegger",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jon Batiste",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Bruno Mars",
