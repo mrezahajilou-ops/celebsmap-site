@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T21:37:26.141Z",
+ "at": "2026-12-04T22:01:43.970Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -15,7 +15,7 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 9
+   "error": "Error: HTTP 429"
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
@@ -26,17 +26,17 @@
    "found": 1
   }
  ],
- "fromTrustedOutlets": 21,
+ "fromTrustedOutlets": 12,
  "fromPersonSearches": 69,
  "keptOnRadar": 40,
  "sample": [
   "The Guardian | Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
   "Just Jared | Is Brandon Perea Playing Beast In ‘X-Men’? Actor Addresses Casting Rumors in Direct Statement",
   "Radio Times | The best concerts and tours coming to the UK in 2026 and 2027 – and how to get tickets",
-  "IGN Southeast Asia | GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million on Songs",
+  "IGN Pakistan | GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million On Songs",
   "Yahoo | Popular singer, husband reportedly split after 20 years: ‘They are done’",
-  "Yahoo | Kendall Jenner Shuts Down Lewis Hamilton Dating Rumors After Kim Kardashian Reveals North West's Awkward Question",
-  "Page Six | Kendall Jenner finally addresses Lewis Hamilton dating rumors after grilling from Kim Kardashian",
-  "Yahoo | Kim Kardashian puts Kendall Jenner on the spot over Lewis Hamilton dating rumors in a preview of ‘The Kardashians’ finale"
+  "BBC | Why David Jason has addressed online rumours",
+  "Deadline | 'Only Fools & Horses' Star David Jason Speaks Out On Sex Abuse Claims",
+  "Sky News | Sir David Jason denies being 'a sexual predator' as he attacks 'nasty and false' online rumours"
  ]
 }
