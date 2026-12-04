@@ -1,15 +1,15 @@
 {
- "at": "2026-12-04T06:27:28.806Z",
+ "at": "2026-12-04T07:29:53.482Z",
  "checked": [
+  {
+   "name": "Jesper_Wallstedt",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Urzila_Carlson",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Satyanarayana_Raju_(cricketer)",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Stacey_Solomon",
@@ -17,7 +17,7 @@
    "note": "Media"
   },
   {
-   "name": "Jesper_Wallstedt",
+   "name": "Satyanarayana_Raju_(cricketer)",
    "added": true,
    "note": "Sport"
   },
@@ -432,21 +432,6 @@
    "note": "Sport"
   },
   {
-   "name": "Darius_Garland",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Stuart_Law",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Ziaire_Williams",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Cliff Booth",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -528,11 +513,6 @@
   },
   {
    "name": "Hail Mary",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Federal Film",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1497,6 +1477,11 @@
    "note": "Film"
   },
   {
+   "name": "Cuba Gooding Jr.",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "David E. Kelley",
    "added": true,
    "note": "Film"
@@ -1583,18 +1568,18 @@
   },
   {
    "name": "Dianna Russini",
-   "added": true,
-   "note": "Sport"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Ike Barinholtz",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Sam Lloyd",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Paige (wrestler)",
@@ -1835,11 +1820,6 @@
    "name": "Andrew Garfield",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Cuba Gooding Jr.",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Channing Tatum",
