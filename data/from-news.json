@@ -1,10 +1,15 @@
 {
- "at": "2026-12-04T12:49:13.311Z",
+ "at": "2026-12-04T13:54:23.301Z",
  "checked": [
   {
    "name": "Urzila_Carlson",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Lhuan-dre_Pretorius",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Stacey_Solomon",
@@ -377,11 +382,6 @@
    "note": "Sport"
   },
   {
-   "name": "Kandi_Burruss",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Celine Dion",
    "added": true,
    "note": "Music"
@@ -457,9 +457,29 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Mark Rober",
-   "added": true,
-   "note": "Media"
+   "name": "See Buildings Fall",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "See Buildings",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Buildings Fall",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Like Lightning",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Huw Edwards",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Fox Under",
@@ -862,11 +882,6 @@
    "note": "Film"
   },
   {
-   "name": "Brittany Snow",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Olivia Colman",
    "added": true,
    "note": "Film"
@@ -883,11 +898,6 @@
   },
   {
    "name": "Christopher Nolan",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Malin Akerman",
    "added": true,
    "note": "Film"
   },
@@ -947,22 +957,7 @@
    "note": "Film"
   },
   {
-   "name": "Chris Hemsworth",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Channing Tatum",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Patrick Mahomes",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Cynthia Erivo",
+   "name": "Maura Higgins",
    "added": false,
    "note": "already in the monthly list"
   },
@@ -1055,11 +1050,6 @@
    "name": "Lana Del Rey",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Morgan Freeman",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Travis Kelce",
@@ -1207,6 +1197,11 @@
    "note": "Film"
   },
   {
+   "name": "Connie Britton",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Tiger Woods",
    "added": true,
    "note": "Sport"
@@ -1282,6 +1277,21 @@
    "note": "Music"
   },
   {
+   "name": "Zach Braff",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Lin-Manuel Miranda",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Paul Dano",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Troy Aikman",
    "added": true,
    "note": "Media"
@@ -1315,6 +1325,11 @@
    "name": "Jesse Eisenberg",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Klay Thompson",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Jamie Foxx",
@@ -1373,6 +1388,11 @@
   },
   {
    "name": "Billy Crystal",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Kane Parsons",
    "added": true,
    "note": "Film"
   },
@@ -1480,6 +1500,11 @@
    "name": "James Corden",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Mark Rober",
+   "added": true,
+   "note": "Media"
   },
   {
    "name": "Tony Gilroy",
@@ -1642,11 +1667,6 @@
    "note": "Film"
   },
   {
-   "name": "Mary Beth Barone",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Dante Moore",
    "added": true,
    "note": "Sport"
@@ -1732,29 +1752,24 @@
    "note": "Film"
   },
   {
-   "name": "Zach Braff",
-   "added": true,
-   "note": "Film"
+   "name": "Chris Hemsworth",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
-   "name": "Lin-Manuel Miranda",
-   "added": true,
-   "note": "Film"
+   "name": "Channing Tatum",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
-   "name": "Paul Dano",
-   "added": true,
-   "note": "Film"
+   "name": "Patrick Mahomes",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
-   "name": "Klay Thompson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Kane Parsons",
-   "added": true,
-   "note": "Film"
+   "name": "Cynthia Erivo",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Bruno Mars",
@@ -1775,11 +1790,6 @@
    "name": "Andrew Garfield",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Maura Higgins",
-   "added": true,
-   "note": "Media"
   }
  ]
 }
