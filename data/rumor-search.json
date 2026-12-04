@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T12:37:03.426Z",
+ "at": "2026-12-04T13:02:12.601Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -15,20 +15,20 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 10
+   "found": 11
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 6
+   "error": "Error: HTTP 429"
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
    "found": 2
   }
  ],
- "fromTrustedOutlets": 23,
- "fromPersonSearches": 61,
- "keptOnRadar": 41,
+ "fromTrustedOutlets": 18,
+ "fromPersonSearches": 68,
+ "keptOnRadar": 46,
  "sample": [
   "The Times of India | OpenAI is reportedly in talks to deploy 300 megawatts of its own AI chips at a Texas data centre backed b",
   "The Guardian | Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",

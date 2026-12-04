@@ -1,23 +1,23 @@
 {
- "at": "2026-12-04T11:45:09.067Z",
+ "at": "2026-12-04T12:49:13.311Z",
  "checked": [
-  {
-   "name": "Stacey_Solomon",
-   "added": true,
-   "note": "Media"
-  },
   {
    "name": "Urzila_Carlson",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Raul_Neto",
+   "name": "Stacey_Solomon",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Ethan_Chislett",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "Ethan_Chislett",
+   "name": "Raul_Neto",
    "added": true,
    "note": "Sport"
   },
@@ -382,29 +382,9 @@
    "note": "Music"
   },
   {
-   "name": "Jeff_Stelling",
+   "name": "Celine Dion",
    "added": true,
-   "note": "Media"
-  },
-  {
-   "name": "David_Warner_(actor)",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Abdeslam_Ouaddou",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Vladimir_Guerrero_Jr.",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Rashad_McCants",
-   "added": true,
-   "note": "Sport"
+   "note": "Music"
   },
   {
    "name": "Harry Potter",
@@ -423,6 +403,11 @@
   },
   {
    "name": "Film Festival",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Hyde Park",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -470,6 +455,11 @@
    "name": "Urban Music",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Mark Rober",
+   "added": true,
+   "note": "Media"
   },
   {
    "name": "Fox Under",
@@ -957,12 +947,27 @@
    "note": "Film"
   },
   {
-   "name": "Gemma Chan",
-   "added": true,
-   "note": "Film"
+   "name": "Chris Hemsworth",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
-   "name": "Hugh Jackman",
+   "name": "Channing Tatum",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Patrick Mahomes",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Cynthia Erivo",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Gemma Chan",
    "added": true,
    "note": "Film"
   },
@@ -1252,6 +1257,11 @@
    "note": "Music"
   },
   {
+   "name": "Kit Harington",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Luke Evans",
    "added": true,
    "note": "Film"
@@ -1270,21 +1280,6 @@
    "name": "Kelly Clarkson",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Zach Braff",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Lin-Manuel Miranda",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Paul Dano",
-   "added": false,
-   "note": "no page-view data"
   },
   {
    "name": "Troy Aikman",
@@ -1405,6 +1400,11 @@
    "name": "Damon Albarn",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Naomi Scott",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Peter Farrelly",
@@ -1567,6 +1567,21 @@
    "note": "Film"
   },
   {
+   "name": "Rian Johnson",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Josh Safdie",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Mark Pope",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Abby Elliott",
    "added": true,
    "note": "Film"
@@ -1618,11 +1633,6 @@
   },
   {
    "name": "Clive Davis",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Hardy (singer)",
    "added": true,
    "note": "Music"
   },
@@ -1722,22 +1732,27 @@
    "note": "Film"
   },
   {
-   "name": "Rian Johnson",
+   "name": "Zach Braff",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Josh Safdie",
+   "name": "Lin-Manuel Miranda",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Mark Pope",
+   "name": "Paul Dano",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Klay Thompson",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "Kit Harington",
+   "name": "Kane Parsons",
    "added": true,
    "note": "Film"
   },
@@ -1762,29 +1777,9 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Naomi Scott",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Chris Hemsworth",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Channing Tatum",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Cynthia Erivo",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Maura Higgins",
-   "added": false,
-   "note": "already in the monthly list"
+   "added": true,
+   "note": "Media"
   }
  ]
 }
