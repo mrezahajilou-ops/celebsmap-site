@@ -614,3 +614,6 @@ await writeFile("feed.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<rss versio
 await writeFile("robots.txt", LIVE ? `User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: ${SITE}/sitemap.xml\nSitemap: ${SITE}/news-sitemap.xml\n` : "User-agent: *\nDisallow: /\n");
 await writeFile("404.html", page({ path: "/404", title: "Page not found | CelebsMap", desc: "Page not found.", noindex: true, body: `<section><h1 class="h1">Page not found</h1><p class="hint wide">That page does not exist. Try the search box or go back to the <a href="/">homepage</a>.</p></section>` }));
 console.log("built", out.length, "pages;", current.length, "current people,", P.filter(p => p.photo).length, "with photo,", items.length, "headlines");
+
+// Speed: AdSense loader written into the HTML files (see scripts/ads-tag.mjs)
+await import("./ads-tag.mjs");
