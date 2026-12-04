@@ -1,10 +1,15 @@
 {
- "at": "2026-12-04T13:54:23.301Z",
+ "at": "2026-12-04T14:56:32.599Z",
  "checked": [
   {
    "name": "Urzila_Carlson",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Sikandar_Raza",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Lhuan-dre_Pretorius",
@@ -377,11 +382,6 @@
    "note": "Sport"
   },
   {
-   "name": "Brooklyn_Poggenpoel",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Celine Dion",
    "added": true,
    "note": "Music"
@@ -403,6 +403,11 @@
   },
   {
    "name": "Film Festival",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Backstreet Boys",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -553,11 +558,6 @@
   },
   {
    "name": "Widow’s Bay",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Backstreet Boys",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -737,11 +737,6 @@
    "note": "Film"
   },
   {
-   "name": "John Malkovich",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Mike McCarthy",
    "added": true,
    "note": "Sport"
@@ -792,11 +787,6 @@
    "note": "Film"
   },
   {
-   "name": "Josh Allen",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Druski",
    "added": true,
    "note": "Film"
@@ -833,6 +823,11 @@
   },
   {
    "name": "Denis Villeneuve",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Dolly Parton",
    "added": true,
    "note": "Film"
   },
@@ -955,11 +950,6 @@
    "name": "Julia Roberts",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Maura Higgins",
-   "added": false,
-   "note": "already in the monthly list"
   },
   {
    "name": "Gemma Chan",
@@ -1183,6 +1173,11 @@
   },
   {
    "name": "Ciarán Hinds",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Lacey Turner",
    "added": true,
    "note": "Film"
   },
@@ -1435,11 +1430,6 @@
    "name": "David Byrne",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Lisa Rinna",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Cuba Gooding Jr.",
@@ -1752,6 +1742,11 @@
    "note": "Film"
   },
   {
+   "name": "Maura Higgins",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
    "name": "Chris Hemsworth",
    "added": false,
    "note": "already in the monthly list"
@@ -1767,9 +1762,24 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Cynthia Erivo",
-   "added": false,
-   "note": "already in the monthly list"
+   "name": "Chelsea Handler",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Byron Allen",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Chloe Kim",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Kelly Osbourne",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Bruno Mars",
@@ -1790,6 +1800,11 @@
    "name": "Andrew Garfield",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "Seth Rogen",
+   "added": true,
+   "note": "Film"
   }
  ]
 }
