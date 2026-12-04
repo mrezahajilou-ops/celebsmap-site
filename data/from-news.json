@@ -1,6 +1,51 @@
 {
- "at": "2026-12-04T01:58:49.580Z",
+ "at": "2026-12-04T03:03:41.480Z",
  "checked": [
+  {
+   "name": "Max_Klare",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Cole_Hutson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Andrew_Wiggins",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Pelle_Larsson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Davion_Mitchell",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Mika_Zibanejad",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Konata_Mumpfield",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Hannah_Hidalgo",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "AJ_Dybantsa",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Kyren_Williams",
    "added": true,
@@ -432,71 +477,6 @@
    "note": "Sport"
   },
   {
-   "name": "Daniss_Jenkins",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Adem_Bona",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jamal_Shead",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Tim_Allen",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Jamal_Murray",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Aaron_Gordon",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Trey_Murphy_III",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Tacko_Fall",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Cedric_Coward",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Julius_Randle",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Naz_Reid",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Dan_Marino",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Nate_Bittle",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Cliff Booth",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -518,6 +498,11 @@
   },
   {
    "name": "Film Festival",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Tax Credit",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -587,17 +572,17 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Hollywood Tax Credit",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Hollywood Tax",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Drag Race",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Executive Producers",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Tax Credit",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1032,26 +1017,6 @@
    "note": "Film"
   },
   {
-   "name": "Bruno Mars",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Prince (musician)",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Tom Hanks",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Andrew Garfield",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
    "name": "Gemma Chan",
    "added": true,
    "note": "Film"
@@ -1177,11 +1142,6 @@
    "note": "Sport"
   },
   {
-   "name": "Michael B. Jordan",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Josh Johnson (quarterback)",
    "added": true,
    "note": "Sport"
@@ -1190,11 +1150,6 @@
    "name": "Ozzy Osbourne",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Peyton Manning",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Chevy Chase",
@@ -1343,21 +1298,26 @@
   },
   {
    "name": "Vin Diesel",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Chiwetel Ejiofor",
+   "added": false,
+   "note": "no page-view data"
+  },
+  {
+   "name": "Kacey Musgraves",
+   "added": false,
+   "note": "no page-view data"
+  },
+  {
+   "name": "Daisy Edgar-Jones",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Kacey Musgraves",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Daisy Edgar-Jones",
+   "name": "Paul Walter Hauser",
    "added": true,
    "note": "Film"
   },
@@ -1457,7 +1417,22 @@
    "note": "Film"
   },
   {
+   "name": "Jimmy Kimmel",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Chris Columbus (filmmaker)",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Sam Darnold",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ebon Moss-Bachrach",
    "added": true,
    "note": "Film"
   },
@@ -1500,11 +1475,6 @@
    "name": "Sam Fender",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Leanne Morgan",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Alicia Keys",
@@ -1588,6 +1558,11 @@
   },
   {
    "name": "Role Model (singer)",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Nick Cave",
    "added": true,
    "note": "Music"
   },
@@ -1777,11 +1752,6 @@
    "note": "Sport"
   },
   {
-   "name": "Stassi Schroeder",
-   "added": true,
-   "note": "Media"
-  },
-  {
    "name": "Alex Newell",
    "added": true,
    "note": "Music"
@@ -1857,19 +1827,24 @@
    "note": "Film"
   },
   {
-   "name": "Jimmy Kimmel",
-   "added": true,
-   "note": "Film"
+   "name": "Bruno Mars",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
-   "name": "Sam Darnold",
-   "added": true,
-   "note": "Sport"
+   "name": "Prince (musician)",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
-   "name": "Ebon Moss-Bachrach",
-   "added": true,
-   "note": "Film"
+   "name": "Tom Hanks",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Andrew Garfield",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Channing Tatum",
