@@ -1,15 +1,30 @@
 {
- "at": "2026-12-04T04:12:48.159Z",
+ "at": "2026-12-04T05:16:11.769Z",
  "checked": [
-  {
-   "name": "Kyren_Williams",
-   "added": true,
-   "note": "Sport"
-  },
   {
    "name": "Urzila_Carlson",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Chris_Jones_(defensive_tackle,_born_1994)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Cam_Thomas",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Darryn_Peterson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Toumani_Camara",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Evan_Bouchard",
@@ -17,14 +32,24 @@
    "note": "Sport"
   },
   {
-   "name": "Dallas_Roberts",
+   "name": "Aldo_de_Nigris",
    "added": true,
-   "note": "Film"
+   "note": "Sport"
   },
   {
    "name": "Jusuf_Nurkić",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Kyren_Williams",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Dallas_Roberts",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Davion_Mitchell",
@@ -98,11 +123,6 @@
   },
   {
    "name": "AJ_Dybantsa",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Chris_Jones_(defensive_tackle,_born_1994)",
    "added": true,
    "note": "Sport"
   },
@@ -442,41 +462,6 @@
    "note": "Sport"
   },
   {
-   "name": "Terrence_Shannon_Jr.",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Ayo_Dosunmu",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Blueface",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Lou_Vincent",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Rudy_Gobert",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Kobe_Sanders",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Tim_Tszyu",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Cliff Booth",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -568,6 +553,16 @@
   },
   {
    "name": "Hail Mary",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Federal Film",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Ahead Of",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -855,6 +850,11 @@
    "name": "Josh Allen",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Druski",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Dua Lipa",
@@ -1292,6 +1292,21 @@
    "note": "Music"
   },
   {
+   "name": "Vin Diesel",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Chiwetel Ejiofor",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Kacey Musgraves",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Daisy Edgar-Jones",
    "added": true,
    "note": "Film"
@@ -1340,11 +1355,6 @@
    "name": "Zach Braff",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Doja Cat",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Lin-Manuel Miranda",
@@ -1455,6 +1465,11 @@
    "name": "Sam Fender",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Erin Foster",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Alicia Keys",
@@ -1627,12 +1642,12 @@
    "note": "Music"
   },
   {
-   "name": "Melissa Barrera",
+   "name": "Blueface",
    "added": true,
-   "note": "Film"
+   "note": "Music"
   },
   {
-   "name": "Rachel Sennott",
+   "name": "Melissa Barrera",
    "added": true,
    "note": "Film"
   },
@@ -1792,6 +1807,11 @@
    "note": "Music"
   },
   {
+   "name": "Kevin (footballer, born 2003)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Jose Chameleone",
    "added": true,
    "note": "Music"
@@ -1817,21 +1837,6 @@
    "note": "Film"
   },
   {
-   "name": "Vin Diesel",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Chiwetel Ejiofor",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Kacey Musgraves",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Bruno Mars",
    "added": false,
    "note": "already in the monthly list"
@@ -1850,6 +1855,11 @@
    "name": "Andrew Garfield",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "Lana Del Rey",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Channing Tatum",
