@@ -1,8 +1,13 @@
 {
- "at": "2026-12-04T08:34:05.302Z",
+ "at": "2026-12-04T09:39:49.058Z",
  "checked": [
   {
    "name": "Jesper_Wallstedt",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Simphiwe_Selepe",
    "added": true,
    "note": "Sport"
   },
@@ -12,7 +17,7 @@
    "note": "Film"
   },
   {
-   "name": "Simphiwe_Selepe",
+   "name": "Jitesh_Sharma",
    "added": true,
    "note": "Sport"
   },
@@ -417,31 +422,6 @@
    "note": "Sport"
   },
   {
-   "name": "Zion_Williamson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Catherine_Zeta-Jones",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Niecy_Nash-Betts",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Meghan,_Duchess_of_Sussex",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Joe_Louis",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Harry Potter",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -458,6 +438,16 @@
   },
   {
    "name": "Film Festival",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Sandi Toksvig",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Bake Off",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -500,6 +490,11 @@
    "name": "Urban Music",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "James Corden",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Ahead Of",
@@ -582,21 +577,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Wild Horse Nine",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Wild Horse",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Horse Nine",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "You Can See",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -668,16 +648,6 @@
   },
   {
    "name": "To Be",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Sandi Toksvig",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Bake Off",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -765,11 +735,6 @@
    "name": "Mike McCarthy",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Scarlett Johansson",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Jack Lowden",
@@ -868,11 +833,6 @@
   },
   {
    "name": "Timothée Chalamet",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Owen Wilson",
    "added": true,
    "note": "Film"
   },
@@ -1127,6 +1087,11 @@
    "note": "Film"
   },
   {
+   "name": "Jude Law",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Amber Glenn",
    "added": true,
    "note": "Sport"
@@ -1187,11 +1152,6 @@
    "note": "Film"
   },
   {
-   "name": "Russell Wilson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Michael Fassbender",
    "added": true,
    "note": "Film"
@@ -1213,11 +1173,6 @@
   },
   {
    "name": "Ciarán Hinds",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Pete Davidson",
    "added": true,
    "note": "Film"
   },
@@ -1492,11 +1447,6 @@
    "note": "Music"
   },
   {
-   "name": "Ella Rubin",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Chuck Lorre",
    "added": true,
    "note": "Film"
@@ -1542,6 +1492,21 @@
    "note": "Film"
   },
   {
+   "name": "Dianna Russini",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ike Barinholtz",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Sam Lloyd",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Paige (wrestler)",
    "added": true,
    "note": "Sport"
@@ -1580,6 +1545,11 @@
    "name": "Josh Heuston",
    "added": true,
    "note": "Media"
+  },
+  {
+   "name": "Ronny Chieng",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Rian Johnson",
@@ -1758,26 +1728,6 @@
   },
   {
    "name": "Tim Cunningham",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Dianna Russini",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Ike Barinholtz",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Sam Lloyd",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Jude Law",
    "added": true,
    "note": "Film"
   },

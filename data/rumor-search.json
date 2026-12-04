@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T09:27:14.060Z",
+ "at": "2026-12-04T09:50:51.865Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -15,20 +15,20 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 9
+   "found": 8
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 6
+   "found": 4
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
    "found": 1
   }
  ],
- "fromTrustedOutlets": 21,
- "fromPersonSearches": 54,
- "keptOnRadar": 39,
+ "fromTrustedOutlets": 18,
+ "fromPersonSearches": 59,
+ "keptOnRadar": 40,
  "sample": [
   "The Guardian | Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
   "The Times of India | OpenAI is reportedly in talks to deploy 300 megawatts of its own AI chips at a Texas data centre backed b",
@@ -37,6 +37,6 @@
   "Yahoo | Popular singer, husband reportedly split after 20 years: ‘They are done’",
   "Page Six | Kendall Jenner finally addresses Lewis Hamilton dating rumors after grilling from Kim Kardashian",
   "E! News | Did Kendall Jenner Date Lewis Hamilton Before Kim Kardashian? The Truth",
-  "Yahoo | Sharna Burgess Shares Telling Family Photos With Brian Austin Green Amid Split Rumors"
+  "Yahoo | The truth behind Connor Wood romance rumors after ‘DWTS’ partner Rylee Arnold’s breakup"
  ]
 }
