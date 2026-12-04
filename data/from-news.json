@@ -1,10 +1,20 @@
 {
- "at": "2026-12-04T14:56:32.599Z",
+ "at": "2026-12-04T16:00:58.277Z",
  "checked": [
   {
    "name": "Urzila_Carlson",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Harry_Hamlin",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Noah_Dobson",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Sikandar_Raza",
@@ -367,21 +377,6 @@
    "note": "Sport"
   },
   {
-   "name": "Liam_Livingstone",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Neil_McCann",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Steve_Clarke",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Celine Dion",
    "added": true,
    "note": "Music"
@@ -393,6 +388,11 @@
   },
   {
    "name": "Cliff Booth",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Play Rocky",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -432,11 +432,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Play Rocky",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "American Idol",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -458,6 +453,31 @@
   },
   {
    "name": "Urban Music",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Guest Performer",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Pink Floyd",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Strictly Come Dancing",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Strictly Come",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Come Dancing",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -792,11 +812,6 @@
    "note": "Film"
   },
   {
-   "name": "Dua Lipa",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Alan Ritchson",
    "added": true,
    "note": "Film"
@@ -867,7 +882,7 @@
    "note": "Film"
   },
   {
-   "name": "Elle Fanning",
+   "name": "Nicole Kidman",
    "added": true,
    "note": "Film"
   },
@@ -1012,11 +1027,6 @@
    "note": "Music"
   },
   {
-   "name": "Jordan Firstman",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "David Fincher",
    "added": true,
    "note": "Film"
@@ -1072,6 +1082,11 @@
    "note": "Music"
   },
   {
+   "name": "Seth Rogen",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Chevy Chase",
    "added": true,
    "note": "Film"
@@ -1108,11 +1123,6 @@
   },
   {
    "name": "Salma Hayek",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "John Wayne",
    "added": true,
    "note": "Film"
   },
@@ -1237,11 +1247,6 @@
    "note": "Film"
   },
   {
-   "name": "Paul Walter Hauser",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Snoop Dogg",
    "added": true,
    "note": "Music"
@@ -1270,11 +1275,6 @@
    "name": "Kelly Clarkson",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Zach Braff",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Lin-Manuel Miranda",
@@ -1452,11 +1452,6 @@
    "note": "Film"
   },
   {
-   "name": "Harlan Coben",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Katherine LaNasa",
    "added": true,
    "note": "Film"
@@ -1470,11 +1465,6 @@
    "name": "Chuck Lorre",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Role Model (singer)",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Nick Cave",
@@ -1522,17 +1512,12 @@
    "note": "Film"
   },
   {
-   "name": "Dianna Russini",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Ike Barinholtz",
+   "name": "Kelly Osbourne",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Sam Lloyd",
+   "name": "Ike Barinholtz",
    "added": true,
    "note": "Film"
   },
@@ -1602,6 +1587,11 @@
    "note": "Film"
   },
   {
+   "name": "Chelsea Handler",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Khushi Kapoor",
    "added": true,
    "note": "Film"
@@ -1642,9 +1632,14 @@
    "note": "Film"
   },
   {
-   "name": "Warren Sapp",
+   "name": "Chloe Kim",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Byron Allen",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Clive Davis",
@@ -1657,19 +1652,9 @@
    "note": "Film"
   },
   {
-   "name": "Dante Moore",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Alex Newell",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Simon Edvinsson",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Oscar (footballer, born 1991)",
@@ -1678,11 +1663,6 @@
   },
   {
    "name": "Dolly Alderton",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Bryan Fuller",
    "added": true,
    "note": "Film"
   },
@@ -1700,6 +1680,11 @@
    "name": "Afrika Bambaataa",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Rhea Norwood",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Dan Clancy",
@@ -1762,26 +1747,6 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Chelsea Handler",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Byron Allen",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Chloe Kim",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Kelly Osbourne",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Bruno Mars",
    "added": false,
    "note": "already in the monthly list"
@@ -1800,11 +1765,6 @@
    "name": "Andrew Garfield",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Seth Rogen",
-   "added": true,
-   "note": "Film"
   }
  ]
 }
