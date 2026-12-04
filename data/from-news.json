@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T07:29:53.482Z",
+ "at": "2026-12-04T08:34:05.302Z",
  "checked": [
   {
    "name": "Jesper_Wallstedt",
@@ -8,6 +8,21 @@
   },
   {
    "name": "Urzila_Carlson",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Simphiwe_Selepe",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Hilary_Duff",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Alexis_Bledel",
    "added": true,
    "note": "Film"
   },
@@ -170,11 +185,6 @@
    "name": "Elina_Svitolina",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Alexis_Bledel",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Kourtney_Kardashian",
@@ -432,12 +442,12 @@
    "note": "Sport"
   },
   {
-   "name": "Cliff Booth",
+   "name": "Harry Potter",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Harry Potter",
+   "name": "Cliff Booth",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -453,11 +463,6 @@
   },
   {
    "name": "Part Three",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Tax Credit",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -497,37 +502,12 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "National Board",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Project Hail Mary",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Project Hail",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Hail Mary",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Ahead Of",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Hollywood Tax Credit",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Hollywood Tax",
+   "name": "Tax Credit",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -628,11 +608,6 @@
   },
   {
    "name": "Acquires Methodical",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Here Are",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -953,6 +928,11 @@
   },
   {
    "name": "Robert Downey Jr.",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Nicolas Cage",
    "added": true,
    "note": "Film"
   },
@@ -1502,11 +1482,6 @@
    "note": "Film"
   },
   {
-   "name": "John Legend",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Katherine LaNasa",
    "added": true,
    "note": "Film"
@@ -1565,21 +1540,6 @@
    "name": "David Jonsson",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Dianna Russini",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Ike Barinholtz",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Sam Lloyd",
-   "added": false,
-   "note": "no page-view data"
   },
   {
    "name": "Paige (wrestler)",
@@ -1798,6 +1758,26 @@
   },
   {
    "name": "Tim Cunningham",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Dianna Russini",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ike Barinholtz",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Sam Lloyd",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jude Law",
    "added": true,
    "note": "Film"
   },
