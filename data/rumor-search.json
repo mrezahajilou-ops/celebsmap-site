@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T04:38:34.362Z",
+ "at": "2026-12-04T04:51:22.484Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -27,7 +27,7 @@
   }
  ],
  "fromTrustedOutlets": 22,
- "fromPersonSearches": 58,
+ "fromPersonSearches": 59,
  "keptOnRadar": 44,
  "sample": [
   "The Times of India | OpenAI is reportedly in talks to deploy 300 megawatts of its own AI chips at a Texas data centre backed b",
