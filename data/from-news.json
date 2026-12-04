@@ -1,6 +1,66 @@
 {
- "at": "2026-12-04T03:03:41.480Z",
+ "at": "2026-12-04T04:12:48.159Z",
  "checked": [
+  {
+   "name": "Kyren_Williams",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Urzila_Carlson",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Evan_Bouchard",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Dallas_Roberts",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jusuf_Nurkić",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Davion_Mitchell",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Giannis_Antetokounmpo",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Santiago_Sandoval_(footballer)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Kyshawn_George",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Tre_Johnson_(basketball)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Matt_Nagy",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Víctor_Robles",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Max_Klare",
    "added": true,
@@ -22,11 +82,6 @@
    "note": "Sport"
   },
   {
-   "name": "Davion_Mitchell",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Mika_Zibanejad",
    "added": true,
    "note": "Sport"
@@ -43,11 +98,6 @@
   },
   {
    "name": "AJ_Dybantsa",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Kyren_Williams",
    "added": true,
    "note": "Sport"
   },
@@ -427,56 +477,6 @@
    "note": "Sport"
   },
   {
-   "name": "Andrei_Vasilevskiy",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Victor_Wembanyama",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Braden_Smith_(basketball)",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Michael_Porter_Jr.",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Luka_Dončić",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Joan_Beringer",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "DeSean_Jackson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jamie_Dornan",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "David_Reinbacher",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Isaiah_Stewart",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Cliff Booth",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -502,17 +502,17 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Part Three",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Tax Credit",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Play Rocky",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Part Three",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -733,11 +733,6 @@
   },
   {
    "name": "To Be",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Violent Night",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1297,21 +1292,6 @@
    "note": "Music"
   },
   {
-   "name": "Vin Diesel",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Chiwetel Ejiofor",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Kacey Musgraves",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
    "name": "Daisy Edgar-Jones",
    "added": true,
    "note": "Film"
@@ -1767,9 +1747,19 @@
    "note": "Sport"
   },
   {
+   "name": "Dolly Alderton",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Bryan Fuller",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Hannah Hidalgo",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Jack Champion",
@@ -1825,6 +1815,21 @@
    "name": "Tim Cunningham",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Vin Diesel",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Chiwetel Ejiofor",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Kacey Musgraves",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Bruno Mars",
