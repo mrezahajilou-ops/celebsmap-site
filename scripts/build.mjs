@@ -79,7 +79,7 @@ const LINKS = { site: ["Official website", v => /^https?:\/\//.test(v) ? v : nul
 const profileLinks = (p) => Object.entries(p.links || {}).map(([k, v]) => LINKS[k] && LINKS[k][1](v) ? [LINKS[k][0], LINKS[k][1](v)] : null).filter(Boolean);
 
 // Asset version: changes whenever the scripts or styles change, so browsers never keep an old copy.
-const VER = createHash("sha1").update(await readFile("assets/app.js")).update(await readFile("assets/style.css")).update(await readFile("assets/map.js")).digest("hex").slice(0, 8);
+const VER = createHash("sha1").update("r2").update(await readFile("assets/app.js")).update(await readFile("assets/style.css")).update(await readFile("assets/map.js")).digest("hex").slice(0, 8);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const num = (n) => n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + "M" : n >= 1e3 ? Math.round(n / 1e3) + "k" : String(n);
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
