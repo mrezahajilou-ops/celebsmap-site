@@ -1,6 +1,36 @@
 {
- "at": "2026-12-04T00:52:05.475Z",
+ "at": "2026-12-04T01:58:49.580Z",
  "checked": [
+  {
+   "name": "Kyren_Williams",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Chris_Jones_(defensive_tackle,_born_1994)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Josh_Downs",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Seth_Jones",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Alexis_Lafrenière",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Tutu_Atwell",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Elina_Svitolina",
    "added": true,
@@ -467,46 +497,6 @@
    "note": "Sport"
   },
   {
-   "name": "Scottie_Barnes",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Stephen_Petitpas",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Patrick_Huard",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Justin_Edwards_(actor)",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Bryce_McGowens",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Kentavious_Caldwell-Pope",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Kostya_Tszyu",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Mario_Lopez",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Cliff Booth",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -597,6 +587,11 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Drag Race",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Executive Producers",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -638,11 +633,6 @@
   },
   {
    "name": "Widow’s Bay",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Oscar Contender",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -763,16 +753,6 @@
   },
   {
    "name": "Violent Night",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Nick Reiner",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Sue Psychiatrist",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1053,23 +1033,23 @@
   },
   {
    "name": "Bruno Mars",
-   "added": true,
-   "note": "Music"
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Prince (musician)",
-   "added": true,
-   "note": "Music"
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Tom Hanks",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Andrew Garfield",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Gemma Chan",
@@ -1235,6 +1215,11 @@
    "name": "David Harbour",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Amber Glenn",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Salma Hayek",
@@ -1407,11 +1392,6 @@
    "note": "Music"
   },
   {
-   "name": "Joe Rogan",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Vince Gill",
    "added": true,
    "note": "Music"
@@ -1477,24 +1457,9 @@
    "note": "Film"
   },
   {
-   "name": "Jimmy Kimmel",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
    "name": "Chris Columbus (filmmaker)",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Sam Darnold",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Ebon Moss-Bachrach",
-   "added": false,
-   "note": "no page-view data"
   },
   {
    "name": "Dylan McDermott",
@@ -1557,11 +1522,6 @@
    "note": "Music"
   },
   {
-   "name": "Naomi Scott",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Peter Farrelly",
    "added": true,
    "note": "Film"
@@ -1588,11 +1548,6 @@
   },
   {
    "name": "Mika Abdalla",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Felicity Huffman",
    "added": true,
    "note": "Film"
   },
@@ -1837,6 +1792,11 @@
    "note": "Sport"
   },
   {
+   "name": "Oscar (footballer, born 1991)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Bryan Fuller",
    "added": true,
    "note": "Film"
@@ -1845,6 +1805,11 @@
    "name": "Jack Champion",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Afrika Bambaataa",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Dan Clancy",
@@ -1892,6 +1857,21 @@
    "note": "Film"
   },
   {
+   "name": "Jimmy Kimmel",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Sam Darnold",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ebon Moss-Bachrach",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Channing Tatum",
    "added": false,
    "note": "already in the monthly list"
@@ -1905,11 +1885,6 @@
    "name": "Maura Higgins",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Afrika Bambaataa",
-   "added": true,
-   "note": "Music"
   }
  ]
 }
