@@ -1,11 +1,6 @@
 {
- "at": "2026-12-03T22:45:05.457Z",
+ "at": "2026-12-03T23:49:02.125Z",
  "checked": [
-  {
-   "name": "Diane_Rehm",
-   "added": true,
-   "note": "Media"
-  },
   {
    "name": "Calvin_Bassey",
    "added": true,
@@ -20,6 +15,11 @@
    "name": "Ryan_Nugent-Hopkins",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Diane_Rehm",
+   "added": true,
+   "note": "Media"
   },
   {
    "name": "Bernd_Leno",
@@ -512,26 +512,6 @@
    "note": "Sport"
   },
   {
-   "name": "Cade_Tyson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Marcos_Llorente",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Justin_Langer",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Thomas_Frank_(football_manager)",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Cliff Booth",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -602,11 +582,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Violent Night",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Foo Fighters",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -628,6 +603,16 @@
   },
   {
    "name": "Hail Mary",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Tax Credit",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Songs Chart",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -743,8 +728,8 @@
   },
   {
    "name": "Tim Cunningham",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Tomasz Schafernaker",
@@ -783,6 +768,11 @@
   },
   {
    "name": "To Be",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Violent Night",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -937,11 +927,6 @@
    "note": "Film"
   },
   {
-   "name": "Kristen Bell",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Jennifer Lopez",
    "added": true,
    "note": "Film"
@@ -1008,6 +993,11 @@
   },
   {
    "name": "Brittany Snow",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Olivia Colman",
    "added": true,
    "note": "Film"
   },
@@ -1125,6 +1115,11 @@
    "name": "Stanley Tucci",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Al Jardine",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Rihanna",
@@ -1265,11 +1260,6 @@
    "name": "John Wayne",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Rylee Arnold",
-   "added": true,
-   "note": "Media"
   },
   {
    "name": "Amelia Dimoldenberg",
@@ -1467,12 +1457,22 @@
    "note": "Film"
   },
   {
+   "name": "Troy Aikman",
+   "added": true,
+   "note": "Media"
+  },
+  {
    "name": "Jeremy Clarkson",
    "added": true,
    "note": "Media"
   },
   {
    "name": "Slayyyter",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Kendrick Lamar",
    "added": true,
    "note": "Music"
   },
@@ -1502,14 +1502,19 @@
    "note": "Film"
   },
   {
-   "name": "Bad Bunny",
+   "name": "Chris Columbus (filmmaker)",
    "added": true,
-   "note": "Music"
+   "note": "Film"
   },
   {
    "name": "Sam Darnold",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Ebon Moss-Bachrach",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Dylan McDermott",
@@ -1847,11 +1852,6 @@
    "note": "Film"
   },
   {
-   "name": "Andrew Watt",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Jack Champion",
    "added": true,
    "note": "Film"
@@ -1913,16 +1913,6 @@
   },
   {
    "name": "Maura Higgins",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Troy Aikman",
-   "added": true,
-   "note": "Media"
-  },
-  {
-   "name": "Tom Hanks",
    "added": false,
    "note": "already in the monthly list"
   }
