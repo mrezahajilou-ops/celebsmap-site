@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T17:21:43.040Z",
+ "at": "2026-12-04T17:35:05.928Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -23,11 +23,11 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 1
+   "found": 2
   }
  ],
- "fromTrustedOutlets": 21,
- "fromPersonSearches": 68,
+ "fromTrustedOutlets": 22,
+ "fromPersonSearches": 67,
  "keptOnRadar": 39,
  "sample": [
   "The Guardian | Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
