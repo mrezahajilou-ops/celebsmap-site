@@ -1,6 +1,26 @@
 {
- "at": "2026-12-04T10:41:58.575Z",
+ "at": "2026-12-04T11:45:09.067Z",
  "checked": [
+  {
+   "name": "Stacey_Solomon",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Urzila_Carlson",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Raul_Neto",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ethan_Chislett",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Jesper_Wallstedt",
    "added": true,
@@ -10,11 +30,6 @@
    "name": "Simphiwe_Selepe",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Urzila_Carlson",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Josh_Hart",
@@ -35,11 +50,6 @@
    "name": "Alexis_Bledel",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Stacey_Solomon",
-   "added": true,
-   "note": "Media"
   },
   {
    "name": "Satyanarayana_Raju_(cricketer)",
@@ -397,21 +407,6 @@
    "note": "Sport"
   },
   {
-   "name": "Vogue_Williams",
-   "added": true,
-   "note": "Media"
-  },
-  {
-   "name": "Majella_O'Donnell",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Charles_Martin_Smith",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Harry Potter",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -453,11 +448,6 @@
   },
   {
    "name": "American Idol",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "You Can",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -588,6 +578,11 @@
   },
   {
    "name": "You Can See",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "You Can",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -742,6 +737,16 @@
    "note": "Sport"
   },
   {
+   "name": "Ian McKellen",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Ricky Wilson (singer)",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Jack Lowden",
    "added": true,
    "note": "Film"
@@ -755,6 +760,11 @@
    "name": "Fernando Mendoza",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Dakota Johnson",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Phoebe Bridgers",
@@ -840,6 +850,11 @@
    "name": "Timothée Chalamet",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Wayne Rooney",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Ryan Gosling",
@@ -1097,6 +1112,11 @@
    "note": "Film"
   },
   {
+   "name": "MGK",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Amber Glenn",
    "added": true,
    "note": "Sport"
@@ -1227,11 +1247,6 @@
    "note": "Film"
   },
   {
-   "name": "Cara Delevingne",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Snoop Dogg",
    "added": true,
    "note": "Music"
@@ -1258,18 +1273,18 @@
   },
   {
    "name": "Zach Braff",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Lin-Manuel Miranda",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Paul Dano",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Troy Aikman",
@@ -1552,21 +1567,6 @@
    "note": "Film"
   },
   {
-   "name": "Rian Johnson",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Josh Safdie",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Mark Pope",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
    "name": "Abby Elliott",
    "added": true,
    "note": "Film"
@@ -1687,11 +1687,6 @@
    "note": "Music"
   },
   {
-   "name": "Michael De Luca",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Kevin Morby",
    "added": true,
    "note": "Music"
@@ -1727,6 +1722,26 @@
    "note": "Film"
   },
   {
+   "name": "Rian Johnson",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Josh Safdie",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Mark Pope",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Kit Harington",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Bruno Mars",
    "added": false,
    "note": "already in the monthly list"
@@ -1747,14 +1762,24 @@
    "note": "already in the monthly list"
   },
   {
+   "name": "Naomi Scott",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Chris Hemsworth",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Channing Tatum",
-   "added": false,
-   "note": "already in the monthly list"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Cynthia Erivo",
-   "added": false,
-   "note": "already in the monthly list"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Maura Higgins",
