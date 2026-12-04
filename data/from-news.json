@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T05:16:11.769Z",
+ "at": "2026-12-04T06:27:28.806Z",
  "checked": [
   {
    "name": "Urzila_Carlson",
@@ -7,7 +7,17 @@
    "note": "Film"
   },
   {
-   "name": "Chris_Jones_(defensive_tackle,_born_1994)",
+   "name": "Satyanarayana_Raju_(cricketer)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Stacey_Solomon",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Jesper_Wallstedt",
    "added": true,
    "note": "Sport"
   },
@@ -17,7 +27,17 @@
    "note": "Sport"
   },
   {
+   "name": "Nick_Mallett",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Darryn_Peterson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Chris_Jones_(defensive_tackle,_born_1994)",
    "added": true,
    "note": "Sport"
   },
@@ -427,41 +447,6 @@
    "note": "Sport"
   },
   {
-   "name": "Bones_Hyland",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Zyon_Pullin",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Trey_Lyles",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Will_Ospreay",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Alijah_Arenas",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Adam_Lowry",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Dejounte_Murray",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Cliff Booth",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -473,11 +458,6 @@
   },
   {
    "name": "Roseanne Barr",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "You Can",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -507,12 +487,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "You Can See",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Can See",
+   "name": "You Can",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -662,6 +637,16 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "You Can See",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Can See",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Acquires Methodical",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -728,6 +713,16 @@
   },
   {
    "name": "To Be",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Sandi Toksvig",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Bake Off",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -823,6 +818,11 @@
   },
   {
    "name": "Jack Lowden",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Tom Holland",
    "added": true,
    "note": "Film"
   },
@@ -1087,11 +1087,6 @@
    "note": "Film"
   },
   {
-   "name": "Taylor Sheridan",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Thomas Sadoski",
    "added": true,
    "note": "Film"
@@ -1105,6 +1100,11 @@
    "name": "Chris Evans (actor)",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Lana Del Rey",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Morgan Freeman",
@@ -1347,11 +1347,6 @@
    "note": "Music"
   },
   {
-   "name": "Vince Gill",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Zach Braff",
    "added": true,
    "note": "Film"
@@ -1502,11 +1497,6 @@
    "note": "Film"
   },
   {
-   "name": "Keith Urban",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "David E. Kelley",
    "added": true,
    "note": "Film"
@@ -1560,11 +1550,6 @@
    "name": "Nick Cave",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Skeet Ulrich",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Brandi Carlile",
@@ -1645,11 +1630,6 @@
    "name": "Blueface",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Melissa Barrera",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Josh Heuston",
@@ -1857,9 +1837,9 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Lana Del Rey",
+   "name": "Cuba Gooding Jr.",
    "added": true,
-   "note": "Music"
+   "note": "Film"
   },
   {
    "name": "Channing Tatum",
