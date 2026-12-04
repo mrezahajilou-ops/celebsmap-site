@@ -1,13 +1,13 @@
 {
- "at": "2026-12-04T16:13:04.170Z",
+ "at": "2026-12-04T16:26:18.200Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "error": "Error: HTTP 429"
+   "found": 2
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
-   "found": 1
+   "error": "Error: HTTP 429"
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
@@ -19,24 +19,24 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 6
+   "found": 4
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
    "found": 2
   }
  ],
- "fromTrustedOutlets": 21,
+ "fromTrustedOutlets": 20,
  "fromPersonSearches": 68,
  "keptOnRadar": 40,
  "sample": [
-  "IGN Southeast Asia | GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million on Songs",
+  "The Guardian | Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
+  "Just Jared | Is Brandon Perea Playing Beast In ‘X-Men’? Actor Addresses Casting Rumors in Direct Statement",
   "Yahoo | Popular singer, husband reportedly split after 20 years: ‘They are done’",
   "Yahoo | Kim Kardashian puts Kendall Jenner on the spot over Lewis Hamilton dating rumors in a preview of ‘The Kardashians’ finale",
   "Page Six | Kendall Jenner finally addresses Lewis Hamilton dating rumors after grilling from Kim Kardashian",
   "E! News | Did Kendall Jenner Date Lewis Hamilton Before Kim Kardashian? The Truth",
   "Yahoo News Canada | Kim Kardashian Confronted Kendall Jenner Over Those Lewis Hamilton Dating Rumors",
-  "Page Six | Exclusive | The truth behind Connor Wood romance rumors after 'DWTS' partner Rylee Arnold's breakup",
-  "Yahoo | Sharna Burgess Shares Telling Family Photos With Brian Austin Green Amid Split Rumors"
+  "Just Jared | Connor Wood & Ella Rubin Romance Rumors Debunked After Gotham Awards Speculation"
  ]
 }
