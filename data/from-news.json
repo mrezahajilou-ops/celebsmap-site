@@ -1,13 +1,58 @@
 {
- "at": "2026-12-04T21:49:46.917Z",
+ "at": "2026-12-04T22:53:58.562Z",
  "checked": [
   {
-   "name": "Josh_Hart",
+   "name": "Vladimir_Tarasenko",
    "added": true,
    "note": "Sport"
   },
   {
+   "name": "Miranda_Hart",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Cat_Deeley",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Philippe_Clement",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Lucy_Beaumont_(comedian)",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Danny_Boyle",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Marie-Philip_Poulin",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Victor_Wembanyama",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Jurickson_Profar",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Gordon_Elliott_(journalist)",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Josh_Hart",
    "added": true,
    "note": "Sport"
   },
@@ -352,24 +397,9 @@
    "note": "Sport"
   },
   {
-   "name": "Diane_Rehm",
-   "added": true,
-   "note": "Media"
-  },
-  {
-   "name": "Bernd_Leno",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Lucas_Bergvall",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Chris_Columbus_(filmmaker)",
-   "added": true,
-   "note": "Film"
+   "name": "Cliff Booth",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Celine Dion",
@@ -392,11 +422,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Cliff Booth",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Critics Choice Awards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -408,6 +433,21 @@
   },
   {
    "name": "Roseanne Barr",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "La Bola Negra",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "La Bola",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Bola Negra",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -442,29 +482,19 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Warner Records",
+   "name": "Practical Magic",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Urban Music",
+   "name": "Toy Story",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Billie Holiday",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "You Can",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Courteney Cox",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Tomi Adeyemi",
@@ -488,21 +518,6 @@
   },
   {
    "name": "Universal Music",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "La Bola Negra",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "La Bola",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Bola Negra",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -582,16 +597,6 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Fox Under",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Pink Moon",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Trump Administration",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -613,11 +618,6 @@
   },
   {
    "name": "Publicists Awards",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Toy Story",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -672,17 +672,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Tomasz Schafernaker",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Image Awards",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Tunji Balogun",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -693,11 +683,6 @@
   },
   {
    "name": "Robert Pattinson",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Mckenna Grace",
    "added": true,
    "note": "Film"
   },
@@ -972,11 +957,6 @@
    "note": "Film"
   },
   {
-   "name": "Jennifer Aniston",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Paul McCartney",
    "added": true,
    "note": "Music"
@@ -990,6 +970,11 @@
    "name": "Julia Roberts",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Bruno Mars",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Gemma Chan",
@@ -1072,11 +1057,6 @@
    "note": "Sport"
   },
   {
-   "name": "Reese Witherspoon",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Canelo Álvarez",
    "added": true,
    "note": "Sport"
@@ -1090,6 +1070,11 @@
    "name": "Ozzy Osbourne",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Courteney Cox",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Seth Rogen",
@@ -1222,12 +1207,7 @@
    "note": "Film"
   },
   {
-   "name": "Ciarán Hinds",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Pete Davidson",
+   "name": "Paris Jackson",
    "added": true,
    "note": "Film"
   },
@@ -1398,11 +1378,21 @@
   },
   {
    "name": "PinkPantheress",
-   "added": true,
-   "note": "Music"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Tinashe",
+   "added": false,
+   "note": "no page-view data"
+  },
+  {
+   "name": "Siena Agudong",
+   "added": false,
+   "note": "no page-view data"
+  },
+  {
+   "name": "Kane Parsons",
    "added": true,
    "note": "Film"
   },
@@ -1522,6 +1512,11 @@
    "note": "Film"
   },
   {
+   "name": "Billie Holiday",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Luca Guadagnino",
    "added": true,
    "note": "Film"
@@ -1602,11 +1597,6 @@
    "note": "Music"
   },
   {
-   "name": "Josh Safdie",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Adewale Akinnuoye-Agbaje",
    "added": true,
    "note": "Film"
@@ -1677,11 +1667,6 @@
    "note": "Film"
   },
   {
-   "name": "Clive Davis",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Kennedy (commentator)",
    "added": true,
    "note": "Film"
@@ -1737,11 +1722,6 @@
    "note": "Film"
   },
   {
-   "name": "Kevin Morby",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Maceo Parker",
    "added": true,
    "note": "Music"
@@ -1763,21 +1743,6 @@
   },
   {
    "name": "Tim Cunningham",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Bruno Mars",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Siena Agudong",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Kane Parsons",
    "added": true,
    "note": "Film"
   },
@@ -1817,9 +1782,19 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Paris Jackson",
+   "name": "Zac Brown",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Travis Knight",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Bad Bunny",
+   "added": true,
+   "note": "Music"
   }
  ]
 }
