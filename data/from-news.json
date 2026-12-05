@@ -1,6 +1,56 @@
 {
- "at": "2026-12-05T17:06:04.154Z",
+ "at": "2026-12-05T18:06:54.829Z",
  "checked": [
+  {
+   "name": "Mario_Cristobal",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Tommy_Lee_Jones",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Viljami_Marjala",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Nayanthara",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Thomas_Frank_(football_manager)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ibrahim_Mbaye",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Bryan_Mbeumo",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Isack_Hadjar",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Leny_Yoro",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Vinod_Kambli",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Andrey_Santos",
    "added": true,
@@ -8,11 +58,6 @@
   },
   {
    "name": "Darian_Mensah",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Leny_Yoro",
    "added": true,
    "note": "Sport"
   },
@@ -25,11 +70,6 @@
    "name": "Karan_Johar",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Isack_Hadjar",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Rachel_Maddow",
@@ -512,24 +552,14 @@
    "note": "Sport"
   },
   {
-   "name": "Randeep_Hooda",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Adam_Azim",
-   "added": true,
-   "note": "Sport"
+   "name": "Violent Night",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Celine Dion",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Violent Night",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Critics Choice",
@@ -583,6 +613,11 @@
   },
   {
    "name": "Hyde Park",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Game Online",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -778,11 +813,6 @@
   },
   {
    "name": "Florence Pugh",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Macaulay Culkin",
    "added": true,
    "note": "Film"
   },
@@ -1027,6 +1057,36 @@
    "note": "Film"
   },
   {
+   "name": "Chris Hemsworth",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Channing Tatum",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Harrison Ford",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Goldie Hawn",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Patrick Mahomes",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Cynthia Erivo",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Gemma Chan",
    "added": true,
    "note": "Film"
@@ -1143,6 +1203,11 @@
   },
   {
    "name": "Seth Rogen",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Sabrina Carpenter",
    "added": true,
    "note": "Film"
   },
@@ -1265,21 +1330,6 @@
    "name": "Drake (musician)",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Emma Corrin",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Travis Knight",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Paris Jackson",
-   "added": false,
-   "note": "no page-view data"
   },
   {
    "name": "Lacey Turner",
@@ -1420,6 +1470,11 @@
    "name": "Suge Knight",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Viola Davis",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Roger Waters",
@@ -1742,11 +1797,6 @@
    "note": "Film"
   },
   {
-   "name": "Burna Boy",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Chi McBride",
    "added": true,
    "note": "Film"
@@ -1847,9 +1897,29 @@
    "note": "Film"
   },
   {
+   "name": "Emma Corrin",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Travis Knight",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Paris Jackson",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Kurt Russell",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "Curry Barker",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Bruno Mars",
@@ -1860,36 +1930,6 @@
    "name": "Kylie Jenner",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Chris Hemsworth",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Channing Tatum",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Harrison Ford",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Goldie Hawn",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Patrick Mahomes",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Cynthia Erivo",
-   "added": true,
-   "note": "Film"
   }
  ]
 }
