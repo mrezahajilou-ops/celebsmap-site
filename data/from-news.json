@@ -1,18 +1,28 @@
 {
- "at": "2026-12-05T12:59:19.751Z",
+ "at": "2026-12-05T14:01:34.770Z",
  "checked": [
   {
-   "name": "Jaafar_Jackson",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Moisés_Caicedo",
+   "name": "Bradley_Barcola",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "Rhian_Brewster",
+   "name": "Jordan_Archer",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Dan_Carter",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Ally_McCoist",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Josh_Acheampong",
    "added": true,
    "note": "Sport"
   },
@@ -22,9 +32,34 @@
    "note": "Sport"
   },
   {
-   "name": "Dan_Carter",
+   "name": "Moisés_Caicedo",
    "added": true,
-   "note": "Media"
+   "note": "Sport"
+  },
+  {
+   "name": "Jaafar_Jackson",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Rhian_Brewster",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ethan_Mbappé",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jodie_Sweetin",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Emiliano_Martínez",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Kent_Hughes_(ice_hockey)",
@@ -445,11 +480,6 @@
    "name": "Lhuan-dre_Pretorius",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Stacey_Solomon",
-   "added": true,
-   "note": "Media"
   },
   {
    "name": "Celine Dion",
@@ -1167,6 +1197,11 @@
    "note": "Music"
   },
   {
+   "name": "Nicole Scherzinger",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "David Jason",
    "added": true,
    "note": "Film"
@@ -1270,21 +1305,6 @@
    "name": "Elisabeth Moss",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Bill Nighy",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Don Toliver",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Jim Morrison",
-   "added": false,
-   "note": "no page-view data"
   },
   {
    "name": "Ranveer Singh",
@@ -1785,6 +1805,21 @@
    "name": "Tim Cunningham",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Bill Nighy",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Don Toliver",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Jim Morrison",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Bruno Mars",
