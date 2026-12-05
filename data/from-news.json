@@ -1,20 +1,50 @@
 {
- "at": "2026-12-04T22:53:58.562Z",
+ "at": "2026-12-04T23:59:17.672Z",
  "checked": [
+  {
+   "name": "Cat_Deeley",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Nino_Niederreiter",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ilya_Lyubushkin",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Kevin_Gausman",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Vladimir_Tarasenko",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "Miranda_Hart",
+   "name": "Larry_Lamb",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Cat_Deeley",
+   "name": "Jacob_Elordi",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Drew_Barrymore",
    "added": true,
-   "note": "Media"
+   "note": "Film"
+  },
+  {
+   "name": "Miranda_Hart",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Philippe_Clement",
@@ -382,21 +412,6 @@
    "note": "Film"
   },
   {
-   "name": "Calvin_Bassey",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Arvid_Lindblad",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Ryan_Nugent-Hopkins",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Cliff Booth",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -478,6 +493,21 @@
   },
   {
    "name": "Base Plan",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Casting Director Explain",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Casting Director",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Director Explain",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -663,11 +693,6 @@
   },
   {
    "name": "Geoff Macnaughton",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Going Up",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1207,6 +1232,11 @@
    "note": "Film"
   },
   {
+   "name": "Travis Knight",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Paris Jackson",
    "added": true,
    "note": "Film"
@@ -1223,11 +1253,6 @@
   },
   {
    "name": "Tyler Perry",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Connie Britton",
    "added": true,
    "note": "Film"
   },
@@ -1258,11 +1283,6 @@
   },
   {
    "name": "Zack Snyder",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Daisy Edgar-Jones",
    "added": true,
    "note": "Film"
   },
@@ -1347,6 +1367,11 @@
    "note": "Film"
   },
   {
+   "name": "Bad Bunny",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Chris Columbus (filmmaker)",
    "added": true,
    "note": "Film"
@@ -1377,19 +1402,9 @@
    "note": "Film"
   },
   {
-   "name": "PinkPantheress",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Tinashe",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Siena Agudong",
-   "added": false,
-   "note": "no page-view data"
+   "name": "Noel Gallagher",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Kane Parsons",
@@ -1547,11 +1562,6 @@
    "note": "Film"
   },
   {
-   "name": "Paige (wrestler)",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Brad Falchuk",
    "added": true,
    "note": "Film"
@@ -1612,6 +1622,11 @@
    "note": "Film"
   },
   {
+   "name": "Zac Brown",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Chelsea Handler",
    "added": true,
    "note": "Film"
@@ -1630,11 +1645,6 @@
    "name": "Burna Boy",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "DeSean Jackson",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Chi McBride",
@@ -1737,12 +1747,22 @@
    "note": "Media"
   },
   {
-   "name": "Adrienne Kennedy",
+   "name": "Tim Cunningham",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Tim Cunningham",
+   "name": "PinkPantheress",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Tinashe",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Siena Agudong",
    "added": true,
    "note": "Film"
   },
@@ -1780,21 +1800,6 @@
    "name": "Cynthia Erivo",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Zac Brown",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Travis Knight",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Bad Bunny",
-   "added": true,
-   "note": "Music"
   }
  ]
 }
