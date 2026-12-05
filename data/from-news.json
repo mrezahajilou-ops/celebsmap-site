@@ -1,8 +1,23 @@
 {
- "at": "2026-12-05T16:04:04.320Z",
+ "at": "2026-12-05T17:06:04.154Z",
  "checked": [
   {
-   "name": "Isack_Hadjar",
+   "name": "Andrey_Santos",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Darian_Mensah",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Leny_Yoro",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Adam_Armstrong_(footballer)",
    "added": true,
    "note": "Sport"
   },
@@ -10,6 +25,11 @@
    "name": "Karan_Johar",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Isack_Hadjar",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Rachel_Maddow",
@@ -502,29 +522,14 @@
    "note": "Sport"
   },
   {
-   "name": "Urzila_Carlson",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Noah_Dobson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Harry_Hamlin",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Tristan_Stubbs",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Celine Dion",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Violent Night",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Critics Choice",
@@ -533,11 +538,6 @@
   },
   {
    "name": "Choice Awards",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Violent Night",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -942,11 +942,6 @@
    "note": "Film"
   },
   {
-   "name": "Elizabeth Debicki",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Judi Dench",
    "added": true,
    "note": "Film"
@@ -1032,11 +1027,6 @@
    "note": "Film"
   },
   {
-   "name": "Kurt Russell",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
    "name": "Gemma Chan",
    "added": true,
    "note": "Film"
@@ -1120,6 +1110,11 @@
    "name": "Kate Hudson",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Rio Ngumoha",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Travis Kelce",
@@ -1273,18 +1268,18 @@
   },
   {
    "name": "Emma Corrin",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Travis Knight",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Paris Jackson",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Lacey Turner",
@@ -1463,6 +1458,11 @@
   },
   {
    "name": "Noel Gallagher",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Kate Bush",
    "added": true,
    "note": "Music"
   },
@@ -1647,9 +1647,24 @@
    "note": "Film"
   },
   {
+   "name": "Emmitt Smith",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Kelly Osbourne",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Ike Barinholtz",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Bijan Robinson",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Brad Falchuk",
@@ -1720,11 +1735,6 @@
    "name": "Duffy (singer)",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Adrian Grenier",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Ava DuVernay",
@@ -1837,24 +1847,9 @@
    "note": "Film"
   },
   {
-   "name": "Kate Bush",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Rio Ngumoha",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Bijan Robinson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Ike Barinholtz",
-   "added": true,
-   "note": "Film"
+   "name": "Kurt Russell",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Bruno Mars",
@@ -1867,39 +1862,34 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Emmitt Smith",
+   "name": "Chris Hemsworth",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Channing Tatum",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Harrison Ford",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Goldie Hawn",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Patrick Mahomes",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "Chris Hemsworth",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Channing Tatum",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Harrison Ford",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Goldie Hawn",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Patrick Mahomes",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
    "name": "Cynthia Erivo",
-   "added": false,
-   "note": "already in the monthly list"
+   "added": true,
+   "note": "Film"
   }
  ]
 }
