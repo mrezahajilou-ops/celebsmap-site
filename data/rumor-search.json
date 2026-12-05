@@ -1,9 +1,9 @@
 {
- "at": "2026-12-05T14:23:41.037Z",
+ "at": "2026-12-05T14:36:51.452Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 2
+   "found": 1
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
@@ -26,17 +26,17 @@
    "found": 4
   }
  ],
- "fromTrustedOutlets": 25,
+ "fromTrustedOutlets": 24,
  "fromPersonSearches": 66,
- "keptOnRadar": 42,
+ "keptOnRadar": 41,
  "sample": [
-  "Forbes | Palantir To Lead $1 Billion Round For Mykhailo Fedorov’s New Defense Startup",
   "ELLE | Gwyneth Paltrow Hasn’t Been Asked to Return to ‘Glee’ Reboot Series...Yet",
   "Radio Times | The best concerts and tours coming to the UK in 2026 and 2027 – and how to get tickets",
   "Cosmopolitan | Who Is Emma Watson’s Ex-Boyfriend, Gonzalo Hevia Baillères? He’s an Heir to a Billion-Dollar Company",
   "Complex | Kendall Jenner Denies Lewis Hamilton Romance Rumors on 'The Kardashians’",
   "Yahoo | Kendall Jenner Shuts Down Lewis Hamilton Dating Rumors After Kim Kardashian Reveals North West's Awkward Question",
   "The Times of India | Kendall Jenner addresses Lewis Hamilton dating rumors years later as his relationship with Kim Kardashian",
-  "People.com | Kendall & Kylie Jenner Talk Parents' Split, Dating Rumors"
+  "People.com | Kendall & Kylie Jenner Talk Parents' Split, Dating Rumors",
+  "Page Six | Kendall Jenner finally addresses Lewis Hamilton dating rumors after grilling from Kim Kardashian"
  ]
 }
