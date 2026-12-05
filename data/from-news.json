@@ -1,6 +1,41 @@
 {
- "at": "2026-12-05T14:01:34.770Z",
+ "at": "2026-12-05T15:02:00.791Z",
  "checked": [
+  {
+   "name": "Jamie_Maclaren",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Dan_Carter",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Estêvão_Willian",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Trey_Nyoni",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Levi_Colwill",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Will_Lankshear",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Anuel_AA",
+   "added": true,
+   "note": "Music"
+  },
   {
    "name": "Bradley_Barcola",
    "added": true,
@@ -10,11 +45,6 @@
    "name": "Jordan_Archer",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Dan_Carter",
-   "added": true,
-   "note": "Media"
   },
   {
    "name": "Ally_McCoist",
@@ -532,6 +562,11 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Lee Chang-dong",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Documentary Award Winners",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -588,16 +623,6 @@
   },
   {
    "name": "Tomi Adeyemi",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Part Three",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Harry Potter",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -758,6 +783,11 @@
   },
   {
    "name": "Zendaya",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "John Malkovich",
    "added": true,
    "note": "Film"
   },
@@ -1277,11 +1307,6 @@
    "note": "Film"
   },
   {
-   "name": "Snoop Dogg",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "George Orwell",
    "added": true,
    "note": "Film"
@@ -1305,6 +1330,21 @@
    "name": "Elisabeth Moss",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Bill Nighy",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Don Toliver",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Jim Morrison",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Ranveer Singh",
@@ -1807,21 +1847,6 @@
    "note": "Film"
   },
   {
-   "name": "Bill Nighy",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Don Toliver",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Jim Morrison",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Bruno Mars",
    "added": false,
    "note": "already in the monthly list"
@@ -1833,8 +1858,13 @@
   },
   {
    "name": "Kurt Russell",
-   "added": false,
-   "note": "already in the monthly list"
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Roger Waters",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Chris Hemsworth",
