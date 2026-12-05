@@ -1,6 +1,26 @@
 {
- "at": "2026-12-05T15:02:00.791Z",
+ "at": "2026-12-05T16:04:04.320Z",
  "checked": [
+  {
+   "name": "Isack_Hadjar",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Karan_Johar",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Rachel_Maddow",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jessie_Bates",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Jamie_Maclaren",
    "added": true,
@@ -502,16 +522,6 @@
    "note": "Sport"
   },
   {
-   "name": "Sikandar_Raza",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Lhuan-dre_Pretorius",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Celine Dion",
    "added": true,
    "note": "Music"
@@ -523,6 +533,26 @@
   },
   {
    "name": "Choice Awards",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Violent Night",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Strictly Come Dancing",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Strictly Come",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Come Dancing",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -547,17 +577,22 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Violent Night",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Critics Choice Awards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Hyde Park",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Nuisance Bear",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Latin Music",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -672,21 +707,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Strictly Come Dancing",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Strictly Come",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Come Dancing",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "See Buildings Fall",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -708,11 +728,6 @@
   },
   {
    "name": "Trump Administration",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Clarkson’s Farm",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -740,11 +755,6 @@
    "name": "Sylvester Stallone",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Bronson Reed",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Amanda Seyfried",
@@ -850,6 +860,11 @@
    "name": "Alan Ritchson",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Bob Dylan",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Taylor Swift",
@@ -1002,11 +1017,6 @@
    "note": "Film"
   },
   {
-   "name": "Matthew Rhys",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Paul McCartney",
    "added": true,
    "note": "Music"
@@ -1020,6 +1030,11 @@
    "name": "Julia Roberts",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Kurt Russell",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Gemma Chan",
@@ -1108,6 +1123,11 @@
   },
   {
    "name": "Travis Kelce",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jahmyr Gibbs",
    "added": true,
    "note": "Sport"
   },
@@ -1202,11 +1222,6 @@
    "note": "Film"
   },
   {
-   "name": "Olivia Dean",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "John Turturro",
    "added": true,
    "note": "Film"
@@ -1275,11 +1290,6 @@
    "name": "Lacey Turner",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Charli XCX",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Tyler Perry",
@@ -1417,6 +1427,11 @@
    "note": "Music"
   },
   {
+   "name": "Roger Waters",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Anton Du Beke",
    "added": true,
    "note": "Media"
@@ -1430,11 +1445,6 @@
    "name": "Jennie (singer)",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Ebon Moss-Bachrach",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Dylan McDermott",
@@ -1480,11 +1490,6 @@
    "name": "Barbara Eden",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Sam Fender",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Erin Foster",
@@ -1617,11 +1622,6 @@
    "note": "Film"
   },
   {
-   "name": "Eva Marie Saint",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Brooklyn Beckham",
    "added": true,
    "note": "Media"
@@ -1702,9 +1702,9 @@
    "note": "Sport"
   },
   {
-   "name": "Abby Elliott",
+   "name": "Anuel AA",
    "added": true,
-   "note": "Film"
+   "note": "Music"
   },
   {
    "name": "Zac Brown",
@@ -1738,16 +1738,6 @@
   },
   {
    "name": "Chi McBride",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Duncan Sheik",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Grant Gustin",
    "added": true,
    "note": "Film"
   },
@@ -1847,6 +1837,26 @@
    "note": "Film"
   },
   {
+   "name": "Kate Bush",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Rio Ngumoha",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Bijan Robinson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ike Barinholtz",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Bruno Mars",
    "added": false,
    "note": "already in the monthly list"
@@ -1857,14 +1867,9 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Kurt Russell",
+   "name": "Emmitt Smith",
    "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Roger Waters",
-   "added": true,
-   "note": "Music"
+   "note": "Sport"
   },
   {
    "name": "Chris Hemsworth",
