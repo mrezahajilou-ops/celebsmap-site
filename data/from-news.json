@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T22:21:57.258Z",
+ "at": "2026-12-05T23:34:46.365Z",
  "checked": [
   {
    "name": "Marlyne_Barrett",
@@ -7,17 +7,7 @@
    "note": "Film"
   },
   {
-   "name": "Arch_Manning",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Raphinha",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Anthony_Gordon_(footballer)",
+   "name": "Billie_Jean_King",
    "added": true,
    "note": "Sport"
   },
@@ -28,6 +18,31 @@
   },
   {
    "name": "Iago_Aspas",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Roméo_Lavia",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Katie_Chan",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Anthony_Gordon_(footballer)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Arch_Manning",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Raphinha",
    "added": true,
    "note": "Sport"
   },
@@ -478,18 +493,18 @@
   },
   {
    "name": "Ava_DuVernay",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Keldon_Johnson",
-   "added": true,
-   "note": "Sport"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Julian_Champagnie",
-   "added": true,
-   "note": "Sport"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Vladyslav_Sirenko",
@@ -602,71 +617,6 @@
    "note": "Sport"
   },
   {
-   "name": "Ilya_Lyubushkin",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Kevin_Gausman",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Vladimir_Tarasenko",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Larry_Lamb",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Jacob_Elordi",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Drew_Barrymore",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Miranda_Hart",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Philippe_Clement",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Lucy_Beaumont_(comedian)",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Danny_Boyle",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Marie-Philip_Poulin",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jurickson_Profar",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Gordon_Elliott_(journalist)",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -688,6 +638,21 @@
   },
   {
    "name": "Choice Awards",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Road House",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Release Date",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Vought Rising",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -728,6 +693,11 @@
   },
   {
    "name": "Hyde Park",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Free Online",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -927,11 +897,6 @@
    "note": "Film"
   },
   {
-   "name": "Mike Love",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Michael Jackson",
    "added": true,
    "note": "Music"
@@ -1107,11 +1072,6 @@
    "note": "Film"
   },
   {
-   "name": "Claire Sweeney",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Matt Damon",
    "added": true,
    "note": "Film"
@@ -1120,11 +1080,6 @@
    "name": "Christopher Nolan",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Hans Zimmer",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Zoë Kravitz",
@@ -1203,11 +1158,6 @@
   },
   {
    "name": "Gracie Abrams",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Al Jardine",
    "added": true,
    "note": "Music"
   },
@@ -1302,6 +1252,11 @@
    "note": "Film"
   },
   {
+   "name": "Justin Bieber",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Seth Rogen",
    "added": true,
    "note": "Film"
@@ -1363,11 +1318,6 @@
   },
   {
    "name": "Amelia Dimoldenberg",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Margot Robbie",
    "added": true,
    "note": "Film"
   },
@@ -1512,11 +1462,6 @@
    "note": "Music"
   },
   {
-   "name": "Troy Aikman",
-   "added": true,
-   "note": "Media"
-  },
-  {
    "name": "Slayyyter",
    "added": true,
    "note": "Music"
@@ -1647,6 +1592,11 @@
    "note": "Film"
   },
   {
+   "name": "David Benavidez",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Tyrese Maxey",
    "added": true,
    "note": "Sport"
@@ -1688,11 +1638,6 @@
   },
   {
    "name": "Nick Robinson (American actor)",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Jai Courtney",
    "added": true,
    "note": "Film"
   },
@@ -1848,8 +1793,8 @@
   },
   {
    "name": "Ava DuVernay",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Chloe Kim",
@@ -1933,13 +1878,13 @@
   },
   {
    "name": "Phil Lord",
-   "added": false,
-   "note": "no page-view data"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Tim Cunningham",
-   "added": false,
-   "note": "no page-view data"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Kurt Russell",
@@ -1948,16 +1893,11 @@
   },
   {
    "name": "Jennifer Hudson",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "David Benavidez",
    "added": true,
-   "note": "Sport"
+   "note": "Film"
   },
   {
-   "name": "Justin Bieber",
+   "name": "Aretha Franklin",
    "added": true,
    "note": "Music"
   },
