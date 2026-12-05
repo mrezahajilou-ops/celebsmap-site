@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T01:02:20.592Z",
+ "at": "2026-12-05T02:06:23.727Z",
  "checked": [
   {
    "name": "Lewis_Hall_(footballer)",
@@ -7,7 +7,37 @@
    "note": "Sport"
   },
   {
+   "name": "Mason_Marchment",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Cameron_Diaz",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Dyson_Daniels",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Vetrimaaran",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Mark_Waugh",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Dominick_Barlow",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Kentavious_Caldwell-Pope",
    "added": true,
    "note": "Sport"
   },
@@ -20,11 +50,6 @@
    "name": "Joe_Pesci",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Dyson_Daniels",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Quentin_Coleman",
@@ -412,26 +437,6 @@
    "note": "Sport"
   },
   {
-   "name": "Josh_Downs",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Seth_Jones",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Alexis_Lafrenière",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Tutu_Atwell",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Cliff Booth",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -517,32 +522,12 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "We Could",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Phil Lord",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Chris Miller Tease",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Chris Miller",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Miller Tease",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Berlin Winner",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Class Action",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1043,8 +1028,8 @@
   },
   {
    "name": "Bruno Mars",
-   "added": true,
-   "note": "Music"
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Gemma Chan",
@@ -1112,6 +1097,11 @@
    "note": "Music"
   },
   {
+   "name": "Billy Ray Cyrus",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Lady Gaga",
    "added": true,
    "note": "Music"
@@ -1123,11 +1113,6 @@
   },
   {
    "name": "Travis Kelce",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Canelo Álvarez",
    "added": true,
    "note": "Sport"
   },
@@ -1185,11 +1170,6 @@
    "name": "Amber Glenn",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Salma Hayek",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "John Wayne",
@@ -1300,11 +1280,6 @@
    "name": "Tyler Perry",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Tiger Woods",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Stella Lefty",
@@ -1533,6 +1508,11 @@
   },
   {
    "name": "Katherine LaNasa",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jai Courtney",
    "added": true,
    "note": "Film"
   },
@@ -1797,9 +1777,19 @@
    "note": "Media"
   },
   {
+   "name": "Phil Lord",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Tim Cunningham",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Suge Knight",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Kurt Russell",
