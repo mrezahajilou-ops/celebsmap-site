@@ -1,6 +1,36 @@
 {
- "at": "2026-12-04T23:59:17.672Z",
+ "at": "2026-12-05T01:02:20.592Z",
  "checked": [
+  {
+   "name": "Lewis_Hall_(footballer)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Mark_Waugh",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Kurtis_Rourke",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Joe_Pesci",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Dyson_Daniels",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Quentin_Coleman",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Cat_Deeley",
    "added": true,
@@ -402,16 +432,6 @@
    "note": "Sport"
   },
   {
-   "name": "Elina_Svitolina",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Kourtney_Kardashian",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Cliff Booth",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -452,6 +472,11 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Violent Night",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "La Bola Negra",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -472,11 +497,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Violent Night",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Backstreet Boys",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -493,6 +513,41 @@
   },
   {
    "name": "Base Plan",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "We Could",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Phil Lord",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Chris Miller Tease",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Chris Miller",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Miller Tease",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Berlin Winner",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Superior Value",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -667,11 +722,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Bob’s Burgers",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "American Idol",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -693,11 +743,6 @@
   },
   {
    "name": "Geoff Macnaughton",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Image Awards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1117,11 +1162,6 @@
    "note": "Film"
   },
   {
-   "name": "Monica Barbaro",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Kendall Jenner",
    "added": true,
    "note": "Film"
@@ -1188,6 +1228,11 @@
   },
   {
    "name": "John Turturro",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Chadwick Boseman",
    "added": true,
    "note": "Film"
   },
@@ -1372,11 +1417,6 @@
    "note": "Music"
   },
   {
-   "name": "Chris Columbus (filmmaker)",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Jennie (singer)",
    "added": true,
    "note": "Music"
@@ -1405,6 +1445,21 @@
    "name": "Noel Gallagher",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "PinkPantheress",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Tinashe",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Siena Agudong",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Kane Parsons",
@@ -1553,11 +1608,6 @@
   },
   {
    "name": "Kelly Osbourne",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Ike Barinholtz",
    "added": true,
    "note": "Film"
   },
@@ -1748,21 +1798,6 @@
   },
   {
    "name": "Tim Cunningham",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "PinkPantheress",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Tinashe",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Siena Agudong",
    "added": true,
    "note": "Film"
   },

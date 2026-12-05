@@ -1,9 +1,9 @@
 {
- "at": "2026-12-05T00:49:56.118Z",
+ "at": "2026-12-05T01:13:42.375Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 2
+   "found": 1
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
@@ -26,17 +26,17 @@
    "found": 1
   }
  ],
- "fromTrustedOutlets": 19,
- "fromPersonSearches": 68,
- "keptOnRadar": 39,
+ "fromTrustedOutlets": 18,
+ "fromPersonSearches": 67,
+ "keptOnRadar": 38,
  "sample": [
   "The Guardian | Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
-  "Just Jared | Is Brandon Perea Playing Beast In ‘X-Men’? Actor Addresses Casting Rumors in Direct Statement",
   "Radio Times | The best concerts and tours coming to the UK in 2026 and 2027 – and how to get tickets",
   "Yahoo | Popular singer, husband reportedly split after 20 years: ‘They are done’",
   "Yahoo | Kendall Jenner Shuts Down Lewis Hamilton Dating Rumors After Kim Kardashian Reveals North West's Awkward Question",
   "Page Six | Kendall Jenner finally addresses Lewis Hamilton dating rumors after grilling from Kim Kardashian",
   "Yahoo | Kim Kardashian puts Kendall Jenner on the spot over Lewis Hamilton dating rumors in a preview of ‘The Kardashians’ finale",
-  "E! News | Did Kendall Jenner Date Lewis Hamilton Before Kim Kardashian? The Truth"
+  "E! News | Did Kendall Jenner Date Lewis Hamilton Before Kim Kardashian? The Truth",
+  "Yahoo News Canada | Kim Kardashian Confronted Kendall Jenner Over Those Lewis Hamilton Dating Rumors"
  ]
 }
