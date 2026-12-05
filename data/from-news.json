@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T11:52:57.210Z",
+ "at": "2026-12-05T12:59:19.751Z",
  "checked": [
   {
    "name": "Jaafar_Jackson",
@@ -7,14 +7,24 @@
    "note": "Music"
   },
   {
-   "name": "Mary_Berry",
-   "added": true,
-   "note": "Media"
-  },
-  {
-   "name": "Dan_Burn",
+   "name": "Moisés_Caicedo",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Rhian_Brewster",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Marco_Palestra",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Dan_Carter",
+   "added": true,
+   "note": "Media"
   },
   {
    "name": "Kent_Hughes_(ice_hockey)",
@@ -22,7 +32,12 @@
    "note": "Sport"
   },
   {
-   "name": "Dan_Carter",
+   "name": "Dan_Burn",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Mary_Berry",
    "added": true,
    "note": "Media"
   },
@@ -435,11 +450,6 @@
    "name": "Stacey_Solomon",
    "added": true,
    "note": "Media"
-  },
-  {
-   "name": "Ethan_Chislett",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Celine Dion",
@@ -1102,6 +1112,11 @@
    "note": "Film"
   },
   {
+   "name": "Mick Jagger",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Alec Baldwin",
    "added": true,
    "note": "Film"
@@ -1258,18 +1273,18 @@
   },
   {
    "name": "Bill Nighy",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Don Toliver",
-   "added": true,
-   "note": "Music"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Jim Morrison",
-   "added": true,
-   "note": "Music"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Ranveer Singh",
@@ -1325,6 +1340,11 @@
    "name": "Klay Thompson",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Keith Richards",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Jimmy Kimmel",
@@ -1767,11 +1787,6 @@
    "note": "Film"
   },
   {
-   "name": "Keith Richards",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Bruno Mars",
    "added": false,
    "note": "already in the monthly list"
@@ -1785,11 +1800,6 @@
    "name": "Kurt Russell",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Mick Jagger",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Chris Hemsworth",
