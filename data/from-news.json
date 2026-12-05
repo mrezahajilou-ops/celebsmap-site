@@ -1,6 +1,36 @@
 {
- "at": "2026-12-05T04:14:09.017Z",
+ "at": "2026-12-05T05:25:09.511Z",
  "checked": [
+  {
+   "name": "Kyrie_Irving",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Daniel_Gafford",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Beckett_Sennecke",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Cameron_Diaz",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Ava_DuVernay",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Keldon_Johnson",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Lewis_Hall_(footballer)",
    "added": true,
@@ -85,11 +115,6 @@
    "name": "Mason_Marchment",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Cameron_Diaz",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Vetrimaaran",
@@ -392,26 +417,6 @@
    "note": "Sport"
   },
   {
-   "name": "Toumani_Camara",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Evan_Bouchard",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Aldo_de_Nigris",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jusuf_Nurkić",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Cliff Booth",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -432,12 +437,12 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Harry Potter",
+   "name": "Critics Choice Awards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Critics Choice Awards",
+   "name": "Harry Potter",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -487,16 +492,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Film Festival",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Base Plan",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Class Action",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -532,17 +527,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "You Can",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Tomi Adeyemi",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Is Here",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -652,16 +637,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Drag Race",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Publicists Awards",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Widow’s Bay",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -673,31 +648,6 @@
   },
   {
    "name": "Barr Documentary",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "American Idol",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "To Air",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Critical Role",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Acquires Methodical",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Geoff Macnaughton",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1372,6 +1322,11 @@
    "note": "Music"
   },
   {
+   "name": "Anton Du Beke",
+   "added": true,
+   "note": "Media"
+  },
+  {
    "name": "Bad Bunny",
    "added": true,
    "note": "Music"
@@ -1470,6 +1425,11 @@
    "name": "Tyrese Maxey",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "David Krumholtz",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Peter Farrelly",
