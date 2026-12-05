@@ -1,15 +1,40 @@
 {
- "at": "2026-12-05T09:46:36.821Z",
+ "at": "2026-12-05T10:49:12.260Z",
  "checked": [
+  {
+   "name": "Mary_Berry",
+   "added": true,
+   "note": "Media"
+  },
   {
    "name": "Stian_Solberg",
    "added": true,
    "note": "Sport"
   },
   {
+   "name": "Matt_Berry",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jaafar_Jackson",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Dan_Carter",
    "added": true,
    "note": "Media"
+  },
+  {
+   "name": "Eric_Cantona",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Robbie_Keane",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Sophie_Devine",
@@ -412,9 +437,9 @@
    "note": "Sport"
   },
   {
-   "name": "Simphiwe_Selepe",
+   "name": "Celine Dion",
    "added": true,
-   "note": "Sport"
+   "note": "Music"
   },
   {
    "name": "Critics Choice",
@@ -423,16 +448,6 @@
   },
   {
    "name": "Choice Awards",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Celine Dion",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Critics Choice Awards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -462,17 +477,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "La Bola Negra",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "La Bola",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Bola Negra",
+   "name": "Critics Choice Awards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -528,6 +533,21 @@
   },
   {
    "name": "Director Explain",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "La Bola Negra",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "La Bola",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Bola Negra",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -638,11 +658,6 @@
   },
   {
    "name": "Clarkson’s Farm",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Tax Credit",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1632,6 +1647,11 @@
    "note": "Film"
   },
   {
+   "name": "Ava DuVernay",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Burna Boy",
    "added": true,
    "note": "Music"
@@ -1747,6 +1767,11 @@
    "note": "Film"
   },
   {
+   "name": "Milo Ventimiglia",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Bruno Mars",
    "added": false,
    "note": "already in the monthly list"
@@ -1785,6 +1810,11 @@
    "name": "Cynthia Erivo",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "Ranveer Singh",
+   "added": true,
+   "note": "Film"
   }
  ]
 }
