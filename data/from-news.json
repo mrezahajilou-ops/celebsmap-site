@@ -1,16 +1,6 @@
 {
- "at": "2026-12-05T08:43:31.973Z",
+ "at": "2026-12-05T09:46:36.821Z",
  "checked": [
-  {
-   "name": "Ashleigh_Gardner",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Pat_Cummins",
-   "added": true,
-   "note": "Sport"
-  },
   {
    "name": "Stian_Solberg",
    "added": true,
@@ -20,6 +10,21 @@
    "name": "Dan_Carter",
    "added": true,
    "note": "Media"
+  },
+  {
+   "name": "Sophie_Devine",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ashleigh_Gardner",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Pat_Cummins",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Jordan_Henderson",
@@ -412,11 +417,6 @@
    "note": "Sport"
   },
   {
-   "name": "Jitesh_Sharma",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Critics Choice",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -435,6 +435,11 @@
    "name": "Critics Choice Awards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Huw Edwards",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Trump Names",
@@ -532,11 +537,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Toy Story",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Tomi Adeyemi",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -548,11 +548,6 @@
   },
   {
    "name": "Harry Potter",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Burke Magnus",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -637,11 +632,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Huw Edwards",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
    "name": "Trump Administration",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -680,6 +670,11 @@
    "name": "Sylvester Stallone",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Bronson Reed",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Amanda Seyfried",
@@ -778,11 +773,6 @@
   },
   {
    "name": "Alan Ritchson",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Jennifer Lopez",
    "added": true,
    "note": "Film"
   },
@@ -1267,6 +1257,11 @@
    "note": "Music"
   },
   {
+   "name": "Jim Morrison",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Chris Brown",
    "added": true,
    "note": "Music"
@@ -1587,9 +1582,9 @@
    "note": "Media"
   },
   {
-   "name": "Kellie Pickler",
+   "name": "Endrick",
    "added": true,
-   "note": "Music"
+   "note": "Sport"
   },
   {
    "name": "Ronny Chieng",
