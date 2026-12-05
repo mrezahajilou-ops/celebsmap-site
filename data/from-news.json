@@ -1,13 +1,23 @@
 {
- "at": "2026-12-05T18:06:54.829Z",
+ "at": "2026-12-05T19:07:17.920Z",
  "checked": [
   {
-   "name": "Mario_Cristobal",
+   "name": "Brad_Marchand",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "Tommy_Lee_Jones",
+   "name": "James_Hagens",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Caleb_Holt",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Joe_Pesci",
    "added": true,
    "note": "Film"
   },
@@ -18,6 +28,31 @@
   },
   {
    "name": "Nayanthara",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Ella_Toone",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Maya_Le_Tissier",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Bryce_James",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Mario_Cristobal",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Tommy_Lee_Jones",
    "added": true,
    "note": "Film"
   },
@@ -377,11 +412,6 @@
    "note": "Sport"
   },
   {
-   "name": "Joe_Pesci",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Quentin_Coleman",
    "added": true,
    "note": "Sport"
@@ -537,21 +567,6 @@
    "note": "Film"
   },
   {
-   "name": "Kedon_Slovis",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Zak_Chelli",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Chimere_Dike",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Violent Night",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -587,6 +602,11 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Contenders International",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Huw Edwards",
    "added": false,
    "note": "already in the monthly list"
@@ -613,6 +633,16 @@
   },
   {
    "name": "Hyde Park",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Saturday Sessions",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Moral Victory",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1207,6 +1237,11 @@
    "note": "Film"
   },
   {
+   "name": "Curry Barker",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Sabrina Carpenter",
    "added": true,
    "note": "Film"
@@ -1332,6 +1367,21 @@
    "note": "Music"
   },
   {
+   "name": "Emma Corrin",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Travis Knight",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Paris Jackson",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Lacey Turner",
    "added": true,
    "note": "Film"
@@ -1340,11 +1390,6 @@
    "name": "Tyler Perry",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Stella Lefty",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Vin Diesel",
@@ -1542,19 +1587,9 @@
    "note": "Film"
   },
   {
-   "name": "Barbara Eden",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Erin Foster",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Luther Vandross",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Damon Albarn",
@@ -1737,11 +1772,6 @@
    "note": "Music"
   },
   {
-   "name": "Richard Jenkins",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Sharna Burgess",
    "added": true,
    "note": "Media"
@@ -1897,29 +1927,9 @@
    "note": "Film"
   },
   {
-   "name": "Emma Corrin",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Travis Knight",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Paris Jackson",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Kurt Russell",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Curry Barker",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Bruno Mars",
