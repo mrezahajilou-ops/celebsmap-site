@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T06:36:48.924Z",
+ "at": "2026-12-05T07:40:15.818Z",
  "checked": [
   {
    "name": "Stian_Solberg",
@@ -7,14 +7,19 @@
    "note": "Sport"
   },
   {
-   "name": "Harvey_Elliott",
+   "name": "Dan_Carter",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Jordan_Henderson",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "Dan_Carter",
+   "name": "Harvey_Elliott",
    "added": true,
-   "note": "Media"
+   "note": "Sport"
   },
   {
    "name": "Martha_Stewart",
@@ -412,11 +417,6 @@
    "note": "Film"
   },
   {
-   "name": "Satyanarayana_Raju_(cricketer)",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Cliff Booth",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -438,11 +438,6 @@
   },
   {
    "name": "Critics Choice Awards",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Play Rocky",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -487,17 +482,12 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Backstreet Boys",
+   "name": "Play Rocky",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Hyde Park",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Roseanne Barr",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -618,6 +608,11 @@
   },
   {
    "name": "Guest Performer",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Backstreet Boys",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -888,6 +883,11 @@
   },
   {
    "name": "Elizabeth Debicki",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Judi Dench",
    "added": true,
    "note": "Film"
   },
@@ -1237,11 +1237,6 @@
    "note": "Film"
   },
   {
-   "name": "Chiwetel Ejiofor",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Kacey Musgraves",
    "added": true,
    "note": "Music"
@@ -1377,11 +1372,6 @@
    "note": "Film"
   },
   {
-   "name": "Joel Edgerton",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Morgan Wallen",
    "added": true,
    "note": "Music"
@@ -1465,11 +1455,6 @@
    "name": "Peter Farrelly",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "David Byrne",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Shawn Levy",
@@ -1780,6 +1765,11 @@
    "name": "Bruno Mars",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "Brooklyn Beckham",
+   "added": true,
+   "note": "Media"
   },
   {
    "name": "Kurt Russell",
