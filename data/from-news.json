@@ -1,8 +1,28 @@
 {
- "at": "2026-12-05T10:49:12.260Z",
+ "at": "2026-12-05T11:52:57.210Z",
  "checked": [
   {
+   "name": "Jaafar_Jackson",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Mary_Berry",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Dan_Burn",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Kent_Hughes_(ice_hockey)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Dan_Carter",
    "added": true,
    "note": "Media"
   },
@@ -17,14 +37,9 @@
    "note": "Film"
   },
   {
-   "name": "Jaafar_Jackson",
+   "name": "Patrick_Kielty",
    "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Dan_Carter",
-   "added": true,
-   "note": "Media"
+   "note": "Film"
   },
   {
    "name": "Eric_Cantona",
@@ -427,16 +442,6 @@
    "note": "Sport"
   },
   {
-   "name": "Raul_Neto",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jesper_Wallstedt",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Celine Dion",
    "added": true,
    "note": "Music"
@@ -518,21 +523,6 @@
   },
   {
    "name": "Superior Value",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Casting Director Explain",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Casting Director",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Director Explain",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -992,6 +982,11 @@
    "note": "Film"
   },
   {
+   "name": "Milo Ventimiglia",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Britney Spears",
    "added": true,
    "note": "Music"
@@ -1275,6 +1270,11 @@
    "name": "Jim Morrison",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Ranveer Singh",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Chris Brown",
@@ -1767,9 +1767,9 @@
    "note": "Film"
   },
   {
-   "name": "Milo Ventimiglia",
+   "name": "Keith Richards",
    "added": true,
-   "note": "Film"
+   "note": "Music"
   },
   {
    "name": "Bruno Mars",
@@ -1777,9 +1777,19 @@
    "note": "already in the monthly list"
   },
   {
+   "name": "Kylie Jenner",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
    "name": "Kurt Russell",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "Mick Jagger",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Chris Hemsworth",
@@ -1810,11 +1820,6 @@
    "name": "Cynthia Erivo",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Ranveer Singh",
-   "added": true,
-   "note": "Film"
   }
  ]
 }
