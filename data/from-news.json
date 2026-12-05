@@ -1,13 +1,48 @@
 {
- "at": "2026-12-05T19:07:17.920Z",
+ "at": "2026-12-05T20:08:32.781Z",
  "checked": [
   {
-   "name": "Brad_Marchand",
+   "name": "Matt_Guerrieri",
    "added": true,
    "note": "Sport"
   },
   {
    "name": "James_Hagens",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Nikita_Tszyu",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Pio_Esposito",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Shirley_Ballas",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Matthew_Tkachuk",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Akira_Schmid",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Russell_Martin_(footballer)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Brad_Marchand",
    "added": true,
    "note": "Sport"
   },
@@ -552,19 +587,9 @@
    "note": "Sport"
   },
   {
-   "name": "Keith_Skues",
-   "added": true,
-   "note": "Media"
-  },
-  {
-   "name": "Ryan_Rozicki",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Rhod_Gilbert",
-   "added": true,
-   "note": "Film"
+   "name": "Contenders International",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Violent Night",
@@ -602,7 +627,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Contenders International",
+   "name": "Saturday Sessions",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -637,9 +662,9 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Saturday Sessions",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "name": "Dani Dyer",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Moral Victory",
@@ -658,11 +683,6 @@
   },
   {
    "name": "Latin Music",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Lee Chang-dong",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -862,6 +882,11 @@
    "note": "Film"
   },
   {
+   "name": "Ariana Grande",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Brad Pitt",
    "added": true,
    "note": "Film"
@@ -967,11 +992,6 @@
    "note": "Music"
   },
   {
-   "name": "Bill Murray",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Zara Larsson",
    "added": true,
    "note": "Music"
@@ -1025,11 +1045,6 @@
    "name": "Claire Sweeney",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Michael Jordan",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Matt Damon",
@@ -1252,11 +1267,6 @@
    "note": "Music"
   },
   {
-   "name": "Chevy Chase",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Kendall Jenner",
    "added": true,
    "note": "Film"
@@ -1422,11 +1432,6 @@
    "note": "Film"
   },
   {
-   "name": "Luke Evans",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Elisabeth Moss",
    "added": true,
    "note": "Film"
@@ -1587,11 +1592,6 @@
    "note": "Film"
   },
   {
-   "name": "Erin Foster",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Damon Albarn",
    "added": true,
    "note": "Music"
@@ -1618,11 +1618,6 @@
   },
   {
    "name": "Mindy Kaling",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Peter Farrelly",
    "added": true,
    "note": "Film"
   },
@@ -1797,11 +1792,6 @@
    "note": "Film"
   },
   {
-   "name": "Mark Pope",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Anuel AA",
    "added": true,
    "note": "Music"
@@ -1930,6 +1920,21 @@
    "name": "Kurt Russell",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "Ruth Madeley",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Brooks Nader",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Carlos Alcaraz",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Bruno Mars",
