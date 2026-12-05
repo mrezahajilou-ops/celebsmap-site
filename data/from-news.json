@@ -1,8 +1,48 @@
 {
- "at": "2026-12-05T02:06:23.727Z",
+ "at": "2026-12-05T03:11:01.567Z",
  "checked": [
   {
+   "name": "Dyson_Daniels",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Tyrese_Maxey",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Dominick_Barlow",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Lewis_Hall_(footballer)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jalen_Johnson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jalen_Brown",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Vladyslav_Sirenko",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Adem_Bona",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Corey_Kispert",
    "added": true,
    "note": "Sport"
   },
@@ -17,22 +57,12 @@
    "note": "Film"
   },
   {
-   "name": "Dyson_Daniels",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Vetrimaaran",
    "added": true,
    "note": "Film"
   },
   {
    "name": "Mark_Waugh",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Dominick_Barlow",
    "added": true,
    "note": "Sport"
   },
@@ -397,46 +427,6 @@
    "note": "Sport"
   },
   {
-   "name": "Max_Klare",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Cole_Hutson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Andrew_Wiggins",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Pelle_Larsson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Mika_Zibanejad",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Konata_Mumpfield",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Hannah_Hidalgo",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "AJ_Dybantsa",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Cliff Booth",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -518,11 +508,6 @@
   },
   {
    "name": "Base Plan",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Berlin Winner",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1027,11 +1012,6 @@
    "note": "Film"
   },
   {
-   "name": "Bruno Mars",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
    "name": "Gemma Chan",
    "added": true,
    "note": "Film"
@@ -1312,6 +1292,11 @@
    "note": "Music"
   },
   {
+   "name": "George Orwell",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Kit Harington",
    "added": true,
    "note": "Film"
@@ -1387,6 +1372,11 @@
    "note": "Film"
   },
   {
+   "name": "Suge Knight",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Bad Bunny",
    "added": true,
    "note": "Music"
@@ -1410,6 +1400,11 @@
    "name": "Joel Edgerton",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Morgan Wallen",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Brian Austin Green",
@@ -1492,6 +1487,11 @@
    "note": "Music"
   },
   {
+   "name": "Usher (musician)",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "David E. Kelley",
    "added": true,
    "note": "Film"
@@ -1565,11 +1565,6 @@
    "name": "Billie Holiday",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Luca Guadagnino",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Kenneth Walker III",
@@ -1787,9 +1782,9 @@
    "note": "Film"
   },
   {
-   "name": "Suge Knight",
-   "added": true,
-   "note": "Music"
+   "name": "Bruno Mars",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Kurt Russell",
@@ -1825,6 +1820,11 @@
    "name": "Cynthia Erivo",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "Chris Brown",
+   "added": true,
+   "note": "Music"
   }
  ]
 }
