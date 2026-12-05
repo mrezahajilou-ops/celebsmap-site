@@ -1,10 +1,40 @@
 {
- "at": "2026-12-05T03:11:01.567Z",
+ "at": "2026-12-05T04:14:09.017Z",
  "checked": [
   {
-   "name": "Dyson_Daniels",
+   "name": "Lewis_Hall_(footballer)",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Julian_Champagnie",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Vladyslav_Sirenko",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Tobias_Harris",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Dylan_Riley_Snyder",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Max_Christie",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Victor_Wembanyama",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Tyrese_Maxey",
@@ -12,12 +42,22 @@
    "note": "Sport"
   },
   {
-   "name": "Dominick_Barlow",
+   "name": "Santi_Aldama",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "Lewis_Hall_(footballer)",
+   "name": "Jimmy_Snuggerud",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Dyson_Daniels",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Dominick_Barlow",
    "added": true,
    "note": "Sport"
   },
@@ -28,11 +68,6 @@
   },
   {
    "name": "Jalen_Brown",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Vladyslav_Sirenko",
    "added": true,
    "note": "Sport"
   },
@@ -150,11 +185,6 @@
    "name": "Marie-Philip_Poulin",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Victor_Wembanyama",
-   "added": false,
-   "note": "already in the monthly list"
   },
   {
    "name": "Jurickson_Profar",
@@ -378,51 +408,6 @@
   },
   {
    "name": "Jusuf_Nurkić",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Kyren_Williams",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Dallas_Roberts",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Davion_Mitchell",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Giannis_Antetokounmpo",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Santiago_Sandoval_(footballer)",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Kyshawn_George",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Tre_Johnson_(basketball)",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Matt_Nagy",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Víctor_Robles",
    "added": true,
    "note": "Sport"
   },
@@ -1327,12 +1312,22 @@
    "note": "Music"
   },
   {
+   "name": "Chris Brown",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Troy Aikman",
    "added": true,
    "note": "Media"
   },
   {
    "name": "Slayyyter",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Cliff Richard",
    "added": true,
    "note": "Music"
   },
@@ -1437,6 +1432,11 @@
    "note": "Film"
   },
   {
+   "name": "Barbara Eden",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Sam Fender",
    "added": true,
    "note": "Music"
@@ -1457,9 +1457,19 @@
    "note": "Music"
   },
   {
+   "name": "Ron Perlman",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Naomi Scott",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Tyrese Maxey",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Peter Farrelly",
@@ -1820,11 +1830,6 @@
    "name": "Cynthia Erivo",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Chris Brown",
-   "added": true,
-   "note": "Music"
   }
  ]
 }
