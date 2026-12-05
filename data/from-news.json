@@ -1,13 +1,53 @@
 {
- "at": "2026-12-05T20:08:32.781Z",
+ "at": "2026-12-05T21:08:51.032Z",
  "checked": [
   {
-   "name": "Matt_Guerrieri",
+   "name": "Marlyne_Barrett",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jesse_Bisiwu",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "James_Hagens",
+   "name": "David_Reinbacher",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jenna_Coleman",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Nick_Suzuki",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Morgan_Geekie",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Enzo_Fernández",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Marcos_Alonso_(footballer,_born_1990)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jadarian_Price",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Nate_Frazier",
    "added": true,
    "note": "Sport"
   },
@@ -17,14 +57,44 @@
    "note": "Sport"
   },
   {
-   "name": "Pio_Esposito",
+   "name": "Lane_Hutson",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Christine_Quinn_(actor)",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Zooey_Deschanel",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Shirley_Ballas",
    "added": true,
    "note": "Media"
+  },
+  {
+   "name": "Pio_Esposito",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Sooraj_Barjatya",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Matt_Guerrieri",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "James_Hagens",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Matthew_Tkachuk",
@@ -572,21 +642,6 @@
    "note": "Sport"
   },
   {
-   "name": "Martin_Brundle",
-   "added": true,
-   "note": "Media"
-  },
-  {
-   "name": "Sanvikaa",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Patrick_Bamford",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -612,17 +667,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Strictly Come Dancing",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Strictly Come",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Come Dancing",
+   "name": "Game Online",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -662,17 +707,32 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Dani Dyer",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Moral Victory",
+   "name": "We Are",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Game Online",
+   "name": "Marlyne Barrett",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Chicago Med",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Championship Game Online",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Championship Game",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Moral Victory",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -812,17 +872,17 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Trump Administration",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Russell Brand",
    "added": true,
    "note": "Film"
   },
   {
    "name": "Robert Pattinson",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Mckenna Grace",
    "added": true,
    "note": "Film"
   },
@@ -912,11 +972,6 @@
    "note": "Film"
   },
   {
-   "name": "Fernando Mendoza",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Dakota Johnson",
    "added": true,
    "note": "Film"
@@ -988,11 +1043,6 @@
   },
   {
    "name": "Mariah Carey",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Zara Larsson",
    "added": true,
    "note": "Music"
   },
@@ -1162,6 +1212,11 @@
    "note": "Film"
   },
   {
+   "name": "Carlos Alcaraz",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Milo Ventimiglia",
    "added": true,
    "note": "Film"
@@ -1180,11 +1235,6 @@
    "name": "Adéla",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "David Fincher",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Michael Caine",
@@ -1397,7 +1447,7 @@
    "note": "Film"
   },
   {
-   "name": "Tyler Perry",
+   "name": "Dani Dyer",
    "added": true,
    "note": "Film"
   },
@@ -1547,11 +1597,6 @@
    "note": "Music"
   },
   {
-   "name": "Dylan McDermott",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Morgan Wallen",
    "added": true,
    "note": "Music"
@@ -1572,17 +1617,7 @@
    "note": "Music"
   },
   {
-   "name": "PinkPantheress",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Tinashe",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Siena Agudong",
    "added": true,
    "note": "Film"
   },
@@ -1647,11 +1682,6 @@
    "note": "Film"
   },
   {
-   "name": "Mika Abdalla",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Nick Robinson (American actor)",
    "added": true,
    "note": "Film"
@@ -1697,6 +1727,11 @@
    "note": "Film"
   },
   {
+   "name": "Ruth Madeley",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Mark Rober",
    "added": true,
    "note": "Media"
@@ -1715,6 +1750,11 @@
    "name": "Billie Holiday",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Brooks Nader",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Kenneth Walker III",
@@ -1842,11 +1882,6 @@
    "note": "Film"
   },
   {
-   "name": "Alex Newell",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Oscar (footballer, born 1991)",
    "added": true,
    "note": "Sport"
@@ -1902,11 +1937,6 @@
    "note": "Sport"
   },
   {
-   "name": "Diane Rehm",
-   "added": true,
-   "note": "Media"
-  },
-  {
    "name": "Phil Lord",
    "added": true,
    "note": "Film"
@@ -1922,17 +1952,7 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Ruth Madeley",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Brooks Nader",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Carlos Alcaraz",
+   "name": "Xabi Alonso",
    "added": true,
    "note": "Sport"
   },
