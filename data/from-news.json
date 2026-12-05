@@ -1,10 +1,90 @@
 {
- "at": "2026-12-05T21:08:51.032Z",
+ "at": "2026-12-05T22:21:57.258Z",
  "checked": [
   {
    "name": "Marlyne_Barrett",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Arch_Manning",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Raphinha",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Anthony_Gordon_(footballer)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Alexander_Ovechkin",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Iago_Aspas",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Bob_Odenkirk",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Fraser_Minten",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Mark_Richt",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ilaix_Moriba",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Peyton_Manning",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Conah_Walker",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Bill_Self",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Nikita_Tszyu",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Carson_Beck",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Colin_Simmons",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Marcos_Alonso_(footballer,_born_1990)",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Jesse_Bisiwu",
@@ -37,22 +117,12 @@
    "note": "Sport"
   },
   {
-   "name": "Marcos_Alonso_(footballer,_born_1990)",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Jadarian_Price",
    "added": true,
    "note": "Sport"
   },
   {
    "name": "Nate_Frazier",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Nikita_Tszyu",
    "added": true,
    "note": "Sport"
   },
@@ -597,51 +667,6 @@
    "note": "Film"
   },
   {
-   "name": "Josh_Hart",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Noah_Codjo-Evora",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Adamari_López",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Richard_Osman",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Jerrod_Johnson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Sydie_Peck",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Ian_Evatt",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Aaron_McKenna",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Nick_Saban",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -707,17 +732,22 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "We Are",
+   "name": "His Career",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Marlyne Barrett",
-   "added": true,
-   "note": "Film"
+   "name": "Ventana Sur",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Chicago Med",
+   "name": "Debut Feature",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "We Are",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -758,16 +788,6 @@
   },
   {
    "name": "Award Winners",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Fox Under",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Pink Moon",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -997,11 +1017,6 @@
    "note": "Film"
   },
   {
-   "name": "Alan Ritchson",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Bob Dylan",
    "added": true,
    "note": "Music"
@@ -1157,11 +1172,6 @@
    "note": "Film"
   },
   {
-   "name": "Channing Tatum",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Harrison Ford",
    "added": true,
    "note": "Film"
@@ -1178,11 +1188,6 @@
   },
   {
    "name": "Cynthia Erivo",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Gemma Chan",
    "added": true,
    "note": "Film"
   },
@@ -1452,11 +1457,6 @@
    "note": "Film"
   },
   {
-   "name": "Vin Diesel",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Kacey Musgraves",
    "added": true,
    "note": "Music"
@@ -1602,6 +1602,11 @@
    "note": "Music"
   },
   {
+   "name": "Xabi Alonso",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Brian Austin Green",
    "added": true,
    "note": "Film"
@@ -1683,11 +1688,6 @@
   },
   {
    "name": "Nick Robinson (American actor)",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Katherine LaNasa",
    "added": true,
    "note": "Film"
   },
@@ -1812,11 +1812,6 @@
    "note": "Media"
   },
   {
-   "name": "Endrick",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Ronny Chieng",
    "added": true,
    "note": "Film"
@@ -1857,11 +1852,6 @@
    "note": "Film"
   },
   {
-   "name": "Chi McBride",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Chloe Kim",
    "added": true,
    "note": "Sport"
@@ -1897,14 +1887,14 @@
    "note": "Film"
   },
   {
+   "name": "Jadarian Price",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Andrew Watt",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Hannah Hidalgo",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Afrika Bambaataa",
@@ -1913,6 +1903,11 @@
   },
   {
    "name": "Rhea Norwood",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Marlyne Barrett",
    "added": true,
    "note": "Film"
   },
@@ -1938,13 +1933,13 @@
   },
   {
    "name": "Phil Lord",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Tim Cunningham",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Kurt Russell",
@@ -1952,9 +1947,19 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Xabi Alonso",
+   "name": "Jennifer Hudson",
+   "added": false,
+   "note": "no page-view data"
+  },
+  {
+   "name": "David Benavidez",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Justin Bieber",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Bruno Mars",
