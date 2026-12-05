@@ -1,6 +1,16 @@
 {
- "at": "2026-12-05T07:40:15.818Z",
+ "at": "2026-12-05T08:43:31.973Z",
  "checked": [
+  {
+   "name": "Ashleigh_Gardner",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Pat_Cummins",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Stian_Solberg",
    "added": true,
@@ -407,21 +417,6 @@
    "note": "Sport"
   },
   {
-   "name": "Hilary_Duff",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Alexis_Bledel",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Cliff Booth",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Critics Choice",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -473,16 +468,6 @@
   },
   {
    "name": "Bola Negra",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Part Three",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Play Rocky",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -557,6 +542,11 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Part Three",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Harry Potter",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -598,11 +588,6 @@
   },
   {
    "name": "Gets Deep",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "News Roundup",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -668,11 +653,6 @@
   },
   {
    "name": "Tax Credit",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Widow’s Bay",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1452,6 +1432,11 @@
    "note": "Film"
   },
   {
+   "name": "Mindy Kaling",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Peter Farrelly",
    "added": true,
    "note": "Film"
@@ -1545,6 +1530,11 @@
    "name": "Eva Marie Saint",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Brooklyn Beckham",
+   "added": true,
+   "note": "Media"
   },
   {
    "name": "Billie Holiday",
@@ -1765,11 +1755,6 @@
    "name": "Bruno Mars",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Brooklyn Beckham",
-   "added": true,
-   "note": "Media"
   },
   {
    "name": "Kurt Russell",
