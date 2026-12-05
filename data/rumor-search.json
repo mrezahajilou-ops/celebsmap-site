@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T02:18:27.327Z",
+ "at": "2026-12-05T02:32:11.247Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -23,20 +23,20 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 2
+   "found": 1
   }
  ],
- "fromTrustedOutlets": 19,
+ "fromTrustedOutlets": 18,
  "fromPersonSearches": 67,
- "keptOnRadar": 38,
+ "keptOnRadar": 39,
  "sample": [
   "Forbes | Palantir To Lead $1 Billion Round For Mykhailo Fedorov’s New Defense Startup",
   "The Guardian | Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
   "Radio Times | The best concerts and tours coming to the UK in 2026 and 2027 – and how to get tickets",
+  "Complex | Kendall Jenner Denies Lewis Hamilton Romance Rumors on 'The Kardashians’",
   "Yahoo | Kendall Jenner Shuts Down Lewis Hamilton Dating Rumors After Kim Kardashian Reveals North West's Awkward Question",
   "Page Six | Kendall Jenner finally addresses Lewis Hamilton dating rumors after grilling from Kim Kardashian",
   "Yahoo | Kim Kardashian puts Kendall Jenner on the spot over Lewis Hamilton dating rumors in a preview of ‘The Kardashians’ finale",
-  "E! News | Did Kendall Jenner Date Lewis Hamilton Before Kim Kardashian? The Truth",
-  "Yahoo News Canada | Kim Kardashian Confronted Kendall Jenner Over Those Lewis Hamilton Dating Rumors"
+  "E! News | Did Kendall Jenner Date Lewis Hamilton Before Kim Kardashian? The Truth"
  ]
 }
