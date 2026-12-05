@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T06:11:58.721Z",
+ "at": "2026-12-05T06:24:46.687Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -23,12 +23,12 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 3
+   "found": 2
   }
  ],
- "fromTrustedOutlets": 23,
+ "fromTrustedOutlets": 22,
  "fromPersonSearches": 69,
- "keptOnRadar": 40,
+ "keptOnRadar": 39,
  "sample": [
   "Forbes | Palantir To Lead $1 Billion Round For Mykhailo Fedorov’s New Defense Startup",
   "The Guardian | Vinted ‘in talks to double valuation to €16bn’ as secondhand sales boom",
