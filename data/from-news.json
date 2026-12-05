@@ -1,6 +1,36 @@
 {
- "at": "2026-12-05T05:25:09.511Z",
+ "at": "2026-12-05T06:36:48.924Z",
  "checked": [
+  {
+   "name": "Stian_Solberg",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Harvey_Elliott",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Dan_Carter",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Martha_Stewart",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Beckett_Sennecke",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Lewis_Hall_(footballer)",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Kyrie_Irving",
    "added": true,
@@ -8,11 +38,6 @@
   },
   {
    "name": "Daniel_Gafford",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Beckett_Sennecke",
    "added": true,
    "note": "Sport"
   },
@@ -28,11 +53,6 @@
   },
   {
    "name": "Keldon_Johnson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Lewis_Hall_(footballer)",
    "added": true,
    "note": "Sport"
   },
@@ -397,34 +417,9 @@
    "note": "Sport"
   },
   {
-   "name": "Cam_Thomas",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Nick_Mallett",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Darryn_Peterson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Chris_Jones_(defensive_tackle,_born_1994)",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Cliff Booth",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Celine Dion",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Critics Choice",
@@ -437,12 +432,12 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Critics Choice Awards",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "name": "Celine Dion",
+   "added": true,
+   "note": "Music"
   },
   {
-   "name": "Harry Potter",
+   "name": "Critics Choice Awards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -452,7 +447,17 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Roseanne Barr",
+   "name": "Trump Names",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Press Secretary",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Concrete Land",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -488,6 +493,36 @@
   },
   {
    "name": "Hyde Park",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Roseanne Barr",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Documentary Award Winners",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Documentary Award",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Award Winners",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Fox Under",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Pink Moon",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -528,6 +563,11 @@
   },
   {
    "name": "Tomi Adeyemi",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Harry Potter",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -638,16 +678,6 @@
   },
   {
    "name": "Widow’s Bay",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Roseanne Barr Documentary",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Barr Documentary",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1578,11 +1608,6 @@
   },
   {
    "name": "Sharna Burgess",
-   "added": true,
-   "note": "Media"
-  },
-  {
-   "name": "Josh Heuston",
    "added": true,
    "note": "Media"
   },
