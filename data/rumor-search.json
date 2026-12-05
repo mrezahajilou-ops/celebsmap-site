@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T20:30:43.572Z",
+ "at": "2026-12-05T20:43:45.214Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -23,19 +23,19 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 6
+   "found": 5
   }
  ],
- "fromTrustedOutlets": 21,
- "fromPersonSearches": 60,
- "keptOnRadar": 32,
+ "fromTrustedOutlets": 20,
+ "fromPersonSearches": 61,
+ "keptOnRadar": 33,
  "sample": [
   "ELLE | Gwyneth Paltrow Hasn’t Been Asked to Return to ‘Glee’ Reboot Series...Yet",
   "Radio Times | The best concerts and tours coming to the UK in 2026 and 2027 – and how to get tickets",
   "Cosmopolitan | Who Is Emma Watson’s Ex-Boyfriend, Gonzalo Hevia Baillères? He’s an Heir to a Billion-Dollar Company",
   "Yahoo | ‘He knows how to perform’: Travis Kelce reportedly sang a duet with Taylor Swift at wedding",
+  "Yahoo | Carlos Alcaraz reignites romance rumors with Sports Illustrated swimsuit model in Miami",
   "Complex | Kendall Jenner Denies Lewis Hamilton Romance Rumors on 'The Kardashians’",
-  "Just Jared | Brooks Nader & Carlos Alcaraz Spark Dating Rumors Again After Reported Sighting Together in Miami",
   "The Times of India | Kendall Jenner addresses Lewis Hamilton dating rumors years later as his relationship with Kim Kardashian",
   "People.com | Kendall & Kylie Jenner Talk Parents' Split, Dating Rumors"
  ]
