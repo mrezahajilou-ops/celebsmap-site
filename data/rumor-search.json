@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T19:29:48.324Z",
+ "at": "2026-12-05T19:42:59.954Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -15,7 +15,7 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 12
+   "found": 10
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
@@ -26,16 +26,16 @@
    "found": 4
   }
  ],
- "fromTrustedOutlets": 21,
- "fromPersonSearches": 62,
- "keptOnRadar": 36,
+ "fromTrustedOutlets": 19,
+ "fromPersonSearches": 63,
+ "keptOnRadar": 35,
  "sample": [
   "ELLE | Gwyneth Paltrow Hasn’t Been Asked to Return to ‘Glee’ Reboot Series...Yet",
   "Radio Times | The best concerts and tours coming to the UK in 2026 and 2027 – and how to get tickets",
   "Cosmopolitan | Who Is Emma Watson’s Ex-Boyfriend, Gonzalo Hevia Baillères? He’s an Heir to a Billion-Dollar Company",
   "Yahoo | ‘He knows how to perform’: Travis Kelce reportedly sang a duet with Taylor Swift at wedding",
   "Complex | Kendall Jenner Denies Lewis Hamilton Romance Rumors on 'The Kardashians’",
-  "Yahoo | Kim Kardashian & Kendall Jenner Address Lewis Hamilton Dating Rumors",
+  "Yahoo | Kendall Jenner Shuts Down Lewis Hamilton Dating Rumors After Kim Kardashian Reveals North West's Awkward Question",
   "The Times of India | Kendall Jenner addresses Lewis Hamilton dating rumors years later as his relationship with Kim Kardashian",
   "Page Six | Kendall Jenner finally addresses Lewis Hamilton dating rumors after grilling from Kim Kardashian"
  ]
