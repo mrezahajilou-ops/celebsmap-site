@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T11:02:20.371Z",
+ "at": "2026-12-06T12:13:23.916Z",
  "checked": [
   {
    "name": "Alex_Dunne",
@@ -7,17 +7,7 @@
    "note": "Sport"
   },
   {
-   "name": "Jim_Caviezel",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
    "name": "Kobbie_Mainoo",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Malik_Nabers",
    "added": true,
    "note": "Sport"
   },
@@ -27,12 +17,37 @@
    "note": "Music"
   },
   {
+   "name": "Shaik_Rasheed",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Chaz_Mostert",
    "added": true,
    "note": "Sport"
   },
   {
+   "name": "Nikita_Kucherov",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Robbie_Avila",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jim_Caviezel",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
    "name": "Andy_Murray",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Malik_Nabers",
    "added": true,
    "note": "Sport"
   },
@@ -682,26 +697,6 @@
    "note": "Sport"
   },
   {
-   "name": "Mary_Berry",
-   "added": true,
-   "note": "Media"
-  },
-  {
-   "name": "Stian_Solberg",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Matt_Berry",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Patrick_Kielty",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -817,11 +812,6 @@
    "note": "Sport"
   },
   {
-   "name": "Patrick Stewart",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Sylvester Stallone",
    "added": true,
    "note": "Film"
@@ -870,11 +860,6 @@
    "name": "Brad Pitt",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Ricky Wilson (singer)",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Jack Lowden",
@@ -942,11 +927,6 @@
    "note": "Film"
   },
   {
-   "name": "Wayne Rooney",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Ryan Gosling",
    "added": true,
    "note": "Film"
@@ -1000,11 +980,6 @@
    "name": "Awkwafina",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Emma Watson",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Matthew Rhys",
@@ -1112,11 +1087,6 @@
    "note": "Sport"
   },
   {
-   "name": "Travis Kelce",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Jahmyr Gibbs",
    "added": true,
    "note": "Sport"
@@ -1165,11 +1135,6 @@
    "name": "David Harbour",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "MGK",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "John Wayne",
@@ -1290,11 +1255,6 @@
    "name": "Aretha Franklin",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Kit Harington",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Jeffrey Dean Morgan",
@@ -1452,11 +1412,6 @@
    "note": "Film"
   },
   {
-   "name": "Naomi Scott",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "David Benavidez",
    "added": true,
    "note": "Sport"
@@ -1527,11 +1482,6 @@
    "note": "Film"
   },
   {
-   "name": "Mark Rober",
-   "added": true,
-   "note": "Media"
-  },
-  {
    "name": "Tony Gilroy",
    "added": true,
    "note": "Film"
@@ -1557,29 +1507,49 @@
    "note": "Sport"
   },
   {
+   "name": "Anuel AA",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Jadarian Price",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Marlyne Barrett",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Ms. Rachel",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Bo Bragason",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Sam Esmail",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Emmitt Smith",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Kelly Osbourne",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Ike Barinholtz",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Michael Giles",
@@ -1605,11 +1575,6 @@
    "name": "Adewale Akinnuoye-Agbaje",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Anuel AA",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Zac Brown",
@@ -1662,11 +1627,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Jadarian Price",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Andrew Watt",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -1675,11 +1635,6 @@
    "name": "Rhea Norwood",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Marlyne Barrett",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Andrew Haigh",
@@ -1717,6 +1672,11 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Phil Foden",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Kurt Russell",
    "added": false,
    "note": "already in the monthly list"
@@ -1747,19 +1707,14 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Paul Giamatti",
+   "name": "Mark Ruffalo",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Bruno Mars",
+   "name": "Paul Giamatti",
    "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Kylie Jenner",
-   "added": false,
-   "note": "already in the monthly list"
+   "note": "not a tracked kind of person, or no article by that name"
   }
  ]
 }
