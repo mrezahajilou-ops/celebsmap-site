@@ -1,10 +1,10 @@
 {
- "at": "2026-12-06T20:24:31.021Z",
+ "at": "2026-12-06T21:37:19.884Z",
  "checked": [
   {
-   "name": "Kelsey_Grammer",
+   "name": "Shedeur_Sanders",
    "added": true,
-   "note": "Film"
+   "note": "Sport"
   },
   {
    "name": "Chaz_Mostert",
@@ -12,7 +12,77 @@
    "note": "Sport"
   },
   {
-   "name": "Maddie_Ingoldsby",
+   "name": "Rutger_McGroarty",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Drake_Maye",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Caleb_Douglas",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Harrison_Wallace_III",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Paul_Simon",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Tyler_Allgeier",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Alan_Sheehan",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Carson_Schwesinger",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ryan_Reynolds",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Ja'Marr_Chase",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "CJ_West",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Chris_Olave",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jaylon_Johnson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Xavier_McKinney",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Olivia_Culpo",
    "added": true,
    "note": "Film"
   },
@@ -22,9 +92,34 @@
    "note": "Sport"
   },
   {
-   "name": "Paul_Simon",
+   "name": "Jerry_Jeudy",
    "added": true,
-   "note": "Music"
+   "note": "Sport"
+  },
+  {
+   "name": "Andy_Murray",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Keenan_Allen",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Clark_Phillips_III",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Kelsey_Grammer",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Maddie_Ingoldsby",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Keon_Coleman",
@@ -55,16 +150,6 @@
    "name": "Hayley_Atwell",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Ja'Marr_Chase",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Carson_Schwesinger",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Jameson_Williams",
@@ -127,19 +212,9 @@
    "note": "Sport"
   },
   {
-   "name": "Shedeur_Sanders",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Percy_Tau",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Ryan_Reynolds",
-   "added": false,
-   "note": "already in the monthly list"
   },
   {
    "name": "Dominic_Solanke",
@@ -370,11 +445,6 @@
    "name": "Jim_Caviezel",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Andy_Murray",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Malik_Nabers",
@@ -702,96 +772,6 @@
    "note": "Sport"
   },
   {
-   "name": "Nikita_Tszyu",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Carson_Beck",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Colin_Simmons",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Marcos_Alonso_(footballer,_born_1990)",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jesse_Bisiwu",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "David_Reinbacher",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jenna_Coleman",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Nick_Suzuki",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Morgan_Geekie",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Enzo_Fernández",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jadarian_Price",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Nate_Frazier",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Lane_Hutson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Christine_Quinn_(actor)",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Zooey_Deschanel",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Shirley_Ballas",
-   "added": true,
-   "note": "Media"
-  },
-  {
-   "name": "Pio_Esposito",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Sooraj_Barjatya",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -967,17 +947,17 @@
    "note": "Music"
   },
   {
-   "name": "Michael Jackson",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Ella Langley",
    "added": true,
    "note": "Music"
   },
   {
    "name": "Florence Pugh",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Zendaya",
    "added": true,
    "note": "Film"
   },
@@ -1087,6 +1067,11 @@
    "note": "Music"
   },
   {
+   "name": "Madonna",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Julia Roberts",
    "added": true,
    "note": "Film"
@@ -1142,11 +1127,6 @@
    "note": "Film"
   },
   {
-   "name": "Lana Del Rey",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Colin Jost",
    "added": true,
    "note": "Film"
@@ -1177,16 +1157,6 @@
    "note": "Sport"
   },
   {
-   "name": "Johnny Cash",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Courteney Cox",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Sebastian Stan",
    "added": true,
    "note": "Film"
@@ -1212,11 +1182,6 @@
    "note": "Film"
   },
   {
-   "name": "David Harbour",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "John Wayne",
    "added": true,
    "note": "Film"
@@ -1225,11 +1190,6 @@
    "name": "Mick Jagger",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Alec Baldwin",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Emmy Rossum",
@@ -1563,23 +1523,23 @@
   },
   {
    "name": "Phil Lord",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Tim Cunningham",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Sabrina Carpenter",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Phil Foden",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Chris Hemsworth",
