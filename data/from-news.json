@@ -1,10 +1,30 @@
 {
- "at": "2026-12-06T07:51:32.903Z",
+ "at": "2026-12-06T09:00:42.684Z",
  "checked": [
   {
    "name": "Annie_Crummer",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Saif_Ali_Khan",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Sebastian_Stan",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Sandra_Bullock",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Michelle_Keegan",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Josh_Widdicombe",
@@ -672,22 +692,12 @@
    "note": "Sport"
   },
   {
-   "name": "Pat_Cummins",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Concrete Land",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Violent Night",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -722,17 +732,17 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Violent Night",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Trump Names",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Press Secretary",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "We Hope",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -853,11 +863,6 @@
   },
   {
    "name": "Brad Pitt",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Ian McKellen",
    "added": true,
    "note": "Film"
   },
@@ -1008,6 +1013,11 @@
   },
   {
    "name": "Emma Watson",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Matthew Rhys",
    "added": true,
    "note": "Film"
   },
@@ -1567,11 +1577,6 @@
    "note": "Music"
   },
   {
-   "name": "James Corden",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Ruth Madeley",
    "added": true,
    "note": "Film"
@@ -1640,11 +1645,6 @@
    "name": "Macklemore",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Endrick",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Jon Batiste",

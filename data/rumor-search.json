@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T08:48:40.622Z",
+ "at": "2026-12-06T09:09:32.962Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,16 +19,16 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 2
+   "found": 1
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 9
+   "found": 10
   }
  ],
  "fromTrustedOutlets": 24,
  "fromPersonSearches": 57,
- "keptOnRadar": 40,
+ "keptOnRadar": 38,
  "sample": [
   "Radio Times | The best concerts and tours coming to the UK in 2026 and 2027 – and how to get tickets",
   "Cosmopolitan | Who Is Emma Watson’s Ex-Boyfriend, Gonzalo Hevia Baillères? He’s an Heir to a Billion-Dollar Company",
