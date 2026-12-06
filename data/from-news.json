@@ -1,6 +1,56 @@
 {
- "at": "2026-12-06T02:46:01.612Z",
+ "at": "2026-12-06T03:46:41.003Z",
  "checked": [
+  {
+   "name": "Vergil_Ortiz_Jr.",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Payton_Pritchard",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jordan_Walsh",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jonny_Lee_Miller",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jim_Caviezel",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Seth_Jarvis",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jayson_Tatum",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Linus_Ullmark",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ausar_Thompson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Brian_Mendoza",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Daniss_Jenkins",
    "added": true,
@@ -15,11 +65,6 @@
    "name": "Derrick_White",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Jonny_Lee_Miller",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Vincent_Leclerc",
@@ -48,11 +93,6 @@
   },
   {
    "name": "Nico_Daws",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Payton_Pritchard",
    "added": true,
    "note": "Sport"
   },
@@ -667,26 +707,6 @@
    "note": "Sport"
   },
   {
-   "name": "Dyson_Daniels",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Dominick_Barlow",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jalen_Johnson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jalen_Brown",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -782,11 +802,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "We Are",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Championship Game Online",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -857,17 +872,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Shop Affordable",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Universal Music",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Emmys Tweak",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -883,16 +888,6 @@
   },
   {
    "name": "Streaming Release",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Gets Deep",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Guest Performer",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1147,6 +1142,11 @@
    "note": "Film"
   },
   {
+   "name": "Kurt Russell",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
    "name": "Charlie Sheen",
    "added": true,
    "note": "Film"
@@ -1377,11 +1377,6 @@
    "note": "Film"
   },
   {
-   "name": "Michael Fassbender",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Drake (musician)",
    "added": true,
    "note": "Music"
@@ -1515,6 +1510,11 @@
    "name": "Jimmy Kimmel",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Savannah Guthrie",
+   "added": true,
+   "note": "Media"
   },
   {
    "name": "Suge Knight",
@@ -1892,7 +1892,7 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Kurt Russell",
+   "name": "Hilary Duff",
    "added": true,
    "note": "Film"
   },
