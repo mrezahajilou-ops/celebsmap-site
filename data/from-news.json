@@ -1,8 +1,13 @@
 {
- "at": "2026-12-06T21:37:19.884Z",
+ "at": "2026-12-06T22:48:00.015Z",
  "checked": [
   {
-   "name": "Shedeur_Sanders",
+   "name": "Kevin_Godley",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Drake_Maye",
    "added": true,
    "note": "Sport"
   },
@@ -12,12 +17,97 @@
    "note": "Sport"
   },
   {
-   "name": "Rutger_McGroarty",
+   "name": "Mack_Hollins",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "Drake_Maye",
+   "name": "Sidney_Crosby",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Paul_Simon",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Liam_Lawson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Conor_Coady",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jalen_Carter",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Pat_Bryant",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Eli_Stowers",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Eli_Raridon",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Cucho_Hernández",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Keon_Coleman",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ollie_Gordon_II",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Trey_McBride",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jaylen_Waddle",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "TreVeyon_Henderson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Shedeur_Sanders",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Phil_Parkinson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Khalil_Shakir",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Rutger_McGroarty",
    "added": true,
    "note": "Sport"
   },
@@ -30,11 +120,6 @@
    "name": "Harrison_Wallace_III",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Paul_Simon",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Tyler_Allgeier",
@@ -120,11 +205,6 @@
    "name": "Maddie_Ingoldsby",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Keon_Coleman",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Jontay_Porter",
@@ -293,11 +373,6 @@
   },
   {
    "name": "Teddy_Sheringham",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Phil_Parkinson",
    "added": true,
    "note": "Sport"
   },
@@ -722,56 +797,6 @@
    "note": "Sport"
   },
   {
-   "name": "Anthony_Gordon_(footballer)",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Arch_Manning",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Raphinha",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Bob_Odenkirk",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Fraser_Minten",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Mark_Richt",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Ilaix_Moriba",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Peyton_Manning",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Conah_Walker",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Bill_Self",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -1027,17 +1052,7 @@
    "note": "Film"
   },
   {
-   "name": "Olivia Colman",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Meghann Fahy",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Matt Damon",
    "added": true,
    "note": "Film"
   },
@@ -1172,6 +1187,11 @@
    "note": "Film"
   },
   {
+   "name": "Sabrina Carpenter",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Miranda Cosgrove",
    "added": true,
    "note": "Film"
@@ -1257,11 +1277,6 @@
    "note": "Film"
   },
   {
-   "name": "Travis Knight",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Paris Jackson",
    "added": true,
    "note": "Film"
@@ -1313,11 +1328,6 @@
   },
   {
    "name": "Cliff Richard",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Kendrick Lamar",
    "added": true,
    "note": "Music"
   },
@@ -1385,11 +1395,6 @@
    "name": "Kate Bush",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Kane Parsons",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "David Benavidez",
@@ -1467,22 +1472,17 @@
    "note": "Music"
   },
   {
+   "name": "Phil Foden",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Anuel AA",
    "added": true,
    "note": "Music"
   },
   {
-   "name": "Zac Brown",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Ava DuVernay",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Cecil B. DeMille",
    "added": true,
    "note": "Film"
   },
@@ -1532,12 +1532,12 @@
    "note": "Film"
   },
   {
-   "name": "Sabrina Carpenter",
+   "name": "Luke Grimes",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Phil Foden",
+   "name": "Kevin (footballer, born 2003)",
    "added": true,
    "note": "Sport"
   },
