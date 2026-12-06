@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T10:23:52.848Z",
+ "at": "2026-12-06T10:36:55.100Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,15 +19,15 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 2
+   "found": 4
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
    "found": 11
   }
  ],
- "fromTrustedOutlets": 25,
- "fromPersonSearches": 59,
+ "fromTrustedOutlets": 27,
+ "fromPersonSearches": 58,
  "keptOnRadar": 39,
  "sample": [
   "Radio Times | The best concerts and tours coming to the UK in 2026 and 2027 – and how to get tickets",
