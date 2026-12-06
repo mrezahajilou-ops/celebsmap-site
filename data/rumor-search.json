@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T03:21:41.232Z",
+ "at": "2026-12-06T03:34:41.613Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -15,7 +15,7 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 10
+   "found": 9
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
@@ -26,7 +26,7 @@
    "found": 8
   }
  ],
- "fromTrustedOutlets": 23,
+ "fromTrustedOutlets": 22,
  "fromPersonSearches": 57,
  "keptOnRadar": 36,
  "sample": [
@@ -37,6 +37,6 @@
   "Complex | Kendall Jenner Denies Lewis Hamilton Romance Rumors on 'The Kardashians’",
   "People.com | Kendall & Kylie Jenner Talk Parents' Split, Dating Rumors",
   "The Times of India | Kendall Jenner addresses Lewis Hamilton dating rumors years later as his relationship with Kim Kardashian",
-  "Yahoo | Kim Kardashian & Kendall Jenner Address Lewis Hamilton Dating Rumors"
+  "Yahoo | Kim Kardashian puts Kendall Jenner on the spot over Lewis Hamilton dating rumors in a preview of ‘The Kardashians’ finale"
  ]
 }
