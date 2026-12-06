@@ -1,15 +1,60 @@
 {
- "at": "2026-12-06T00:36:05.612Z",
+ "at": "2026-12-06T01:44:29.449Z",
  "checked": [
   {
-   "name": "Ravindra_Jadeja",
+   "name": "Daniss_Jenkins",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "Malaika_Arora",
+   "name": "Jonny_Lee_Miller",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Payton_Pritchard",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Nico_Daws",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Isaiah_Joe",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Owen_McCown",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Derrick_White",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Olivia_Smith_(soccer)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Véronique_Cloutier",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Tayven_Jackson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ravindra_Jadeja",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Jennifer_Garner",
@@ -22,14 +67,19 @@
    "note": "Sport"
   },
   {
+   "name": "Mandy_Moore",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Malaika_Arora",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Kobe_Bryant",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Jonny_Lee_Miller",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Spencer_Carbery",
@@ -627,21 +677,6 @@
    "note": "Film"
   },
   {
-   "name": "Mark_Waugh",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Kentavious_Caldwell-Pope",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Kurtis_Rourke",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -762,11 +797,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Huw Edwards",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
    "name": "Documentary Award Winners",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -853,26 +883,6 @@
   },
   {
    "name": "Backstreet Boys",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "See Buildings Fall",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "See Buildings",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Buildings Fall",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Like Lightning",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1128,28 +1138,28 @@
   },
   {
    "name": "Chris Hemsworth",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Harrison Ford",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Goldie Hawn",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Patrick Mahomes",
-   "added": true,
-   "note": "Sport"
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Cynthia Erivo",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Charlie Sheen",
@@ -1195,6 +1205,11 @@
    "name": "Adéla",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Taylor Sheridan",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Michael Caine",
@@ -1302,11 +1317,6 @@
    "note": "Music"
   },
   {
-   "name": "Amber Glenn",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "John Wayne",
    "added": true,
    "note": "Film"
@@ -1363,6 +1373,11 @@
   },
   {
    "name": "David Jason",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Samuel L. Jackson",
    "added": true,
    "note": "Film"
   },
@@ -1567,11 +1582,6 @@
    "note": "Sport"
   },
   {
-   "name": "Brian Austin Green",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Noel Gallagher",
    "added": true,
    "note": "Music"
@@ -1752,11 +1762,6 @@
    "note": "Sport"
   },
   {
-   "name": "Brad Falchuk",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Nikita Kuzmin",
    "added": true,
    "note": "Media"
@@ -1765,11 +1770,6 @@
    "name": "Macklemore",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Sharna Burgess",
-   "added": true,
-   "note": "Media"
   },
   {
    "name": "Ronny Chieng",
@@ -1805,6 +1805,11 @@
    "name": "Duffy (singer)",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Ava DuVernay",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Chloe Kim",
@@ -1852,11 +1857,6 @@
    "note": "Music"
   },
   {
-   "name": "Afrika Bambaataa",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Rhea Norwood",
    "added": true,
    "note": "Film"
@@ -1865,11 +1865,6 @@
    "name": "Marlyne Barrett",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Dan Clancy",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Andrew Haigh",
@@ -1892,24 +1887,9 @@
    "note": "Film"
   },
   {
-   "name": "Ava DuVernay",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Kurt Russell",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Samuel L. Jackson",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Taylor Sheridan",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Bruno Mars",
