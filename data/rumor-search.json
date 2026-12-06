@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T14:58:31.970Z",
+ "at": "2026-12-06T15:11:30.865Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,24 +19,24 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 3
+   "error": "Error: HTTP 429"
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 11
+   "found": 12
   }
  ],
- "fromTrustedOutlets": 26,
- "fromPersonSearches": 48,
- "keptOnRadar": 37,
+ "fromTrustedOutlets": 24,
+ "fromPersonSearches": 47,
+ "keptOnRadar": 36,
  "sample": [
   "Cosmopolitan | Who Is Emma Watson’s Ex-Boyfriend, Gonzalo Hevia Baillères? He’s an Heir to a Billion-Dollar Company",
   "Radio Times | The best concerts and tours coming to the UK in 2026 and 2027 – and how to get tickets",
   "Yahoo | Carlos Alcaraz’ dating rumors run rampant after he is seen with familiar face in Miami",
   "MARCA | Carlos Alcaraz, caught holding hands with Brooks Nader in Miami: the images that rekindle the romance rumors",
   "Complex | Kendall Jenner Denies Lewis Hamilton Romance Rumors on 'The Kardashians’",
-  "Just Jared | Brooks Nader & Carlos Alcaraz Spark Dating Rumors Again After Reported Sighting Together in Miami",
   "People.com | Kendall & Kylie Jenner Talk Parents' Split, Dating Rumors",
-  "The Times of India | Kendall Jenner addresses Lewis Hamilton dating rumors years later as his relationship with Kim Kardashian"
+  "The Times of India | Kendall Jenner addresses Lewis Hamilton dating rumors years later as his relationship with Kim Kardashian",
+  "Yahoo | Kim Kardashian & Kendall Jenner Address Lewis Hamilton Dating Rumors"
  ]
 }
