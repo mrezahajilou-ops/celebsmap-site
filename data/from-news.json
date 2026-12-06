@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T14:38:49.757Z",
+ "at": "2026-12-06T15:50:10.947Z",
  "checked": [
   {
    "name": "Annie_Crummer",
@@ -7,7 +7,42 @@
    "note": "Music"
   },
   {
+   "name": "Amar_Dedić",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Connor_Murphy",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Amber_Barrett",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Destiny_Udogie",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Faf_du_Plessis",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Harmanpreet_Kaur",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Chris_Sutton",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Justin_Herbert",
    "added": true,
    "note": "Sport"
   },
@@ -647,36 +682,6 @@
    "note": "Film"
   },
   {
-   "name": "Jessie_Bates",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jamie_Maclaren",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Dan_Carter",
-   "added": true,
-   "note": "Media"
-  },
-  {
-   "name": "Estêvão_Willian",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Trey_Nyoni",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Levi_Colwill",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -732,24 +737,24 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "La Monte Young",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "La Monte",
+   "name": "Tender Loving Care",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Monte Young",
+   "name": "Tender Loving",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Peter Gabriel",
-   "added": true,
-   "note": "Film"
+   "name": "Loving Care",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Jensen Huang",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Free Online",
@@ -1187,21 +1192,6 @@
    "note": "Film"
   },
   {
-   "name": "Patrick Schwarzenegger",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Julianne Moore",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Drake (musician)",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
    "name": "Emma Corrin",
    "added": true,
    "note": "Film"
@@ -1212,12 +1202,27 @@
    "note": "Film"
   },
   {
+   "name": "Paris Jackson",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Carly Rae Jepsen",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Dani Dyer",
    "added": true,
    "note": "Film"
   },
   {
    "name": "Hilary Duff",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Peter Gabriel",
    "added": true,
    "note": "Film"
   },
@@ -1507,31 +1512,6 @@
    "note": "Music"
   },
   {
-   "name": "Anuel AA",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Jadarian Price",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Marlyne Barrett",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Paris Jackson",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Carly Rae Jepsen",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Bijan Robinson",
    "added": true,
    "note": "Sport"
@@ -1552,9 +1532,44 @@
    "note": "Film"
   },
   {
+   "name": "Anuel AA",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Zac Brown",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Jadarian Price",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Marlyne Barrett",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "La Monte Young",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Patrick Schwarzenegger",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Julianne Moore",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Drake (musician)",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Duffy (singer)",
@@ -1588,11 +1603,6 @@
   },
   {
    "name": "Andrew Watt",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Rhea Norwood",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
