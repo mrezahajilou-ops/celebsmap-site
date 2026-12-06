@@ -1,6 +1,36 @@
 {
- "at": "2026-12-06T04:49:18.319Z",
+ "at": "2026-12-06T05:50:22.543Z",
  "checked": [
+  {
+   "name": "Meghan,_Duchess_of_Sussex",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Chase_Wouters",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Annie_Crummer",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Cedric_Coward",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "José_Benavidez_Jr.",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Aliss_Islam",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Brian_Mendoza",
    "added": true,
@@ -13,11 +43,6 @@
   },
   {
    "name": "Isaiah_Stewart",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Chase_Wouters",
    "added": true,
    "note": "Sport"
   },
@@ -662,42 +687,7 @@
    "note": "Sport"
   },
   {
-   "name": "Lewis_Hall_(footballer)",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Kyrie_Irving",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Daniel_Gafford",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Cameron_Diaz",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Ava_DuVernay",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Keldon_Johnson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Contenders International",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Violent Night",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -707,12 +697,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Critics Choice",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Choice Awards",
+   "name": "Violent Night",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -753,11 +738,6 @@
   },
   {
    "name": "Press Secretary",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Critics Choice Awards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -833,11 +813,6 @@
   },
   {
    "name": "Bola Negra",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Practical Magic",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -962,11 +937,6 @@
    "note": "Film"
   },
   {
-   "name": "Druski",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Bob Dylan",
    "added": true,
    "note": "Music"
@@ -1068,11 +1038,6 @@
   },
   {
    "name": "Kim Kardashian",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Nicolas Cage",
    "added": true,
    "note": "Film"
   },
@@ -1248,11 +1213,6 @@
   },
   {
    "name": "David Harbour",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Jude Law",
    "added": true,
    "note": "Film"
   },
@@ -1450,11 +1410,6 @@
    "name": "Kendrick Lamar",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Sandra Hüller",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Kyra Sedgwick",
@@ -1837,6 +1792,16 @@
    "note": "already in the monthly list"
   },
   {
+   "name": "Endrick",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Keith Skues",
+   "added": true,
+   "note": "Media"
+  },
+  {
    "name": "Chris Hemsworth",
    "added": false,
    "note": "already in the monthly list"
@@ -1860,6 +1825,11 @@
    "name": "Cynthia Erivo",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "Bowen Yang",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Bruno Mars",
