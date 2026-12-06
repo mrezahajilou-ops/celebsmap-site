@@ -1,15 +1,25 @@
 {
- "at": "2026-12-06T06:51:13.949Z",
+ "at": "2026-12-06T07:51:32.903Z",
  "checked": [
-  {
-   "name": "Meghan,_Duchess_of_Sussex",
-   "added": true,
-   "note": "Film"
-  },
   {
    "name": "Annie_Crummer",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Josh_Widdicombe",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Robert_Kiyosaki",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Meghan,_Duchess_of_Sussex",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Chase_Wouters",
@@ -667,16 +677,6 @@
    "note": "Sport"
   },
   {
-   "name": "Jordan_Henderson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Harvey_Elliott",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -778,16 +778,6 @@
   },
   {
    "name": "Documentary Award",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Class Action",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Tomi Adeyemi",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1082,6 +1072,11 @@
    "note": "Music"
   },
   {
+   "name": "David Fincher",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Taylor Sheridan",
    "added": true,
    "note": "Film"
@@ -1100,6 +1095,11 @@
    "name": "Lana Del Rey",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Colin Jost",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Billy Ray Cyrus",
@@ -1647,11 +1647,6 @@
    "note": "Sport"
   },
   {
-   "name": "Ronny Chieng",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Jon Batiste",
    "added": true,
    "note": "Music"
@@ -1790,16 +1785,6 @@
    "name": "Cynthia Erivo",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "David Fincher",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Colin Jost",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Bruno Mars",
