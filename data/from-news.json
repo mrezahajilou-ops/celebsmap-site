@@ -1,10 +1,30 @@
 {
- "at": "2026-12-06T03:46:41.003Z",
+ "at": "2026-12-06T04:49:18.319Z",
  "checked": [
   {
-   "name": "Vergil_Ortiz_Jr.",
+   "name": "Brian_Mendoza",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Russell_Wilson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Isaiah_Stewart",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Chase_Wouters",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ty_Pennington",
+   "added": true,
+   "note": "Media"
   },
   {
    "name": "Payton_Pritchard",
@@ -12,14 +32,29 @@
    "note": "Sport"
   },
   {
-   "name": "Jordan_Walsh",
+   "name": "Jonny_Lee_Miller",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Donovan_Clingan",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "Jonny_Lee_Miller",
+   "name": "Jonathan_Bennett_(actor)",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Vergil_Ortiz_Jr.",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jordan_Walsh",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Jim_Caviezel",
@@ -43,11 +78,6 @@
   },
   {
    "name": "Ausar_Thompson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Brian_Mendoza",
    "added": true,
    "note": "Sport"
   },
@@ -662,51 +692,6 @@
    "note": "Sport"
   },
   {
-   "name": "Julian_Champagnie",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Vladyslav_Sirenko",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Tobias_Harris",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Dylan_Riley_Snyder",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Max_Christie",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Victor_Wembanyama",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Tyrese_Maxey",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Santi_Aldama",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jimmy_Snuggerud",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -787,16 +772,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "His Career",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Ventana Sur",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Debut Feature",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -868,26 +843,6 @@
   },
   {
    "name": "Tomi Adeyemi",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Universal Music",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Max Streaming Release",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Max Streaming",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Streaming Release",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1122,6 +1077,11 @@
    "note": "Film"
   },
   {
+   "name": "Awkwafina",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Emma Watson",
    "added": true,
    "note": "Film"
@@ -1140,11 +1100,6 @@
    "name": "Julia Roberts",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Kurt Russell",
-   "added": false,
-   "note": "already in the monthly list"
   },
   {
    "name": "Charlie Sheen",
@@ -1282,6 +1237,11 @@
    "note": "Music"
   },
   {
+   "name": "Miranda Cosgrove",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Kendall Jenner",
    "added": true,
    "note": "Film"
@@ -1397,12 +1357,22 @@
    "note": "Film"
   },
   {
+   "name": "Carly Rae Jepsen",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Lacey Turner",
    "added": true,
    "note": "Film"
   },
   {
    "name": "Dani Dyer",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Hilary Duff",
    "added": true,
    "note": "Film"
   },
@@ -1532,11 +1502,6 @@
    "note": "Music"
   },
   {
-   "name": "Anton Du Beke",
-   "added": true,
-   "note": "Media"
-  },
-  {
    "name": "Bad Bunny",
    "added": true,
    "note": "Music"
@@ -1642,6 +1607,11 @@
    "note": "Film"
   },
   {
+   "name": "Chip Kelly",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Nick Robinson (American actor)",
    "added": true,
    "note": "Film"
@@ -1740,11 +1710,6 @@
    "name": "Bijan Robinson",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Nikita Kuzmin",
-   "added": true,
-   "note": "Media"
   },
   {
    "name": "Macklemore",
@@ -1867,6 +1832,11 @@
    "note": "Film"
   },
   {
+   "name": "Kurt Russell",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
    "name": "Chris Hemsworth",
    "added": false,
    "note": "already in the monthly list"
@@ -1890,11 +1860,6 @@
    "name": "Cynthia Erivo",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Hilary Duff",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Bruno Mars",
