@@ -35,7 +35,7 @@ if (full) console.log(`file budget: ${fileCount} files, near Cloudflare's 20,000
 // data/always.json: household names the site should have a profile for even when they are not in the news.
 const always = JSON.parse(await readFile("data/always.json", "utf8").catch(() => "[]")), knownWiki = new Set(old.people.map(p => p.wiki));
 const refresh = [...(full ? [] : always.filter(t => !knownWiki.has(t)).slice(0, 60)), ...old.people.filter(p => p.stale).sort((a, b) => String(a.seen || "").localeCompare(String(b.seen || ""))).slice(0, 150).map(p => p.wiki)];
-const data = await collectPeople(getJson, { refresh, limit: 300, extraTitles, days: 10, extraLimit: 600, backfill: full ? 0 : 150, known: new Set(old.people.map(p => p.wiki)), log: console.log });
+const data = await collectPeople(getJson, { refresh, limit: 300, extraTitles, days: full ? 3 : 10, extraLimit: full ? 200 : 600, backfill: full ? 0 : 150, known: new Set(old.people.map(p => p.wiki)), log: console.log });
 if (data.people.length < 80) { console.log("too few people, keeping the previous file"); process.exit(0); }
 
 // Copy each accepted photo (640 px wide) into img/. A failed download simply leaves the designed initials card.
@@ -54,6 +54,8 @@ await Promise.all(Array.from({ length: 3 }, async () => {
     const src = `/img/${p.slug}.${extOf(p.photo.thumb)}`, prev = oldBySlug[p.slug]?.photo;
     try {
       if (prev?.file === p.photo.file && prev.src === src && await exists("." + src)) kept++;
+      // Near the file limit, new photos only for the people most in the news; the rest show initials for now.
+      else if (full && !(p.day >= 20000) && (p.rank || 999) > 100) { delete p.photo; continue; }
       else { await save(p.photo.thumb, src); got++; }
       p.photo.src = src; delete p.photo.srcS; delete p.photo.thumb; delete p.photo.thumbS;
     } catch (e) { failed++; delete p.photo; }
