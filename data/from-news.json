@@ -1,20 +1,50 @@
 {
- "at": "2026-12-05T23:34:46.365Z",
+ "at": "2026-12-06T00:36:05.612Z",
  "checked": [
   {
-   "name": "Marlyne_Barrett",
+   "name": "Ravindra_Jadeja",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Malaika_Arora",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Billie_Jean_King",
+   "name": "Jennifer_Garner",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Lee_Corso",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "Alexander_Ovechkin",
+   "name": "Kobe_Bryant",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Jonny_Lee_Miller",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Spencer_Carbery",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Hailey_Bieber",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Marlyne_Barrett",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Iago_Aspas",
@@ -22,7 +52,17 @@
    "note": "Sport"
   },
   {
+   "name": "Billie_Jean_King",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Roméo_Lavia",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Alexander_Ovechkin",
    "added": true,
    "note": "Sport"
   },
@@ -493,18 +533,18 @@
   },
   {
    "name": "Ava_DuVernay",
-   "added": false,
-   "note": "no page-view data"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Keldon_Johnson",
-   "added": false,
-   "note": "no page-view data"
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Julian_Champagnie",
-   "added": false,
-   "note": "no page-view data"
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Vladyslav_Sirenko",
@@ -602,21 +642,6 @@
    "note": "Sport"
   },
   {
-   "name": "Quentin_Coleman",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Cat_Deeley",
-   "added": true,
-   "note": "Media"
-  },
-  {
-   "name": "Nino_Niederreiter",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -627,9 +652,9 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Celine Dion",
-   "added": true,
-   "note": "Music"
+   "name": "Concrete Land",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Critics Choice",
@@ -638,6 +663,11 @@
   },
   {
    "name": "Choice Awards",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Award Winners",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -667,11 +697,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Huw Edwards",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
    "name": "Trump Names",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -682,17 +707,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Concrete Land",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Critics Choice Awards",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Hyde Park",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -747,17 +762,17 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Huw Edwards",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
    "name": "Documentary Award Winners",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Documentary Award",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Award Winners",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1022,11 +1037,6 @@
    "note": "Film"
   },
   {
-   "name": "Mariah Carey",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Leonardo DiCaprio",
    "added": true,
    "note": "Film"
@@ -1088,11 +1098,6 @@
   },
   {
    "name": "Kim Kardashian",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Robert Downey Jr.",
    "added": true,
    "note": "Film"
   },
@@ -1417,6 +1422,11 @@
    "note": "Film"
   },
   {
+   "name": "Aretha Franklin",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "George Orwell",
    "added": true,
    "note": "Film"
@@ -1540,6 +1550,11 @@
    "name": "Jennie (singer)",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Jennifer Hudson",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Morgan Wallen",
@@ -1792,11 +1807,6 @@
    "note": "Music"
   },
   {
-   "name": "Ava DuVernay",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
    "name": "Chloe Kim",
    "added": true,
    "note": "Sport"
@@ -1867,11 +1877,6 @@
    "note": "Film"
   },
   {
-   "name": "Maceo Parker",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Kevin (footballer, born 2003)",
    "added": true,
    "note": "Sport"
@@ -1887,19 +1892,24 @@
    "note": "Film"
   },
   {
+   "name": "Ava DuVernay",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Kurt Russell",
    "added": false,
    "note": "already in the monthly list"
   },
   {
-   "name": "Jennifer Hudson",
+   "name": "Samuel L. Jackson",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Aretha Franklin",
+   "name": "Taylor Sheridan",
    "added": true,
-   "note": "Music"
+   "note": "Film"
   },
   {
    "name": "Bruno Mars",
