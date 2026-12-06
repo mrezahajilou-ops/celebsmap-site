@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T15:11:30.865Z",
+ "at": "2026-12-06T15:24:41.708Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,15 +19,15 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "error": "Error: HTTP 429"
+   "found": 3
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 12
+   "found": 10
   }
  ],
- "fromTrustedOutlets": 24,
- "fromPersonSearches": 47,
+ "fromTrustedOutlets": 25,
+ "fromPersonSearches": 49,
  "keptOnRadar": 36,
  "sample": [
   "Cosmopolitan | Who Is Emma Watson’s Ex-Boyfriend, Gonzalo Hevia Baillères? He’s an Heir to a Billion-Dollar Company",
