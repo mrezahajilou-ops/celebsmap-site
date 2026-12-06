@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T05:50:22.543Z",
+ "at": "2026-12-06T06:51:13.949Z",
  "checked": [
   {
    "name": "Meghan,_Duchess_of_Sussex",
@@ -7,14 +7,14 @@
    "note": "Film"
   },
   {
-   "name": "Chase_Wouters",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Annie_Crummer",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Chase_Wouters",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Cedric_Coward",
@@ -677,16 +677,6 @@
    "note": "Sport"
   },
   {
-   "name": "Martha_Stewart",
-   "added": true,
-   "note": "Media"
-  },
-  {
-   "name": "Beckett_Sennecke",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -793,26 +783,6 @@
   },
   {
    "name": "Class Action",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Superior Value",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "La Bola Negra",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "La Bola",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Bola Negra",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1472,6 +1442,11 @@
    "note": "Film"
   },
   {
+   "name": "Bowen Yang",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Morgan Wallen",
    "added": true,
    "note": "Music"
@@ -1538,11 +1513,6 @@
   },
   {
    "name": "Shawn Levy",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Cuba Gooding Jr.",
    "added": true,
    "note": "Film"
   },
@@ -1672,6 +1642,11 @@
    "note": "Music"
   },
   {
+   "name": "Endrick",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Ronny Chieng",
    "added": true,
    "note": "Film"
@@ -1742,11 +1717,6 @@
    "note": "Film"
   },
   {
-   "name": "Rhod Gilbert",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Jadarian Price",
    "added": true,
    "note": "Sport"
@@ -1782,6 +1752,11 @@
    "note": "Film"
   },
   {
+   "name": "Keith Skues",
+   "added": true,
+   "note": "Media"
+  },
+  {
    "name": "Tim Cunningham",
    "added": true,
    "note": "Film"
@@ -1790,16 +1765,6 @@
    "name": "Kurt Russell",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Endrick",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Keith Skues",
-   "added": true,
-   "note": "Media"
   },
   {
    "name": "Chris Hemsworth",
@@ -1827,7 +1792,12 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Bowen Yang",
+   "name": "David Fincher",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Colin Jost",
    "added": true,
    "note": "Film"
   },
