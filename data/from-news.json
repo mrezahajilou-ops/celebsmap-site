@@ -1,15 +1,40 @@
 {
- "at": "2026-12-06T09:00:42.684Z",
+ "at": "2026-12-06T10:01:02.345Z",
  "checked": [
+  {
+   "name": "Malik_Nabers",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Annie_Crummer",
    "added": true,
    "note": "Music"
   },
   {
+   "name": "Kobbie_Mainoo",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Alex_Dunne",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Andrew_Garfield",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
    "name": "Saif_Ali_Khan",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Jim_Caviezel",
+   "added": false,
+   "note": "already in the monthly list"
   },
   {
    "name": "Sebastian_Stan",
@@ -110,11 +135,6 @@
    "name": "Jordan_Walsh",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Jim_Caviezel",
-   "added": false,
-   "note": "already in the monthly list"
   },
   {
    "name": "Seth_Jarvis",
@@ -682,16 +702,6 @@
    "note": "Sport"
   },
   {
-   "name": "Sophie_Devine",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Ashleigh_Gardner",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -768,11 +778,6 @@
   },
   {
    "name": "Moral Victory",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Nuisance Bear",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1037,11 +1042,6 @@
    "note": "Film"
   },
   {
-   "name": "Charlie Sheen",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Emily Blunt",
    "added": true,
    "note": "Film"
@@ -1157,24 +1157,29 @@
    "note": "Film"
   },
   {
+   "name": "Sebastian Stan",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Justin Bieber",
    "added": true,
    "note": "Music"
   },
   {
    "name": "Seth Rogen",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Curry Barker",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Sabrina Carpenter",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Beyoncé",
@@ -1557,11 +1562,6 @@
    "note": "Music"
   },
   {
-   "name": "Chuck Lorre",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Nick Cave",
    "added": true,
    "note": "Music"
@@ -1735,11 +1735,6 @@
    "name": "Andrew Haigh",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Kevin (footballer, born 2003)",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Phil Lord",
