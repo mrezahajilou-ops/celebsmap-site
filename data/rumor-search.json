@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T01:06:17.361Z",
+ "at": "2026-12-06T01:19:12.940Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -23,10 +23,10 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 8
+   "found": 6
   }
  ],
- "fromTrustedOutlets": 22,
+ "fromTrustedOutlets": 20,
  "fromPersonSearches": 57,
  "keptOnRadar": 34,
  "sample": [
@@ -35,8 +35,8 @@
   "Yahoo | ‘He knows how to perform’: Travis Kelce reportedly sang a duet with Taylor Swift at wedding",
   "Yahoo | Carlos Alcaraz’ dating rumors run rampant after he is seen with familiar face in Miami",
   "Complex | Kendall Jenner Denies Lewis Hamilton Romance Rumors on 'The Kardashians’",
-  "The Times of India | Kendall Jenner addresses Lewis Hamilton dating rumors years later as his relationship with Kim Kardashian",
   "People.com | Kendall & Kylie Jenner Talk Parents' Split, Dating Rumors",
+  "The Times of India | Kendall Jenner addresses Lewis Hamilton dating rumors years later as his relationship with Kim Kardashian",
   "Yahoo | Kendall Jenner Shuts Down Lewis Hamilton Dating Rumors After Kim Kardashian Reveals North West's Awkward Question"
  ]
 }
