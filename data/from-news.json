@@ -1,8 +1,18 @@
 {
- "at": "2026-12-06T01:44:29.449Z",
+ "at": "2026-12-06T02:46:01.612Z",
  "checked": [
   {
    "name": "Daniss_Jenkins",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Meg_Ryan",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Derrick_White",
    "added": true,
    "note": "Sport"
   },
@@ -12,12 +22,37 @@
    "note": "Film"
   },
   {
-   "name": "Payton_Pritchard",
+   "name": "Vincent_Leclerc",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Carles_Gil",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Brent_Burns",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Holland_Roden",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jackson_Blake",
    "added": true,
    "note": "Sport"
   },
   {
    "name": "Nico_Daws",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Payton_Pritchard",
    "added": true,
    "note": "Sport"
   },
@@ -28,11 +63,6 @@
   },
   {
    "name": "Owen_McCown",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Derrick_White",
    "added": true,
    "note": "Sport"
   },
@@ -657,26 +687,6 @@
    "note": "Sport"
   },
   {
-   "name": "Adem_Bona",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Corey_Kispert",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Mason_Marchment",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Vetrimaaran",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -743,6 +753,11 @@
   },
   {
    "name": "Critics Choice Awards",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "We Hope",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -878,11 +893,6 @@
   },
   {
    "name": "Guest Performer",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Backstreet Boys",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1135,31 +1145,6 @@
    "name": "Julia Roberts",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Chris Hemsworth",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Harrison Ford",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Goldie Hawn",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Patrick Mahomes",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Cynthia Erivo",
-   "added": false,
-   "note": "already in the monthly list"
   },
   {
    "name": "Charlie Sheen",
@@ -1510,11 +1495,6 @@
    "name": "Kyra Sedgwick",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Angie Martinez",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Jesse Eisenberg",
@@ -1887,9 +1867,34 @@
    "note": "Film"
   },
   {
-   "name": "Kurt Russell",
+   "name": "Chris Hemsworth",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "Harrison Ford",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Goldie Hawn",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Patrick Mahomes",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Cynthia Erivo",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Kurt Russell",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Bruno Mars",
