@@ -1,6 +1,71 @@
 {
- "at": "2026-12-06T19:12:22.258Z",
+ "at": "2026-12-06T20:24:31.021Z",
  "checked": [
+  {
+   "name": "Kelsey_Grammer",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Chaz_Mostert",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Maddie_Ingoldsby",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Nick_Woltemade",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Paul_Simon",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Keon_Coleman",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jontay_Porter",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Hrithik_Roshan",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Will_Ferrell",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Andrei_Iosivas",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Hayley_Atwell",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Ja'Marr_Chase",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Carson_Schwesinger",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Jameson_Williams",
    "added": true,
@@ -8,11 +73,6 @@
   },
   {
    "name": "Drake_London",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Chaz_Mostert",
    "added": true,
    "note": "Sport"
   },
@@ -160,11 +220,6 @@
    "name": "Teddy_Sheringham",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Kelsey_Grammer",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Phil_Parkinson",
@@ -737,32 +792,12 @@
    "note": "Film"
   },
   {
-   "name": "Matt_Guerrieri",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "James_Hagens",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Matthew_Tkachuk",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Akira_Schmid",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Russell_Martin_(footballer)",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Contenders International",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Contenders Documentary",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -812,17 +847,32 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Strictly Come Dancing",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Strictly Come",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Come Dancing",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Play Rocky",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Award Winners",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Out Of",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Contenders Documentary",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -932,16 +982,6 @@
    "note": "Film"
   },
   {
-   "name": "Anne Hathaway",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Zendaya",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "John Malkovich",
    "added": true,
    "note": "Film"
@@ -1002,16 +1042,6 @@
    "note": "Film"
   },
   {
-   "name": "Dolly Parton",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Nicole Kidman",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Judi Dench",
    "added": true,
    "note": "Film"
@@ -1028,11 +1058,6 @@
   },
   {
    "name": "Matt Damon",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Zoë Kravitz",
    "added": true,
    "note": "Film"
   },
@@ -1062,17 +1087,17 @@
    "note": "Music"
   },
   {
-   "name": "Madonna",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Julia Roberts",
    "added": true,
    "note": "Film"
   },
   {
    "name": "Gracie Abrams",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Al Jardine",
    "added": true,
    "note": "Music"
   },
@@ -1100,11 +1125,6 @@
    "name": "Idris Elba",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Adéla",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "David Fincher",
@@ -1177,9 +1197,9 @@
    "note": "Music"
   },
   {
-   "name": "Beyoncé",
+   "name": "Curry Barker",
    "added": true,
-   "note": "Music"
+   "note": "Film"
   },
   {
    "name": "Miranda Cosgrove",
@@ -1242,6 +1262,11 @@
    "note": "Music"
   },
   {
+   "name": "Mark Ruffalo",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Nicole Scherzinger",
    "added": true,
    "note": "Film"
@@ -1260,6 +1285,11 @@
    "name": "Drake (musician)",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "David Corenswet",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Emma Corrin",
@@ -1305,11 +1335,6 @@
    "name": "Aretha Franklin",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Elisabeth Moss",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Don Toliver",
@@ -1392,6 +1417,11 @@
    "note": "Sport"
   },
   {
+   "name": "Paul Giamatti",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Kate Bush",
    "added": true,
    "note": "Music"
@@ -1410,11 +1440,6 @@
    "name": "Tyrese Maxey",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "David Krumholtz",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Jack White",
@@ -1437,11 +1462,6 @@
    "note": "Sport"
   },
   {
-   "name": "Brandi Carlile",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Ruth Madeley",
    "added": true,
    "note": "Film"
@@ -1460,11 +1480,6 @@
    "name": "Brooks Nader",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Kenneth Walker III",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Emmitt Smith",
@@ -1547,29 +1562,14 @@
    "note": "Music"
   },
   {
-   "name": "Al Jardine",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "David Corenswet",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Phil Lord",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Tim Cunningham",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Curry Barker",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Sabrina Carpenter",
@@ -1595,16 +1595,6 @@
    "name": "Cynthia Erivo",
    "added": false,
    "note": "already in the monthly list"
-  },
-  {
-   "name": "Mark Ruffalo",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Paul Giamatti",
-   "added": true,
-   "note": "Film"
   }
  ]
 }
