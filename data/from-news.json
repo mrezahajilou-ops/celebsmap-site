@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T12:13:23.916Z",
+ "at": "2026-12-06T13:26:34.480Z",
  "checked": [
   {
    "name": "Alex_Dunne",
@@ -17,17 +17,47 @@
    "note": "Music"
   },
   {
-   "name": "Shaik_Rasheed",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Chaz_Mostert",
    "added": true,
    "note": "Sport"
   },
   {
+   "name": "Anthony_Joshua",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Arvid_Lindblad",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Kylie_Jenner",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "DeVonta_Smith",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Graham_Alexander",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Ronaldo_(Brazilian_footballer)",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Nikita_Kucherov",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Shaik_Rasheed",
    "added": true,
    "note": "Sport"
   },
@@ -667,36 +697,6 @@
    "note": "Music"
   },
   {
-   "name": "Rhian_Brewster",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Ethan_Mbappé",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jodie_Sweetin",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Emiliano_Martínez",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Kent_Hughes_(ice_hockey)",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Dan_Burn",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -792,11 +792,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Russell Brand",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Robert Pattinson",
    "added": true,
    "note": "Film"
@@ -863,11 +858,6 @@
   },
   {
    "name": "Jack Lowden",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Dakota Johnson",
    "added": true,
    "note": "Film"
   },
@@ -980,6 +970,11 @@
    "name": "Awkwafina",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "AJ Odudu",
+   "added": true,
+   "note": "Media"
   },
   {
    "name": "Matthew Rhys",
@@ -1152,6 +1147,11 @@
    "note": "Film"
   },
   {
+   "name": "Ms. Rachel",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Tom Sturridge",
    "added": true,
    "note": "Film"
@@ -1218,18 +1218,18 @@
   },
   {
    "name": "Paris Jackson",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Carly Rae Jepsen",
-   "added": true,
-   "note": "Music"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Lacey Turner",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Dani Dyer",
@@ -1507,26 +1507,6 @@
    "note": "Sport"
   },
   {
-   "name": "Anuel AA",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Jadarian Price",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Marlyne Barrett",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Ms. Rachel",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Bo Bragason",
    "added": true,
    "note": "Film"
@@ -1552,9 +1532,24 @@
    "note": "Film"
   },
   {
+   "name": "Anuel AA",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Jadarian Price",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Marlyne Barrett",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Michael Giles",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Bijan Robinson",
@@ -1643,11 +1638,6 @@
   },
   {
    "name": "Phil Lord",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Keith Skues",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },

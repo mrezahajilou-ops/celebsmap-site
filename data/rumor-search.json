@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T13:14:18.612Z",
+ "at": "2026-12-06T13:33:22.829Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -15,7 +15,7 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 7
+   "found": 8
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
@@ -26,8 +26,8 @@
    "found": 10
   }
  ],
- "fromTrustedOutlets": 22,
- "fromPersonSearches": 48,
+ "fromTrustedOutlets": 23,
+ "fromPersonSearches": 47,
  "keptOnRadar": 38,
  "sample": [
   "Cosmopolitan | Who Is Emma Watson’s Ex-Boyfriend, Gonzalo Hevia Baillères? He’s an Heir to a Billion-Dollar Company",
@@ -36,7 +36,7 @@
   "Complex | Kendall Jenner Denies Lewis Hamilton Romance Rumors on 'The Kardashians’",
   "People.com | Kendall & Kylie Jenner Talk Parents' Split, Dating Rumors",
   "The Times of India | Kendall Jenner addresses Lewis Hamilton dating rumors years later as his relationship with Kim Kardashian",
-  "Yahoo | Kendall Jenner Shuts Down Lewis Hamilton Dating Rumors After Kim Kardashian Reveals North West's Awkward Question",
-  "People.com | Brooks Nader Does Not Approve of Sister Sarah Jane Nader Dating Pete Davidson: ‘She Has to Figure It Out’ (Exclusive)"
+  "Yahoo | Kim Kardashian & Kendall Jenner Address Lewis Hamilton Dating Rumors",
+  "Yahoo | Kendall Jenner Shuts Down Lewis Hamilton Dating Rumors After Kim Kardashian Reveals North West's Awkward Question"
  ]
 }
