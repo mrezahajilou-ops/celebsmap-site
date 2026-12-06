@@ -1,6 +1,61 @@
 {
- "at": "2026-12-06T16:50:29.774Z",
+ "at": "2026-12-06T18:00:36.662Z",
  "checked": [
+  {
+   "name": "Luca_Williams-Barnett",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Montez_Sweat",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Denzel_Dumfries",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Dominic_Solanke",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Percy_Tau",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "James_Maddison",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Aurélien_Tchouaméni",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jamie_Redknapp",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Slade_Nagle",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Gary_Neville",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Katie_George_(cricketer)",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Tee_Higgins",
    "added": true,
@@ -12,7 +67,27 @@
    "note": "Music"
   },
   {
-   "name": "Luca_Williams-Barnett",
+   "name": "Teddy_Sheringham",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Kelsey_Grammer",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Phil_Parkinson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Denzel_Boston",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Andy_Robertson",
    "added": true,
    "note": "Sport"
   },
@@ -30,11 +105,6 @@
    "name": "Stephen_Mulhern",
    "added": true,
    "note": "Media"
-  },
-  {
-   "name": "Aurélien_Tchouaméni",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Rasikh_Salam",
@@ -662,46 +732,6 @@
    "note": "Film"
   },
   {
-   "name": "Thomas_Frank_(football_manager)",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Ibrahim_Mbaye",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Bryan_Mbeumo",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Isack_Hadjar",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Leny_Yoro",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Vinod_Kambli",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Andrey_Santos",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Darian_Mensah",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -712,12 +742,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Concrete Land",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Award Winners",
+   "name": "Hunger Games",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -747,17 +772,22 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Trump Names",
+   "name": "Winners List",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Press Secretary",
+   "name": "Updating Live",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Hunger Games",
+   "name": "Costume Designer",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Contenders Film",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -787,6 +817,16 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Concrete Land",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Award Winners",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Free Online",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -808,16 +848,6 @@
   },
   {
    "name": "Moral Victory",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Documentary Award Winners",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Documentary Award",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -882,11 +912,6 @@
    "note": "Film"
   },
   {
-   "name": "Brad Pitt",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Jack Lowden",
    "added": true,
    "note": "Film"
@@ -908,6 +933,11 @@
   },
   {
    "name": "Glenn Close",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Druski",
    "added": true,
    "note": "Film"
   },
@@ -935,21 +965,6 @@
    "name": "Dolly Parton",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Leonardo DiCaprio",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Ryan Gosling",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Delta Goodrem",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Nicole Kidman",
@@ -1063,11 +1078,6 @@
   },
   {
    "name": "Michael Caine",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Denzel Washington",
    "added": true,
    "note": "Film"
   },
@@ -1202,6 +1212,11 @@
    "note": "Film"
   },
   {
+   "name": "Drake (musician)",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Emma Corrin",
    "added": true,
    "note": "Film"
@@ -1232,6 +1247,11 @@
    "note": "Film"
   },
   {
+   "name": "Billie Jean King",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Peter Gabriel",
    "added": true,
    "note": "Film"
@@ -1242,19 +1262,9 @@
    "note": "Music"
   },
   {
-   "name": "Zack Snyder",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Aretha Franklin",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Jeffrey Dean Morgan",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Elisabeth Moss",
@@ -1262,17 +1272,7 @@
    "note": "Film"
   },
   {
-   "name": "Bill Nighy",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Don Toliver",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Jim Morrison",
    "added": true,
    "note": "Music"
   },
@@ -1310,11 +1310,6 @@
    "name": "Jesse Eisenberg",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Klay Thompson",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Keith Richards",
@@ -1372,11 +1367,6 @@
    "note": "Sport"
   },
   {
-   "name": "Noel Gallagher",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Kate Bush",
    "added": true,
    "note": "Music"
@@ -1422,11 +1412,6 @@
    "note": "Film"
   },
   {
-   "name": "Shawn Levy",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Jack White",
    "added": true,
    "note": "Music"
@@ -1447,32 +1432,12 @@
    "note": "Sport"
   },
   {
-   "name": "Nick Robinson (American actor)",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Barry Manilow",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Jaime Pressly",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Brandi Carlile",
    "added": true,
    "note": "Music"
   },
   {
    "name": "Ruth Madeley",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Tony Gilroy",
    "added": true,
    "note": "Film"
   },
@@ -1495,16 +1460,6 @@
    "name": "Kenneth Walker III",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Bo Bragason",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Sam Esmail",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Emmitt Smith",
@@ -1557,44 +1512,44 @@
    "note": "Music"
   },
   {
-   "name": "Drake (musician)",
+   "name": "Emmy Rossum",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Duffy (singer)",
    "added": true,
    "note": "Music"
   },
   {
-   "name": "Duffy (singer)",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Ava DuVernay",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Cecil B. DeMille",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Kennedy (commentator)",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Oscar (footballer, born 1991)",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Dolly Alderton",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Andrew Watt",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Andrew Haigh",
@@ -1643,11 +1598,6 @@
   },
   {
    "name": "Goldie Hawn",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Patrick Mahomes",
    "added": false,
    "note": "already in the monthly list"
   },
