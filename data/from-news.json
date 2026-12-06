@@ -1,8 +1,33 @@
 {
- "at": "2026-12-06T13:26:34.480Z",
+ "at": "2026-12-06T14:38:49.757Z",
  "checked": [
   {
-   "name": "Alex_Dunne",
+   "name": "Annie_Crummer",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Amber_Barrett",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Tee_Higgins",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Régis_Le_Bris",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Luke_O'Nien",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "David_Moyes",
    "added": true,
    "note": "Sport"
   },
@@ -12,12 +37,12 @@
    "note": "Sport"
   },
   {
-   "name": "Annie_Crummer",
+   "name": "Chaz_Mostert",
    "added": true,
-   "note": "Music"
+   "note": "Sport"
   },
   {
-   "name": "Chaz_Mostert",
+   "name": "Alex_Dunne",
    "added": true,
    "note": "Sport"
   },
@@ -652,51 +677,6 @@
    "note": "Sport"
   },
   {
-   "name": "Will_Lankshear",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Anuel_AA",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Bradley_Barcola",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jordan_Archer",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Ally_McCoist",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Josh_Acheampong",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Marco_Palestra",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Moisés_Caicedo",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jaafar_Jackson",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -752,6 +732,26 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "La Monte Young",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "La Monte",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Monte Young",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Peter Gabriel",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Free Online",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -773,11 +773,6 @@
   },
   {
    "name": "Moral Victory",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Latin Music",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -858,6 +853,11 @@
   },
   {
    "name": "Jack Lowden",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Anthony Ippolito",
    "added": true,
    "note": "Film"
   },
@@ -1092,11 +1092,6 @@
    "note": "Music"
   },
   {
-   "name": "Ozzy Osbourne",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Courteney Cox",
    "added": true,
    "note": "Film"
@@ -1193,18 +1188,18 @@
   },
   {
    "name": "Patrick Schwarzenegger",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Julianne Moore",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Drake (musician)",
-   "added": true,
-   "note": "Music"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Emma Corrin",
@@ -1215,21 +1210,6 @@
    "name": "Travis Knight",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Paris Jackson",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Carly Rae Jepsen",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Lacey Turner",
-   "added": false,
-   "note": "no page-view data"
   },
   {
    "name": "Dani Dyer",
@@ -1325,11 +1305,6 @@
    "name": "Keith Richards",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Jimmy Kimmel",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Savannah Guthrie",
@@ -1522,14 +1497,14 @@
    "note": "Sport"
   },
   {
-   "name": "Kelly Osbourne",
+   "name": "Ike Barinholtz",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Ike Barinholtz",
+   "name": "Michael Giles",
    "added": true,
-   "note": "Film"
+   "note": "Music"
   },
   {
    "name": "Anuel AA",
@@ -1547,39 +1522,39 @@
    "note": "Film"
   },
   {
-   "name": "Michael Giles",
+   "name": "Paris Jackson",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Carly Rae Jepsen",
    "added": true,
    "note": "Music"
   },
   {
    "name": "Bijan Robinson",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Macklemore",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Jon Batiste",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Adewale Akinnuoye-Agbaje",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Zac Brown",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Chelsea Handler",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Duffy (singer)",
@@ -1588,16 +1563,6 @@
   },
   {
    "name": "Ava DuVernay",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Chloe Kim",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Byron Allen",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1643,11 +1608,6 @@
   },
   {
    "name": "Tim Cunningham",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Seth Rogen",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
