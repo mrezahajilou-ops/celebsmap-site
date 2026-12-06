@@ -1,12 +1,12 @@
 {
- "checkedAt": "2026-12-06T23:34:02.951Z",
+ "checkedAt": "2026-12-06T23:47:38.788Z",
  "ok": true,
  "fail": [],
  "warn": [
-  "18897 files, close to Cloudflare's 20,000 limit"
+  "18902 files, close to Cloudflare's 20,000 limit"
  ],
- "files": 18897,
- "urls": 8120,
+ "files": 18902,
+ "urls": 8125,
  "stars": 9517,
  "current": 687,
  "tracked": 6687,
@@ -17,12 +17,6 @@
  "peakUrls": 8320,
  "peakStars": 9517,
  "history": [
-  {
-   "at": "2026-12-06T09:23:06.798Z",
-   "urls": 8310,
-   "stars": 9456,
-   "tracked": 7075
-  },
   {
    "at": "2026-12-06T09:36:13.038Z",
    "urls": 8313,
@@ -374,6 +368,12 @@
   {
    "at": "2026-12-06T23:34:02.951Z",
    "urls": 8120,
+   "stars": 9517,
+   "tracked": 6687
+  },
+  {
+   "at": "2026-12-06T23:47:38.788Z",
+   "urls": 8125,
    "stars": 9517,
    "tracked": 6687
   }
