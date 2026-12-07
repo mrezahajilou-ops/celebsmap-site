@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T09:18:58.280Z",
+ "at": "2026-12-07T09:37:37.071Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -15,7 +15,7 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 4
+   "found": 3
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
@@ -23,7 +23,7 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 2
+   "found": 3
   }
  ],
  "fromTrustedOutlets": 12,
@@ -33,10 +33,10 @@
   "Radio Times | The best concerts and tours coming to the UK in 2026 and 2027 – and how to get tickets",
   "Yahoo | Carlos Alcaraz’ dating rumors run rampant after he is seen with familiar face in Miami",
   "MARCA | Carlos Alcaraz, caught holding hands with Brooks Nader in Miami: the images that rekindle the romance rumors",
-  "MARCA | Patrick Mahomes' brother, Jackson, shares a surprise update on his relationship with influencer Shyanne Blankenship",
   "Just Jared | Brooks Nader & Carlos Alcaraz Spark Dating Rumors Again After Reported Sighting Together in Miami",
   "MARCA | Taylor Swift fuels baby rumors again as fans read into her latest fashion choice",
-  "The Independent | Paedophile who abused two boys at David Jason’s home says ‘sorry’ to actor",
-  "Page Six | Taylor Swift sends fans into meltdown with surprise appearance amid pregnancy speculation"
+  "The Independent | Paedophile who abused boys at David Jason’s home says ‘sorry’ to actor",
+  "Page Six | Taylor Swift sends fans into meltdown with surprise appearance amid pregnancy speculation",
+  "The Times of India | When Dharmendra tried to stop Meena Kumari from drinking alcohol when she was having a troubled marriage,"
  ]
 }

@@ -1,16 +1,6 @@
 {
- "at": "2026-12-07T08:18:49.827Z",
+ "at": "2026-12-07T09:31:05.343Z",
  "checked": [
-  {
-   "name": "Max_Hurleman",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jaylen_Warren",
-   "added": true,
-   "note": "Sport"
-  },
   {
    "name": "Ivan_Demidov",
    "added": true,
@@ -22,12 +12,42 @@
    "note": "Sport"
   },
   {
+   "name": "Roberto_De_Zerbi",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Nick_Frost",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jamie_Dornan",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Amy_Hunt",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Pat_Ahern_(director)",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Jaylen_Warren",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Ruby_Rose",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Roberto_De_Zerbi",
+   "name": "Max_Hurleman",
    "added": true,
    "note": "Sport"
   },
@@ -40,11 +60,6 @@
    "name": "Sam_Wood",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Pat_Ahern_(director)",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Lee_Ho-jae_(actor)",
@@ -832,21 +847,6 @@
    "note": "Film"
   },
   {
-   "name": "Sebastian_Stan",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Sandra_Bullock",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Michelle_Keegan",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Contenders Documentary",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -873,11 +873,6 @@
   },
   {
    "name": "Hunger Games",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -923,6 +918,26 @@
   },
   {
    "name": "Vought Rising",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Save His Father",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Save His",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "His Father",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "La Scala",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -978,11 +993,6 @@
   },
   {
    "name": "Play Rocky",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Out Of",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1122,11 +1132,6 @@
    "note": "Film"
   },
   {
-   "name": "Judi Dench",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Kim Kardashian",
    "added": true,
    "note": "Film"
@@ -1202,21 +1207,6 @@
    "note": "Film"
   },
   {
-   "name": "Taylor Sheridan",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Michael Caine",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Lana Del Rey",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
    "name": "Colin Jost",
    "added": true,
    "note": "Film"
@@ -1265,6 +1255,16 @@
    "name": "Miranda Cosgrove",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "John Wayne",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Mick Jagger",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Ms. Rachel",
@@ -1325,11 +1325,6 @@
    "name": "Elijah Wood",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Carly Rae Jepsen",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Dani Dyer",
@@ -1562,17 +1557,27 @@
    "note": "Film"
   },
   {
-   "name": "John Wayne",
+   "name": "Taylor Sheridan",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Mick Jagger",
+   "name": "Michael Caine",
    "added": true,
-   "note": "Music"
+   "note": "Film"
+  },
+  {
+   "name": "Lana Del Rey",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Emmy Rossum",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Alan Jackson",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   }
