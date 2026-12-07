@@ -1,6 +1,41 @@
 {
- "at": "2026-12-07T09:31:05.343Z",
+ "at": "2026-12-07T10:33:33.252Z",
  "checked": [
+  {
+   "name": "Jamie_Dornan",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Thapelo_Maseko",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Penélope_Cruz",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Marcelo_Allende",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Immanuel_Quickley",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Emma_Hayes",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Pat_Ahern_(director)",
+   "added": true,
+   "note": "Music"
+  },
   {
    "name": "Ivan_Demidov",
    "added": true,
@@ -12,17 +47,7 @@
    "note": "Sport"
   },
   {
-   "name": "Roberto_De_Zerbi",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Nick_Frost",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Jamie_Dornan",
    "added": true,
    "note": "Film"
   },
@@ -32,9 +57,9 @@
    "note": "Sport"
   },
   {
-   "name": "Pat_Ahern_(director)",
+   "name": "Roberto_De_Zerbi",
    "added": true,
-   "note": "Music"
+   "note": "Sport"
   },
   {
    "name": "Jaylen_Warren",
@@ -842,11 +867,6 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Saif_Ali_Khan",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Contenders Documentary",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -873,6 +893,11 @@
   },
   {
    "name": "Hunger Games",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Miles Morales",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -907,17 +932,12 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Road House",
+   "name": "Updating Live",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Release Date",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Vought Rising",
+   "name": "Wrong Universe",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1077,6 +1097,11 @@
    "note": "Film"
   },
   {
+   "name": "Olivia Wilde",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Anthony Ippolito",
    "added": true,
    "note": "Film"
@@ -1132,6 +1157,16 @@
    "note": "Film"
   },
   {
+   "name": "Delta Goodrem",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Jack Nicholson",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Kim Kardashian",
    "added": true,
    "note": "Film"
@@ -1167,11 +1202,6 @@
    "note": "Film"
   },
   {
-   "name": "Julia Roberts",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Al Jardine",
    "added": true,
    "note": "Music"
@@ -1187,11 +1217,6 @@
    "note": "Sport"
   },
   {
-   "name": "Milo Ventimiglia",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Britney Spears",
    "added": true,
    "note": "Music"
@@ -1203,6 +1228,16 @@
   },
   {
    "name": "David Fincher",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Taylor Sheridan",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Michael Caine",
    "added": true,
    "note": "Film"
   },
@@ -1228,18 +1263,18 @@
   },
   {
    "name": "Jahmyr Gibbs",
-   "added": true,
-   "note": "Sport"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Sebastian Stan",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Justin Bieber",
-   "added": true,
-   "note": "Music"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Curry Barker",
@@ -1372,11 +1407,6 @@
    "note": "Music"
   },
   {
-   "name": "Ranveer Singh",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Cliff Richard",
    "added": true,
    "note": "Music"
@@ -1507,11 +1537,6 @@
    "note": "Music"
   },
   {
-   "name": "Ava DuVernay",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Xavier Samuel",
    "added": true,
    "note": "Film"
@@ -1557,17 +1582,12 @@
    "note": "Film"
   },
   {
-   "name": "Taylor Sheridan",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Michael Caine",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Lana Del Rey",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Bill Nighy",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
