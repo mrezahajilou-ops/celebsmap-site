@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T11:51:21.844Z",
+ "at": "2026-12-07T12:04:33.145Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -11,7 +11,7 @@
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
-   "found": 0
+   "error": "Error: HTTP 429"
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
