@@ -32,12 +32,14 @@ const ym = (d) => [d.getUTCFullYear(), String(d.getUTCMonth() + 1).padStart(2, "
 
 // Instance-of values that make something a film or a series.
 const FILM = new Set(["Q11424", "Q24862", "Q229390", "Q202866", "Q506240", "Q1257444", "Q20650540", "Q93204", "Q130232", "Q645928", "Q842256", "Q24869", "Q52207399", "Q17517379", "Q319221", "Q188473", "Q157394", "Q471839", "Q1054574", "Q622548", "Q200092", "Q959790", "Q2321734", "Q1200678"]);
-const SERIES = new Set(["Q5398426", "Q15416", "Q1259759", "Q581714", "Q63952888", "Q526877", "Q21191270", "Q3464665", "Q117467246", "Q1366112", "Q7725310", "Q1137034", "Q24856", "Q2484376", "Q20937557", "Q1983062"]);
-const kindOf = (isa) => isa.some(q => SERIES.has(q)) ? "tv" : isa.some(q => FILM.has(q)) ? "movie" : null;
+const SERIES = new Set(["Q5398426", "Q15416", "Q1259759", "Q581714", "Q63952888", "Q526877", "Q21191270", "Q3464665", "Q117467246", "Q1366112", "Q7725310", "Q1137034", "Q2484376", "Q20937557", "Q1983062"]);
+// Franchises, film series and list articles are not titles.
+const NOT = new Set(["Q24856", "Q13406463", "Q196600", "Q1192080", "Q17517379"]);
+const kindOf = (isa) => isa.some(q => NOT.has(q)) ? null : isa.some(q => SERIES.has(q)) ? "tv" : isa.some(q => FILM.has(q)) ? "movie" : null;
 
 const old = await read("data/titles.json", { titles: [] });
 // Runs every round, but only does the work every 3 hours (or when the list is new).
-if (old.updated && Date.now() - Date.parse(old.updated) < 3 * 36e5 && old.titles.length) { console.log("titles: fresh enough, skipping"); process.exit(0); }
+if (old.v === 2 && old.updated && Date.now() - Date.parse(old.updated) < 3 * 36e5 && old.titles.length) { console.log("titles: fresh enough, skipping"); process.exit(0); }
 console.log("titles: room for", MAX, "title pages (repository has", files, "files)");
 const oldBy = Object.fromEntries(old.titles.map(t => [t.id, t]));
 const people = (await read("data/people.json", { people: [] })).people;
@@ -103,7 +105,8 @@ await loadEntities([...refs], "labels%7Csitelinks");
 const lab = (q) => ent[q]?.labels?.en?.value || null;
 const byPersonId = Object.fromEntries(people.map(p => [p.id, p.slug]));
 const val = (c) => c?.mainsnak?.datavalue?.value;
-const year = (c) => (val(c)?.time || "").slice(1, 11);
+// Dates: full day when Wikidata has it, otherwise just the year ("2002-00-00" -> "2002").
+const year = (c) => { const v = val(c); const t = (v?.time || "").slice(1, 11); if (!t) return ""; return (v.precision || 11) >= 11 && !/-00/.test(t) ? t : t.slice(0, 4); };
 const usd = (p, e) => { const cs = claim(e, p).filter(c => (val(c)?.unit || "").endsWith("/Q4917")); if (!cs.length) return null; return Math.max(...cs.map(c => Math.abs(+val(c).amount))) || null; };
 
 // 5. Details, Wikipedia summary and headlines (one request each, time-boxed; old data kept when short of time).
@@ -111,7 +114,7 @@ let detailed = 0, newsDone = 0;
 const out = [];
 for (const t of keep) {
   const e = ent[t.id], o = oldBy[t.id] || {};
-  const dates = claim(e, "P577").map(year).filter(d => /^\d{4}-\d\d-\d\d$/.test(d)).sort();
+  const dates = claim(e, "P577").map(year).filter(d => /^\d{4}(-\d\d-\d\d)?$/.test(d)).sort((a, b) => a.slice(0, 4).localeCompare(b.slice(0, 4)) || b.length - a.length || a.localeCompare(b));
   const dur = claim(e, "P2047").map(val).find(v => v && /Q7727$/.test(v.unit || ""));
   const scores = [];
   for (const c of claim(e, "P444")) {
@@ -135,6 +138,8 @@ for (const t of keep) {
     awards: P(e, "P166").map(lab).filter(Boolean).slice(0, 12), noms: P(e, "P1411").length, wins: P(e, "P166").length,
     d30: t.d30, days: t.days || o.days || [], series12: o.series12 || [], s12At: o.s12At || null, extract: o.extract || "", news: o.news || [], newsAt: o.newsAt || null, sumAt: o.sumAt || null
   };
+  if (!item.date && !item.start && !item.cast.length && !item.genres.length) continue;   // nothing to show
+  if (/^list of /i.test(item.name)) continue;
   out.push(item);
 }
 // Wikipedia summary: refreshed every 7 days.
@@ -161,5 +166,5 @@ for (const t of out.slice(0, 40)) {
 }
 // Unique slugs.
 const seen = {}; for (const t of out) { if (seen[t.slug]) t.slug += "-" + t.id.toLowerCase(); seen[t.slug] = 1; }
-await writeFile("data/titles.json", JSON.stringify({ updated: new Date().toISOString(), titles: out }) + "\n");
+await writeFile("data/titles.json", JSON.stringify({ v: 2, updated: new Date().toISOString(), titles: out }) + "\n");
 console.log(`titles: ${out.length} kept (movies ${out.filter(t => t.kind === "movie").length}, series ${out.filter(t => t.kind === "tv").length}), ${detailed} summaries, ${newsDone} headline searches, ${Math.round((Date.now() - start) / 1000)} s`);

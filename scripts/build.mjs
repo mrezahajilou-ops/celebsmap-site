@@ -614,7 +614,7 @@ const onDay = (md) => dated.filter(p => p.born.slice(5) === md).sort(byViews);
 // ---------- Movies, TV and actors ----------
 {
   const movies = TITLES.filter(t => t.kind === "movie").sort((a, b) => b.d30 - a.d30), shows = TITLES.filter(t => t.kind === "tv").sort((a, b) => b.d30 - a.d30);
-  const daysTo = (d) => d ? Math.round((Date.parse(d) - Date.parse(todayISO)) / 864e5) : null;
+  const daysTo = (d) => d && d.length === 10 ? Math.round((Date.parse(d) - Date.parse(todayISO)) / 864e5) : null;
   const row = (t, sub) => `<a class="row" href="${tUrl(t)}"><span class="who"><b>${esc(t.name)}</b><small>${esc(sub)}</small></span></a>`;
   const genreLists = (list) => { const g = {}; for (const t of list) for (const x of t.genres.slice(0, 2)) (g[x] ||= []).push(t); return Object.entries(g).filter(([, v]) => v.length >= 3).sort((a, b) => b[1].length - a[1].length).slice(0, 8); };
   const hub = async (path, kind, list, title, desc, h1, intro) => {
