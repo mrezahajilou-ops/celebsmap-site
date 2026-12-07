@@ -39,7 +39,7 @@ const kindOf = (isa) => isa.some(q => NOT.has(q)) ? null : isa.some(q => SERIES.
 
 const old = await read("data/titles.json", { titles: [] });
 // Runs every round, but only does the work every 3 hours (or when the list is new).
-if (old.v === 3 && old.updated && Date.now() - Date.parse(old.updated) < 3 * 36e5 && old.titles.length) { console.log("titles: fresh enough, skipping"); process.exit(0); }
+if (old.v === 4 && old.updated && Date.now() - Date.parse(old.updated) < 3 * 36e5 && old.titles.length) { console.log("titles: fresh enough, skipping"); process.exit(0); }
 console.log("titles: room for", MAX, "title pages (repository has", files, "files)");
 const oldBy = Object.fromEntries(old.titles.map(t => [t.id, t]));
 const people = (await read("data/people.json", { people: [] })).people;
@@ -68,13 +68,20 @@ for (let i = 0; i < arts.length && left() > 60e3; i += 50) {
 // Credits of the most searched people: their Wikidata ids are not stored, so they are looked up by label later only if room is left.
 const ent = {};
 async function loadEntities(ids, props = "claims%7Clabels%7Cdescriptions%7Csitelinks", reserve = 30e3) {
+  // Wikidata refuses the whole request when one id in it no longer exists, so a failed batch is split and retried.
+  const fetchBatch = async (ids) => {
+    try {
+      const r = await getJson(`https://www.wikidata.org/w/api.php?format=json&action=wbgetentities&props=${props}&languages=en&sitefilter=enwiki&ids=${ids.join("%7C")}`, 2);
+      if (r.error) throw new Error(r.error.code || "error");
+      for (const [q, v] of Object.entries(r.entities || {})) if (!v.missing) ent[q] = { ...(ent[q] || {}), ...v };
+    } catch (e) { if (ids.length > 1 && left() > reserve) { const h = Math.ceil(ids.length / 2); await fetchBatch(ids.slice(0, h)); await fetchBatch(ids.slice(h)); } }
+  };
   const need = [...new Set(ids)].filter(q => q && !(ent[q] && (props.includes("claims") ? ent[q].claims : ent[q].labels)));
   const batches = []; for (let i = 0; i < need.length; i += 50) batches.push(need.slice(i, i + 50));
   let b = 0;
   await Promise.all(Array.from({ length: 3 }, async () => {
     while (b < batches.length && left() > reserve) {
-      const ids = batches[b++];
-      try { const r = await getJson(`https://www.wikidata.org/w/api.php?format=json&action=wbgetentities&props=${props}&languages=en&sitefilter=enwiki&ids=${ids.join("%7C")}`); for (const [q, v] of Object.entries(r.entities || {})) ent[q] = { ...(ent[q] || {}), ...v }; } catch (e) {}
+      await fetchBatch(batches[b++]);
     }
   }));
 }
@@ -115,7 +122,7 @@ await loadEntities([...refs].filter(q => !ent[q]?.labels), "labels%7Csitelinks",
 console.log("titles: names fetched for", [...refs].filter(q => ent[q]?.labels?.en).length, "of", refs.size, "in", Math.round((Date.now() - labelsFrom) / 1000), "s");
 const lab = (q) => ent[q]?.labels?.en?.value || null;
 // "The Odyssey (2026 film)" -> "The Odyssey"; the year and type are shown separately.
-const cleanName = (n) => n.replace(/\s*\((\d{4} )?([A-Za-z]+ )?(film|movie|TV series|television series|miniseries|series|TV program)\)$/i, "").trim();
+const cleanName = (n) => n.replace(/\s*\((\d{4} )?([A-Za-z]+ )?(film|movie|TV series|television series|miniseries|series|TV program)\)/gi, "").replace(/\s+/g, " ").trim();
 const byPersonId = Object.fromEntries(people.map(p => [p.id, p.slug]));
 const val = (c) => c?.mainsnak?.datavalue?.value;
 // Dates: full day when Wikidata has it, otherwise just the year ("2002-00-00" -> "2002").
@@ -179,5 +186,5 @@ for (const t of out.slice(0, 40)) {
 }
 // Unique slugs.
 const seen = {}; for (const t of out) { if (seen[t.slug]) t.slug += "-" + t.id.toLowerCase(); seen[t.slug] = 1; }
-await writeFile("data/titles.json", JSON.stringify({ v: 3, updated: new Date().toISOString(), titles: out }) + "\n");
+await writeFile("data/titles.json", JSON.stringify({ v: 4, updated: new Date().toISOString(), titles: out }) + "\n");
 console.log(`titles: ${out.length} kept (movies ${out.filter(t => t.kind === "movie").length}, series ${out.filter(t => t.kind === "tv").length}), ${detailed} summaries, ${newsDone} headline searches, ${Math.round((Date.now() - start) / 1000)} s`);
