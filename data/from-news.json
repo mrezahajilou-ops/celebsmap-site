@@ -1,13 +1,8 @@
 {
- "at": "2026-12-07T05:54:44.157Z",
+ "at": "2026-12-07T07:06:43.352Z",
  "checked": [
   {
    "name": "Jaylen_Warren",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Max_Hurleman",
    "added": true,
    "note": "Sport"
   },
@@ -18,6 +13,31 @@
   },
   {
    "name": "Brook_Lopez",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Lee_Ho-jae_(actor)",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Sam_Wood",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Ryan_Reynolds",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Apriel_Smith",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Max_Hurleman",
    "added": true,
    "note": "Sport"
   },
@@ -70,11 +90,6 @@
    "name": "Brandon_Ingram",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Lee_Ho-jae_(actor)",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Vasily_Podkolzin",
@@ -400,11 +415,6 @@
    "name": "Carson_Schwesinger",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Ryan_Reynolds",
-   "added": false,
-   "note": "already in the monthly list"
   },
   {
    "name": "Ja'Marr_Chase",
@@ -827,17 +837,12 @@
    "note": "Media"
   },
   {
-   "name": "Meghan,_Duchess_of_Sussex",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Contenders International",
+   "name": "Contenders Documentary",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Contenders Documentary",
+   "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -993,11 +998,6 @@
   },
   {
    "name": "Loving Care",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Free Online",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1177,11 +1177,6 @@
    "note": "Film"
   },
   {
-   "name": "Gracie Abrams",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Al Jardine",
    "added": true,
    "note": "Music"
@@ -1283,18 +1278,18 @@
   },
   {
    "name": "John Wayne",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Mick Jagger",
-   "added": true,
-   "note": "Music"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Emmy Rossum",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Ms. Rachel",
@@ -1380,6 +1375,11 @@
    "name": "Billie Jean King",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Guitarricadelafuente",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Peter Gabriel",
@@ -1557,11 +1557,6 @@
    "note": "Film"
   },
   {
-   "name": "Kevin Godley",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Oscar (footballer, born 1991)",
    "added": true,
    "note": "Sport"
@@ -1582,6 +1577,11 @@
    "note": "Film"
   },
   {
+   "name": "Kevin Godley",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "La Monte Young",
    "added": true,
    "note": "Music"
@@ -1590,11 +1590,6 @@
    "name": "Tim Cunningham",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Guitarricadelafuente",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Chris Hemsworth",
