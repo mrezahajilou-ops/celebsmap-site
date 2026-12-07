@@ -495,7 +495,11 @@ await simple("/live/", "Live: the celebrities and shows people are searching rig
 ${liveEvents.filter(e => !liveNow.includes(e)).length ? `<h2 style="margin-top:36px">Earlier this week</h2><ul class="nlist">${liveEvents.filter(e => !liveNow.includes(e)).slice(0, 60).map(e => `<li class="nrow"><a class="nt" href="${e.url}">Why ${e.day === todayISO ? "is" : "was"} ${esc(e.name)} trending?</a><span class="meta">${niceDate(e.day)}${e.g ? ` · ${gfmt(e.g)} searches` : ""}</span></li>`).join("")}</ul>` : ""}
 ${saBox()}`, { mod: liveData.updated || todayISO });
 for (const pth of ["/live/"]) lastmod[pth] = (liveData.updated || todayISO).slice(0, 10);
-await writeFile("data/fresh-urls.json", JSON.stringify(explainers.filter(e => Date.now() - Date.parse(e.pub) < 48 * 36e5).map(e => SITE + e.u)) + "\n");
+{ // New film and series pages are announced too, so search engines find them the day they appear.
+  let known = ""; try { known = await readFile("sitemap.xml", "utf8"); } catch {}
+  const newTitles = known ? TITLES.map(t => tUrl(t)).filter(u => !known.includes(`${SITE}${u}<`)).slice(0, 40) : [];
+  await writeFile("data/fresh-urls.json", JSON.stringify([...explainers.filter(e => Date.now() - Date.parse(e.pub) < 48 * 36e5).map(e => SITE + e.u), ...newTitles.map(u => SITE + u)]) + "\n");
+}
 
 // Weeks (Monday to Sunday), built from the daily snapshots.
 const weekKey = (D) => { const d = new Date(D + "T00:00:00Z"), dow = (d.getUTCDay() + 6) % 7; d.setUTCDate(d.getUTCDate() - dow + 3); const y = d.getUTCFullYear(), w = 1 + Math.round(((d - Date.UTC(y, 0, 4)) / 864e5 - 3 + ((new Date(Date.UTC(y, 0, 4)).getUTCDay() + 6) % 7)) / 7); return `${y}-W${String(w).padStart(2, "0")}`; };
@@ -702,11 +706,14 @@ ${alsoCast.length ? `<div><h2>Same faces, other titles</h2><div class="cols one"
   // Actors hub.
   const actors = current.filter(p => p.cat === "Film"), rising = actors.filter(p => p.spike >= 3 && p.day >= 5000).sort((a, b) => b.spike - a.spike).slice(0, 12);
   const inTitles = Object.entries(titlesOf).map(([sl, ts]) => [bySlugAll[sl], ts]).filter(([p]) => p && p.cat === "Film").sort((a, b) => b[1].reduce((s, t) => s + t.d30, 0) - a[1].reduce((s, t) => s + t.d30, 0)).slice(0, 24);
+  // On the actors page a person is described by what people know them from right now, not by a first-listed job such as "model".
+  const actLine = (p) => { const t = (titlesOf[p.slug] || [])[0]; return t ? `${t.name} (${tYear(t)})` : (p.occ.find(o => /actor|actress/.test(o)) || occOf(p)); };
+  const acard = (p) => `<a class="pcard" href="${url(p)}">${face(p, "md")}<b>${esc(p.name)}</b><small>${esc(actLine(p))}${p.rank ? ` · #${p.rank}` : ""}</small></a>`;
   await simple("/actors/", "Actors people are searching right now: the most searched and fastest rising", `The most searched actors this month${actors.length ? `: ${actors.slice(0, 3).map(p => p.name).join(", ")}` : ""}, the fastest rising names, and the actors in the most searched films and series.`, "Actors", "The actors people are looking up most, who is rising fastest today, and who is in the films and series everyone is searching.",
-    `<div class="pgrid">${actors.slice(0, 12).map(card).join("")}</div>
+    `<div class="pgrid">${actors.slice(0, 12).map(acard).join("")}</div>
 ${rising.length ? `<h2 style="margin-top:38px">Rising today</h2><div class="cols">${rising.map(p => prow(p, `${num(p.day)} searches yesterday · ${p.spike >= 10 ? Math.round(p.spike) : p.spike}× usual`)).join("")}</div>` : ""}
 ${inTitles.length ? `<h2 style="margin-top:38px">In the films and series people are searching</h2><div class="cols">${inTitles.map(([p, ts]) => prow(p, ts.slice(0, 2).map(t => t.name).join(", "))).join("")}</div>` : ""}
-<h2 style="margin-top:38px">More actors</h2><div class="cols">${actors.slice(12, 72).map(p => prow(p, `${occOf(p)}${p.country ? " · " + p.country : ""}`)).join("")}</div>
+<h2 style="margin-top:38px">More actors</h2><div class="cols">${actors.slice(12, 72).map(p => prow(p, `${actLine(p)}${p.country ? " · " + p.country : ""}`)).join("")}</div>
 <p class="hint" style="margin-top:22px"><a href="/movies/">Movies →</a> · <a href="/tv/">TV series →</a> · <a href="/film/">All film &amp; TV people →</a></p>`, { mod: people.updated });
 }
 
