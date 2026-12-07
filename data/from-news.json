@@ -1,15 +1,50 @@
 {
- "at": "2026-12-06T22:48:00.015Z",
+ "at": "2026-12-06T23:59:30.156Z",
  "checked": [
   {
-   "name": "Kevin_Godley",
+   "name": "Paul_Simon",
    "added": true,
    "note": "Music"
   },
   {
-   "name": "Drake_Maye",
+   "name": "Harrison_Wallace_III",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Kurt_Warner",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Michael_McIntyre",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Liam_Lawson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Kelly_Cates",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Toby_Alderweireld",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Steven_Stamkos",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Kevin_Godley",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Chaz_Mostert",
@@ -17,7 +52,32 @@
    "note": "Sport"
   },
   {
-   "name": "Mack_Hollins",
+   "name": "Justin_Jefferson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Drake_Maye",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Conor_Coady",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Alperen_Şengün",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Kyle_Kuzma",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "DeMario_Douglas",
    "added": true,
    "note": "Sport"
   },
@@ -27,17 +87,12 @@
    "note": "Sport"
   },
   {
-   "name": "Paul_Simon",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Liam_Lawson",
+   "name": "Jacque_Vaughn",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "Conor_Coady",
+   "name": "Mack_Hollins",
    "added": true,
    "note": "Sport"
   },
@@ -113,11 +168,6 @@
   },
   {
    "name": "Caleb_Douglas",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Harrison_Wallace_III",
    "added": true,
    "note": "Sport"
   },
@@ -767,36 +817,6 @@
    "note": "Media"
   },
   {
-   "name": "Marlyne_Barrett",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Iago_Aspas",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Billie_Jean_King",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Roméo_Lavia",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Alexander_Ovechkin",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Katie_Chan",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -812,17 +832,57 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "See Buildings Fall",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "See Buildings",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Buildings Fall",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Like Lightning",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Game Online",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Costume Designer",
+   "name": "Updating Live",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Updating Live",
+   "name": "British Independent Film",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "British Independent",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Independent Film",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Winners List",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Costume Designer",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -852,6 +912,11 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Award Winners",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Strictly Come Dancing",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -872,17 +937,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Award Winners",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Out Of",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Winners List",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -972,6 +1027,11 @@
    "note": "Music"
   },
   {
+   "name": "Miley Cyrus",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Ella Langley",
    "added": true,
    "note": "Music"
@@ -1047,12 +1107,12 @@
    "note": "Film"
   },
   {
-   "name": "Judi Dench",
+   "name": "Dolly Parton",
    "added": true,
    "note": "Film"
   },
   {
-   "name": "Meghann Fahy",
+   "name": "Judi Dench",
    "added": true,
    "note": "Film"
   },
@@ -1312,6 +1372,11 @@
    "note": "Music"
   },
   {
+   "name": "Luke Grimes",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Don Toliver",
    "added": true,
    "note": "Music"
@@ -1392,11 +1457,6 @@
    "note": "Film"
   },
   {
-   "name": "Kate Bush",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "David Benavidez",
    "added": true,
    "note": "Sport"
@@ -1415,11 +1475,6 @@
    "name": "Usher (musician)",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "David E. Kelley",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Chip Kelly",
@@ -1517,42 +1572,27 @@
    "note": "Film"
   },
   {
-   "name": "La Monte Young",
+   "name": "Kevin Godley",
    "added": true,
    "note": "Music"
   },
   {
+   "name": "La Monte Young",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Phil Lord",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Tim Cunningham",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Luke Grimes",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Kevin (footballer, born 2003)",
-   "added": true,
-   "note": "Sport"
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Chris Hemsworth",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Harrison Ford",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
-   "name": "Cynthia Erivo",
    "added": false,
    "note": "already in the monthly list"
   }
