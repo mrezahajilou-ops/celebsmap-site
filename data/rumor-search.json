@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T16:59:54.019Z",
+ "at": "2026-12-07T17:12:48.663Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -23,12 +23,12 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 0
+   "found": 1
   }
  ],
- "fromTrustedOutlets": 11,
- "fromPersonSearches": 12,
- "keptOnRadar": 36,
+ "fromTrustedOutlets": 12,
+ "fromPersonSearches": 13,
+ "keptOnRadar": 37,
  "sample": [
   "Yahoo Finance | The New York Times plans to buy film review site Letterboxd for $330 million",
   "Yahoo | Carlos Alcaraz’ dating rumors run rampant after he is seen with familiar face in Miami",
