@@ -1,13 +1,13 @@
 {
- "at": "2026-12-07T05:16:26.200Z",
+ "at": "2026-12-07T05:29:43.542Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "error": "Error: HTTP 429"
+   "found": 0
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
-   "error": "Error: HTTP 429"
+   "found": 1
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
@@ -15,7 +15,7 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "error": "Error: HTTP 429"
+   "found": 4
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
@@ -26,17 +26,17 @@
    "found": 3
   }
  ],
- "fromTrustedOutlets": 8,
+ "fromTrustedOutlets": 13,
  "fromPersonSearches": 48,
  "keptOnRadar": 45,
  "sample": [
+  "Radio Times | The best concerts and tours coming to the UK in 2026 and 2027 – and how to get tickets",
+  "Yahoo | Carlos Alcaraz’ dating rumors run rampant after he is seen with familiar face in Miami",
+  "MARCA | Carlos Alcaraz, caught holding hands with Brooks Nader in Miami: the images that rekindle the romance rumors",
+  "MARCA | Patrick Mahomes' brother, Jackson, shares a surprise update on his relationship with influencer Shyanne Blankenship",
+  "Just Jared | Brooks Nader & Carlos Alcaraz Spark Dating Rumors Again After Reported Sighting Together in Miami",
   "MARCA | Taylor Swift fuels baby rumors again as fans read into her latest fashion choice",
   "The Independent | Paedophile who abused boys at David Jason’s home says ‘sorry’ to actor",
-  "The Times of India | When Dharmendra tried to stop Meena Kumari from drinking alcohol when she was having a troubled marriage,",
-  "Page Six | Taylor Swift sends fans into meltdown with surprise appearance amid pregnancy speculation",
-  "Us Weekly | Inside Pink and Carey Hart’s Split: What Led to the Couple Calling It Quits After 20 Years of Marriage",
-  "BBC | Strictly Come Dancing 2026 celebrity contestants confirmed",
-  "Radio Times | Strictly Come Dancing 2026 line-up: Confirmed cast of celebrities for new episodes",
-  "Just Jared | Brooks Nader & Carlos Alcaraz Spark Dating Rumors Again After Reported Sighting Together in Miami"
+  "The Times of India | When Dharmendra tried to stop Meena Kumari from drinking alcohol when she was having a troubled marriage,"
  ]
 }
