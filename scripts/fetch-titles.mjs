@@ -112,6 +112,8 @@ const keep = pool.filter(t => t.d30).sort((x, y) => y.d30 - x.d30).slice(0, MAX)
 
 // 4. Labels for everything the pages show.
 const P = (e, p) => ids(e, p);
+// English label, or the English Wikipedia title when the label is blank (it happens, e.g. after vandalism).
+const lab = (q) => ent[q]?.labels?.en?.value || (ent[q]?.sitelinks?.enwiki?.title || "").replace(/\s*\([^)]*\)$/, "") || null;
 // Names in priority order: directors and lead cast first, then the rest, so a short time budget never loses the important ones.
 const refs = new Set();
 const pass = (props, n) => { for (const t of keep) { const e = ent[t.id]; for (const p of props) for (const q of P(e, p).slice(0, n)) refs.add(q); } };
@@ -120,8 +122,6 @@ for (const t of keep) for (const c of claim(ent[t.id], "P444")) { const q = c.qu
 const labelsFrom = Date.now();
 await loadEntities([...refs].filter(q => !ent[q]?.labels && !ent[q]?.sitelinks), "labels%7Csitelinks", 15e3);
 console.log("titles: names fetched for", [...refs].filter(q => lab(q)).length, "of", refs.size, "in", Math.round((Date.now() - labelsFrom) / 1000), "s");
-// English label, or the English Wikipedia title when the label is blank (it happens, e.g. after vandalism).
-const lab = (q) => ent[q]?.labels?.en?.value || (ent[q]?.sitelinks?.enwiki?.title || "").replace(/\s*\([^)]*\)$/, "") || null;
 // "The Odyssey (2026 film)" -> "The Odyssey"; the year and type are shown separately.
 const cleanName = (n) => n.replace(/\s*\((\d{4} )?([A-Za-z]+ )?(film|movie|TV series|television series|miniseries|series|TV program)\)/gi, "").replace(/\s+/g, " ").trim();
 const byPersonId = Object.fromEntries(people.map(p => [p.id, p.slug]));
