@@ -103,6 +103,8 @@ const refs = new Set();
 for (const t of keep) { const e = ent[t.id]; for (const p of ["P136", "P57", "P58", "P161", "P495", "P364", "P272", "P750", "P449", "P144", "P155", "P156", "P179", "P86", "P166", "P1411", "P162", "P344", "P725", "P4969", "P5028"]) for (const q of P(e, p).slice(0, p === "P161" ? 18 : 10)) refs.add(q); for (const c of claim(e, "P444")) { const q = c.qualifiers?.P447?.[0]?.datavalue?.value?.id; if (q) refs.add(q); } }
 await loadEntities([...refs], "labels%7Csitelinks");
 const lab = (q) => ent[q]?.labels?.en?.value || null;
+// "The Odyssey (2026 film)" -> "The Odyssey"; the year and type are shown separately.
+const cleanName = (n) => n.replace(/\s*\((\d{4} )?([A-Za-z]+ )?(film|movie|TV series|television series|miniseries|series|TV program)\)$/i, "").trim();
 const byPersonId = Object.fromEntries(people.map(p => [p.id, p.slug]));
 const val = (c) => c?.mainsnak?.datavalue?.value;
 // Dates: full day when Wikidata has it, otherwise just the year ("2002-00-00" -> "2002").
@@ -128,7 +130,7 @@ for (const t of keep) {
   const names = (p, n) => P(e, p).slice(0, n).map(lab).filter(Boolean);
   const rel = (p) => { const q = P(e, p)[0]; return q && lab(q) ? { id: q, n: lab(q), w: ent[q]?.sitelinks?.enwiki?.title || null } : null; };
   const item = {
-    id: t.id, wiki: t.wiki, kind: t.kind, name: lab(t.id) || t.wiki.replace(/_/g, " "), slug: o.slug || slugify((lab(t.id) || t.wiki).replace(/\s*\((film|TV series|miniseries)\)$/i, "") + (t.kind === "movie" && dates[0] ? "-" + dates[0].slice(0, 4) : t.kind === "tv" ? "-series" : "")),
+    id: t.id, wiki: t.wiki, kind: t.kind, name: cleanName(lab(t.id) || t.wiki.replace(/_/g, " ")), slug: o.slug || slugify(cleanName(lab(t.id) || t.wiki.replace(/_/g, " ")) + (t.kind === "movie" && dates[0] ? "-" + dates[0].slice(0, 4) : t.kind === "tv" ? "-series" : "")),
     desc: e.descriptions?.en?.value || "", date: dates[0] || null, end: claim(e, "P582").map(year)[0] || null, start: claim(e, "P580").map(year)[0] || null,
     mins: dur ? Math.round(+dur.amount) : null, seasons: +val(claim(e, "P2437")[0])?.amount || null, episodes: +val(claim(e, "P1113")[0])?.amount || null,
     genres: names("P136", 4), country: names("P495", 3), lang: names("P364", 2), studio: names("P272", 3), dist: names("P750", 2), network: names("P449", 2),
