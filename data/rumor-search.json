@@ -1,9 +1,9 @@
 {
- "at": "2026-12-07T16:46:45.837Z",
+ "at": "2026-12-07T16:59:54.019Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 0
+   "found": 1
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
@@ -26,17 +26,17 @@
    "found": 0
   }
  ],
- "fromTrustedOutlets": 10,
+ "fromTrustedOutlets": 11,
  "fromPersonSearches": 12,
  "keptOnRadar": 36,
  "sample": [
+  "Yahoo Finance | The New York Times plans to buy film review site Letterboxd for $330 million",
   "Yahoo | Carlos Alcaraz’ dating rumors run rampant after he is seen with familiar face in Miami",
   "MARCA | Carlos Alcaraz, caught holding hands with Brooks Nader in Miami: the images that rekindle the romance rumors",
   "E! News | Pamela Anderson Reveals Where She Stands With Liam Neeson After Brief Romance",
   "Just Jared | Brooks Nader & Carlos Alcaraz Spark Dating Rumors Again After Reported Sighting Together in Miami",
   "MARCA | Taylor Swift fuels baby rumors again as fans read into her latest fashion choice",
   "The Independent | Paedophile who abused boys at David Jason’s home says ‘sorry’ to actor",
-  "The Times of India | When Dharmendra tried to stop Meena Kumari from drinking alcohol when she was having a troubled marriage,",
-  "E! News | Dolly Parton’s Sister Slams Claim She’s “Living Off” Multi-Million Dollar Fortune"
+  "The Times of India | When Dharmendra tried to stop Meena Kumari from drinking alcohol when she was having a troubled marriage,"
  ]
 }
