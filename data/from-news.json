@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T01:10:02.976Z",
+ "at": "2026-12-07T02:22:19.973Z",
  "checked": [
   {
    "name": "Ricky_Ponting",
@@ -7,12 +7,72 @@
    "note": "Sport"
   },
   {
-   "name": "Jaylen_Warren",
+   "name": "Ziaire_Williams",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jennie_Garth",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Jaquan_Brisker",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jared_McCain",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Danielle_Hunter",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Trey_Lyles",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "AJ_Dybantsa",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Rui_Hachimura",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Nathan_Fillion",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Tim_Stützle",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Will_Anderson_Jr.",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Michael_Porter_Jr.",
    "added": true,
    "note": "Sport"
   },
   {
    "name": "Roman_Wilson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jaylen_Warren",
    "added": true,
    "note": "Sport"
   },
@@ -762,46 +822,6 @@
    "note": "Sport"
   },
   {
-   "name": "Brent_Burns",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Holland_Roden",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Jackson_Blake",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Nico_Daws",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Isaiah_Joe",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Owen_McCown",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Olivia_Smith_(soccer)",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Véronique_Cloutier",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -813,11 +833,6 @@
   },
   {
    "name": "Hunger Games",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Possible Love",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -843,6 +858,11 @@
   },
   {
    "name": "Game Online",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Possible Love",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -895,26 +915,6 @@
    "name": "Saturday Sessions",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Starring Olivia De",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Starring Olivia",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Olivia De",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Xavier Samuel",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Critics Association",
@@ -1132,6 +1132,11 @@
    "note": "Film"
   },
   {
+   "name": "Max Verstappen",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Judi Dench",
    "added": true,
    "note": "Film"
@@ -1225,11 +1230,6 @@
    "name": "Colin Jost",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Billy Ray Cyrus",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Lady Gaga",
@@ -1402,11 +1402,6 @@
    "note": "Film"
   },
   {
-   "name": "Chris Brown",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Cliff Richard",
    "added": true,
    "note": "Music"
@@ -1482,11 +1477,6 @@
    "note": "Music"
   },
   {
-   "name": "Usher (musician)",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Ruth Madeley",
    "added": true,
    "note": "Film"
@@ -1500,11 +1490,6 @@
    "name": "Brooks Nader",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Emmitt Smith",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Ike Barinholtz",
@@ -1542,6 +1527,11 @@
    "note": "Film"
   },
   {
+   "name": "Xavier Samuel",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Kennedy (commentator)",
    "added": true,
    "note": "Film"
@@ -1555,11 +1545,6 @@
    "name": "Dolly Alderton",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Jadarian Price",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Andrew Watt",
@@ -1587,9 +1572,29 @@
    "note": "Film"
   },
   {
+   "name": "Kyle Whittingham",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Kalen DeBoer",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Curt Cignetti",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Chris Hemsworth",
    "added": false,
    "note": "already in the monthly list"
+  },
+  {
+   "name": "Elijah Wood",
+   "added": true,
+   "note": "Film"
   }
  ]
 }
