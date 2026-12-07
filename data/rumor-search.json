@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T04:05:33.440Z",
+ "at": "2026-12-07T04:18:37.309Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -23,12 +23,12 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 2
+   "found": 3
   }
  ],
- "fromTrustedOutlets": 11,
- "fromPersonSearches": 51,
- "keptOnRadar": 42,
+ "fromTrustedOutlets": 12,
+ "fromPersonSearches": 52,
+ "keptOnRadar": 43,
  "sample": [
   "Radio Times | The best concerts and tours coming to the UK in 2026 and 2027 – and how to get tickets",
   "Yahoo | Carlos Alcaraz’ dating rumors run rampant after he is seen with familiar face in Miami",
