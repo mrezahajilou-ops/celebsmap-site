@@ -1,33 +1,18 @@
 {
- "at": "2026-12-07T04:44:09.274Z",
+ "at": "2026-12-07T05:54:44.157Z",
  "checked": [
-  {
-   "name": "Max_Hurleman",
-   "added": true,
-   "note": "Sport"
-  },
   {
    "name": "Jaylen_Warren",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "Renata_Fast",
+   "name": "Max_Hurleman",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "DeMar_DeRozan",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jamal_Murray",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Marlin_Klein",
+   "name": "Ivan_Demidov",
    "added": true,
    "note": "Sport"
   },
@@ -37,7 +22,27 @@
    "note": "Sport"
   },
   {
+   "name": "Renata_Fast",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "De'Andre_Hunter",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jamal_Murray",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "DeMar_DeRozan",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Marlin_Klein",
    "added": true,
    "note": "Sport"
   },
@@ -827,46 +832,6 @@
    "note": "Film"
   },
   {
-   "name": "Chase_Wouters",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Cedric_Coward",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "José_Benavidez_Jr.",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Aliss_Islam",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Brian_Mendoza",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Russell_Wilson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Isaiah_Stewart",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Ty_Pennington",
-   "added": true,
-   "note": "Media"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -898,11 +863,6 @@
   },
   {
    "name": "Hunger Games",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Game Online",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -948,11 +908,6 @@
   },
   {
    "name": "Vought Rising",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Saturday Sessions",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1007,17 +962,17 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
+   "name": "Game Online",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Out Of",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Violent Night",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Contenders Film",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1048,21 +1003,6 @@
   },
   {
    "name": "Debut Feature",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Championship Game Online",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Championship Game",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Moral Victory",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1285,6 +1225,11 @@
    "name": "Michael Caine",
    "added": true,
    "note": "Film"
+  },
+  {
+   "name": "Lana Del Rey",
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Colin Jost",
@@ -1582,22 +1527,17 @@
    "note": "Music"
   },
   {
+   "name": "Jontay Porter",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Phil Foden",
    "added": true,
    "note": "Sport"
   },
   {
    "name": "Anuel AA",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Kevin Godley",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Lana Del Rey",
    "added": true,
    "note": "Music"
   },
@@ -1617,39 +1557,44 @@
    "note": "Film"
   },
   {
+   "name": "Kevin Godley",
+   "added": true,
+   "note": "Music"
+  },
+  {
    "name": "Oscar (footballer, born 1991)",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Dolly Alderton",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Andrew Watt",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Marlyne Barrett",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "La Monte Young",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Tim Cunningham",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Guitarricadelafuente",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Chris Hemsworth",
