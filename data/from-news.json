@@ -1,23 +1,38 @@
 {
- "at": "2026-12-07T10:33:33.252Z",
+ "at": "2026-12-07T11:45:27.346Z",
  "checked": [
-  {
-   "name": "Jamie_Dornan",
-   "added": true,
-   "note": "Film"
-  },
   {
    "name": "Thapelo_Maseko",
    "added": true,
    "note": "Sport"
   },
   {
-   "name": "Penélope_Cruz",
-   "added": false,
-   "note": "already in the monthly list"
+   "name": "Adam_Hills",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Emma_Hayes",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Connor_Barron",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Pat_Cash",
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Marcelo_Allende",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Luuk_de_Jong",
    "added": true,
    "note": "Sport"
   },
@@ -27,14 +42,19 @@
    "note": "Sport"
   },
   {
-   "name": "Emma_Hayes",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Pat_Ahern_(director)",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Penélope_Cruz",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "Jamie_Dornan",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Ivan_Demidov",
@@ -473,13 +493,13 @@
   },
   {
    "name": "Carson_Schwesinger",
-   "added": true,
-   "note": "Sport"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Ja'Marr_Chase",
-   "added": true,
-   "note": "Sport"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "CJ_West",
@@ -857,16 +877,6 @@
    "note": "already in the monthly list"
   },
   {
-   "name": "Malik_Nabers",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Andrew_Garfield",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
    "name": "Contenders Documentary",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -893,6 +903,11 @@
   },
   {
    "name": "Hunger Games",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Harry Potter",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -928,6 +943,41 @@
   },
   {
    "name": "Costume Designer",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "See Full",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Andy Burnham",
+   "added": false,
+   "note": "already in the monthly list"
+  },
+  {
+   "name": "First-Place Wins",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "National Arts",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Entertainment Journalism Awards",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Entertainment Journalism",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Journalism Awards",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1262,21 +1312,6 @@
    "note": "Sport"
   },
   {
-   "name": "Jahmyr Gibbs",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Sebastian Stan",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Justin Bieber",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
    "name": "Curry Barker",
    "added": true,
    "note": "Film"
@@ -1295,11 +1330,6 @@
    "name": "John Wayne",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Mick Jagger",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Ms. Rachel",
@@ -1378,8 +1408,8 @@
   },
   {
    "name": "Guitarricadelafuente",
-   "added": true,
-   "note": "Music"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Peter Gabriel",
@@ -1415,11 +1445,6 @@
    "name": "Jesse Eisenberg",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Keith Richards",
-   "added": true,
-   "note": "Music"
   },
   {
    "name": "Savannah Guthrie",
@@ -1582,6 +1607,21 @@
    "note": "Film"
   },
   {
+   "name": "Jahmyr Gibbs",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Sebastian Stan",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Justin Bieber",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
    "name": "Lana Del Rey",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -1593,6 +1633,11 @@
   },
   {
    "name": "Emmy Rossum",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Taika Waititi",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
