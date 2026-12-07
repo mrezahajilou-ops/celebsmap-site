@@ -1,6 +1,11 @@
 {
- "at": "2026-12-07T07:06:43.352Z",
+ "at": "2026-12-07T08:18:49.827Z",
  "checked": [
+  {
+   "name": "Max_Hurleman",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Jaylen_Warren",
    "added": true,
@@ -17,12 +22,32 @@
    "note": "Sport"
   },
   {
-   "name": "Lee_Ho-jae_(actor)",
+   "name": "Ruby_Rose",
    "added": true,
    "note": "Film"
   },
   {
+   "name": "Roberto_De_Zerbi",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Lennox_Lewis",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Sam_Wood",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Pat_Ahern_(director)",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Lee_Ho-jae_(actor)",
    "added": true,
    "note": "Film"
   },
@@ -35,11 +60,6 @@
    "name": "Apriel_Smith",
    "added": true,
    "note": "Media"
-  },
-  {
-   "name": "Max_Hurleman",
-   "added": true,
-   "note": "Sport"
   },
   {
    "name": "Renata_Fast",
@@ -827,22 +847,7 @@
    "note": "Film"
   },
   {
-   "name": "Josh_Widdicombe",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Robert_Kiyosaki",
-   "added": true,
-   "note": "Media"
-  },
-  {
    "name": "Contenders Documentary",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -868,6 +873,11 @@
   },
   {
    "name": "Hunger Games",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -913,6 +923,11 @@
   },
   {
    "name": "Vought Rising",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Mediawan Strike",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -967,11 +982,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Game Online",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Out Of",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -983,26 +993,6 @@
   },
   {
    "name": "Sunday Morning",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Tender Loving Care",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Tender Loving",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Loving Care",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Debut Feature",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1213,18 +1203,18 @@
   },
   {
    "name": "Taylor Sheridan",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Michael Caine",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Lana Del Rey",
-   "added": true,
-   "note": "Music"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Colin Jost",
@@ -1275,21 +1265,6 @@
    "name": "Miranda Cosgrove",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "John Wayne",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Mick Jagger",
-   "added": false,
-   "note": "no page-view data"
-  },
-  {
-   "name": "Emmy Rossum",
-   "added": false,
-   "note": "no page-view data"
   },
   {
    "name": "Ms. Rachel",
@@ -1348,11 +1323,6 @@
   },
   {
    "name": "Elijah Wood",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Paris Jackson",
    "added": true,
    "note": "Film"
   },
@@ -1592,9 +1562,19 @@
    "note": "Film"
   },
   {
-   "name": "Chris Hemsworth",
+   "name": "John Wayne",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Mick Jagger",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Emmy Rossum",
    "added": false,
-   "note": "already in the monthly list"
+   "note": "not a tracked kind of person, or no article by that name"
   }
  ]
 }

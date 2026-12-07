@@ -1,28 +1,22 @@
 {
- "checkedAt": "2026-12-07T08:07:00.718Z",
+ "checkedAt": "2026-12-07T08:27:18.229Z",
  "ok": true,
  "fail": [],
  "warn": [
-  "19045 files, close to Cloudflare's 20,000 limit"
+  "19048 files, close to Cloudflare's 20,000 limit"
  ],
- "files": 19045,
- "urls": 8217,
- "stars": 9548,
- "current": 680,
- "tracked": 6680,
- "withPhoto": 494,
- "peopleUpdated": "2026-12-07T07:06:43.352Z",
- "newestHeadline": "2026-12-07T08:00:18.000Z",
+ "files": 19048,
+ "urls": 8201,
+ "stars": 9549,
+ "current": 663,
+ "tracked": 6663,
+ "withPhoto": 470,
+ "peopleUpdated": "2026-12-07T08:18:49.827Z",
+ "newestHeadline": "2026-12-07T08:23:32.000Z",
  "day": "2026-12-06",
  "peakUrls": 8320,
- "peakStars": 9548,
+ "peakStars": 9549,
  "history": [
-  {
-   "at": "2026-12-06T18:08:08.243Z",
-   "urls": 8002,
-   "stars": 9482,
-   "tracked": 6676
-  },
   {
    "at": "2026-12-06T18:21:05.616Z",
    "urls": 8006,
@@ -376,6 +370,12 @@
    "urls": 8217,
    "stars": 9548,
    "tracked": 6680
+  },
+  {
+   "at": "2026-12-07T08:27:18.229Z",
+   "urls": 8201,
+   "stars": 9549,
+   "tracked": 6663
   }
  ]
 }
