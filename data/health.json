@@ -1,29 +1,22 @@
 {
- "checkedAt": "2026-12-07T09:53:38.933Z",
+ "checkedAt": "2026-12-07T10:07:35.928Z",
  "ok": true,
  "fail": [],
  "warn": [
-  "10 pages with small problems: /title/xxx-2002/ (shows \"undefined\"); /title/xxx-series/ (shows \"undefined\"); /title/list-of-marvel-cinematic-universe-films-series/ (shows \"undefined\"); /title/avengers-endgame-encore-2026/ (shows \"undefined\"); /title/rocky-1976/ (shows \"undefined\")",
-  "19219 files, close to Cloudflare's 20,000 limit"
+  "19241 files, close to Cloudflare's 20,000 limit"
  ],
- "files": 19219,
- "urls": 8354,
+ "files": 19241,
+ "urls": 8346,
  "stars": 9549,
  "current": 647,
  "tracked": 6647,
  "withPhoto": 446,
  "peopleUpdated": "2026-12-07T09:31:05.343Z",
- "newestHeadline": "2026-12-07T09:51:50.000Z",
+ "newestHeadline": "2026-12-07T10:02:54.000Z",
  "day": "2026-12-06",
  "peakUrls": 8354,
  "peakStars": 9549,
  "history": [
-  {
-   "at": "2026-12-06T19:58:59.289Z",
-   "urls": 8056,
-   "stars": 9492,
-   "tracked": 6687
-  },
   {
    "at": "2026-12-06T20:12:36.766Z",
    "urls": 8058,
@@ -375,6 +368,12 @@
   {
    "at": "2026-12-07T09:53:38.933Z",
    "urls": 8354,
+   "stars": 9549,
+   "tracked": 6647
+  },
+  {
+   "at": "2026-12-07T10:07:35.928Z",
+   "urls": 8346,
    "stars": 9549,
    "tracked": 6647
   }
