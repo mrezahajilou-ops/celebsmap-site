@@ -39,7 +39,7 @@ const kindOf = (isa) => isa.some(q => NOT.has(q)) ? null : isa.some(q => SERIES.
 
 const old = await read("data/titles.json", { titles: [] });
 // Runs every round, but only does the work every 3 hours (or when the list is new).
-if (old.v === 4 && old.updated && Date.now() - Date.parse(old.updated) < 3 * 36e5 && old.titles.length) { console.log("titles: fresh enough, skipping"); process.exit(0); }
+if (old.v === 5 && old.updated && Date.now() - Date.parse(old.updated) < 3 * 36e5 && old.titles.length) { console.log("titles: fresh enough, skipping"); process.exit(0); }
 console.log("titles: room for", MAX, "title pages (repository has", files, "files)");
 const oldBy = Object.fromEntries(old.titles.map(t => [t.id, t]));
 const people = (await read("data/people.json", { people: [] })).people;
@@ -118,9 +118,10 @@ const pass = (props, n) => { for (const t of keep) { const e = ent[t.id]; for (c
 pass(["P57", "P58", "P136", "P449"], 4); pass(["P161"], 8); pass(["P272", "P750", "P495", "P364", "P155", "P156", "P179", "P144"], 3); pass(["P161"], 18); pass(["P86", "P162"], 3); pass(["P166"], 12);
 for (const t of keep) for (const c of claim(ent[t.id], "P444")) { const q = c.qualifiers?.P447?.[0]?.datavalue?.value?.id; if (q) refs.add(q); }
 const labelsFrom = Date.now();
-await loadEntities([...refs].filter(q => !ent[q]?.labels), "labels%7Csitelinks", 15e3);
-console.log("titles: names fetched for", [...refs].filter(q => ent[q]?.labels?.en).length, "of", refs.size, "in", Math.round((Date.now() - labelsFrom) / 1000), "s");
-const lab = (q) => ent[q]?.labels?.en?.value || null;
+await loadEntities([...refs].filter(q => !ent[q]?.labels && !ent[q]?.sitelinks), "labels%7Csitelinks", 15e3);
+console.log("titles: names fetched for", [...refs].filter(q => lab(q)).length, "of", refs.size, "in", Math.round((Date.now() - labelsFrom) / 1000), "s");
+// English label, or the English Wikipedia title when the label is blank (it happens, e.g. after vandalism).
+const lab = (q) => ent[q]?.labels?.en?.value || (ent[q]?.sitelinks?.enwiki?.title || "").replace(/\s*\([^)]*\)$/, "") || null;
 // "The Odyssey (2026 film)" -> "The Odyssey"; the year and type are shown separately.
 const cleanName = (n) => n.replace(/\s*\((\d{4} )?([A-Za-z]+ )?(film|movie|TV series|television series|miniseries|series|TV program)\)/gi, "").replace(/\s+/g, " ").trim();
 const byPersonId = Object.fromEntries(people.map(p => [p.id, p.slug]));
@@ -186,5 +187,5 @@ for (const t of out.slice(0, 40)) {
 }
 // Unique slugs.
 const seen = {}; for (const t of out) { if (seen[t.slug]) t.slug += "-" + t.id.toLowerCase(); seen[t.slug] = 1; }
-await writeFile("data/titles.json", JSON.stringify({ v: 4, updated: new Date().toISOString(), titles: out }) + "\n");
+await writeFile("data/titles.json", JSON.stringify({ v: 5, updated: new Date().toISOString(), titles: out }) + "\n");
 console.log(`titles: ${out.length} kept (movies ${out.filter(t => t.kind === "movie").length}, series ${out.filter(t => t.kind === "tv").length}), ${detailed} summaries, ${newsDone} headline searches, ${Math.round((Date.now() - start) / 1000)} s`);
