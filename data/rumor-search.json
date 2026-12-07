@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T08:40:13.204Z",
+ "at": "2026-12-07T08:53:10.549Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -23,10 +23,10 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 3
+   "found": 2
   }
  ],
- "fromTrustedOutlets": 13,
+ "fromTrustedOutlets": 12,
  "fromPersonSearches": 47,
  "keptOnRadar": 42,
  "sample": [
@@ -37,6 +37,6 @@
   "Just Jared | Brooks Nader & Carlos Alcaraz Spark Dating Rumors Again After Reported Sighting Together in Miami",
   "MARCA | Taylor Swift fuels baby rumors again as fans read into her latest fashion choice",
   "The Independent | Paedophile who abused two boys at David Jason’s home says ‘sorry’ to actor",
-  "The Times of India | When Dharmendra tried to stop Meena Kumari from drinking alcohol when she was having a troubled marriage,"
+  "Page Six | Taylor Swift sends fans into meltdown with surprise appearance amid pregnancy speculation"
  ]
 }
