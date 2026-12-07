@@ -1,42 +1,42 @@
 {
- "at": "2026-12-07T01:16:31.376Z",
+ "at": "2026-12-07T01:31:03.597Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 0
+   "error": "Error: HTTP 503"
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
-   "found": 1
+   "error": "Error: HTTP 503"
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
-   "found": 0
+   "error": "Error: HTTP 503"
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 7
+   "error": "Error: HTTP 503"
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 5
+   "error": "Error: HTTP 503"
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 3
+   "error": "Error: HTTP 503"
   }
  ],
- "fromTrustedOutlets": 16,
+ "fromTrustedOutlets": 0,
  "fromPersonSearches": 44,
  "keptOnRadar": 35,
  "sample": [
-  "Radio Times | The best concerts and tours coming to the UK in 2026 and 2027 – and how to get tickets",
-  "Yahoo | Carlos Alcaraz’ dating rumors run rampant after he is seen with familiar face in Miami",
-  "MARCA | Carlos Alcaraz, caught holding hands with Brooks Nader in Miami: the images that rekindle the romance rumors",
-  "Complex | Kendall Jenner Denies Lewis Hamilton Romance Rumors on 'The Kardashians’",
-  "The Times of India | Kendall Jenner addresses Lewis Hamilton dating rumors years later as his relationship with Kim Kardashian",
-  "MARCA | Patrick Mahomes' brother, Jackson, shares a surprise update on his relationship with influencer Shyanne Blankenship",
-  "Just Jared | Brooks Nader & Carlos Alcaraz Spark Dating Rumors Again After Reported Sighting Together in Miami",
-  "Just Jared | Ella Langley Debuts New Shorter Hairstyle After Cutting Her Signature Long Hair"
+  "Yahoo Sports | Dwayne Johnson sparks WWE retirement rumors with an emotional gesture at Survivor Series",
+  "Parade Magazine | Dwayne Johnson Sparks Retirement Rumors After Leaving 2 Personal Items in WWE Ring During Emotional Return",
+  "The Independent | Denis Villeneuve declines to confirm if he backed Robert Pattinson for James Bond",
+  "Yahoo Sports | “I Spoke to Aaron”: Aaron Rodgers’ Brother Shuts Down Claim That QB Wanted to Take Play Calling Away From Mike McCarthy",
+  "ABC News - Breaking News, Latest News and Videos | Florence Pugh responds to 'disturbing' plastic surgery rumors, asks people to be 'mindful'",
+  "ESPN | Steelers HC Mike McCarthy's ice cream sandwich assistant rumors debunked",
+  "Yahoo Sports | Packers rumors: Both Aaron Rodgers, Mike McCarthy tossed under bus for Green Bay breakup",
+  "Yahoo Sports | Steelers rumors: Mike McCarthy ‘humbled’ by meeting with players to ‘get petty bulls**t out of the way’ after Aaron Rodgers nonsense"
  ]
 }
