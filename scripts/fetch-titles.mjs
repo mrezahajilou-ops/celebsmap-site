@@ -39,7 +39,7 @@ const kindOf = (isa) => isa.some(q => NOT.has(q)) ? null : isa.some(q => SERIES.
 
 const old = await read("data/titles.json", { titles: [] });
 // Runs every round, but only does the work every 3 hours (or when the list is new).
-if (old.v === 2 && old.updated && Date.now() - Date.parse(old.updated) < 3 * 36e5 && old.titles.length) { console.log("titles: fresh enough, skipping"); process.exit(0); }
+if (old.v === 3 && old.updated && Date.now() - Date.parse(old.updated) < 3 * 36e5 && old.titles.length) { console.log("titles: fresh enough, skipping"); process.exit(0); }
 console.log("titles: room for", MAX, "title pages (repository has", files, "files)");
 const oldBy = Object.fromEntries(old.titles.map(t => [t.id, t]));
 const people = (await read("data/people.json", { people: [] })).people;
@@ -59,18 +59,24 @@ console.log("titles: candidate articles", cand.size);
 const arts = [...cand.keys()], qOf = {};
 for (let i = 0; i < arts.length && left() > 60e3; i += 50) {
   try {
-    const r = await getJson(`https://en.wikipedia.org/w/api.php?format=json&action=query&prop=pageprops&ppprop=wikibase_item&redirects=1&titles=${arts.slice(i, i + 50).map(encodeURIComponent).join("%7C")}`);
+    const r = await getJson(`https://en.wikipedia.org/w/api.php?format=json&action=query&prop=pageprops&ppprop=wikibase_item%7Cwikibase-shortdesc&redirects=1&titles=${arts.slice(i, i + 50).map(encodeURIComponent).join("%7C")}`);
     const norm = {}; for (const n of [...(r.query?.normalized || []), ...(r.query?.redirects || [])]) norm[n.to] = n.from;
-    for (const pg of Object.values(r.query?.pages || {})) if (pg.pageprops?.wikibase_item) { qOf[pg.title.replace(/ /g, "_")] = pg.pageprops.wikibase_item; const f = norm[pg.title]; if (f) qOf[f.replace(/ /g, "_")] = pg.pageprops.wikibase_item; }
+    // Wikipedia's short description ("2026 film by…", "American television series") filters out everything else cheaply.
+    for (const pg of Object.values(r.query?.pages || {})) if (pg.pageprops?.wikibase_item && /\b(film|movie|series|miniseries|sitcom|television|tv|anime|show|season|soap opera|serial|telenovela|drama)\b/i.test(pg.pageprops["wikibase-shortdesc"] || "") && !/\b(actor|actress|singer|rapper|player|director|producer|presenter|writer|filmmaker|comedian|character|company|studio|network|channel|franchise|list)\b/i.test(pg.pageprops["wikibase-shortdesc"] || "")) { qOf[pg.title.replace(/ /g, "_")] = pg.pageprops.wikibase_item; const f = norm[pg.title]; if (f) qOf[f.replace(/ /g, "_")] = pg.pageprops.wikibase_item; }
   } catch (e) {}
 }
 // Credits of the most searched people: their Wikidata ids are not stored, so they are looked up by label later only if room is left.
 const ent = {};
-async function loadEntities(ids, props = "claims%7Clabels%7Cdescriptions%7Csitelinks") {
-  const need = [...new Set(ids)].filter(q => q && !ent[q]);
-  for (let i = 0; i < need.length && left() > 30e3; i += 50) {
-    try { const r = await getJson(`https://www.wikidata.org/w/api.php?format=json&action=wbgetentities&props=${props}&languages=en&sitefilter=enwiki&ids=${need.slice(i, i + 50).join("%7C")}`); Object.assign(ent, r.entities || {}); } catch (e) {}
-  }
+async function loadEntities(ids, props = "claims%7Clabels%7Cdescriptions%7Csitelinks", reserve = 30e3) {
+  const need = [...new Set(ids)].filter(q => q && !(ent[q] && (props.includes("claims") ? ent[q].claims : ent[q].labels)));
+  const batches = []; for (let i = 0; i < need.length; i += 50) batches.push(need.slice(i, i + 50));
+  let b = 0;
+  await Promise.all(Array.from({ length: 3 }, async () => {
+    while (b < batches.length && left() > reserve) {
+      const ids = batches[b++];
+      try { const r = await getJson(`https://www.wikidata.org/w/api.php?format=json&action=wbgetentities&props=${props}&languages=en&sitefilter=enwiki&ids=${ids.join("%7C")}`); for (const [q, v] of Object.entries(r.entities || {})) ent[q] = { ...(ent[q] || {}), ...v }; } catch (e) {}
+    }
+  }));
 }
 await loadEntities(Object.values(qOf));
 const claim = (e, p) => (e?.claims?.[p] || []).filter(c => c.rank !== "deprecated");
@@ -99,9 +105,14 @@ const keep = pool.filter(t => t.d30).sort((x, y) => y.d30 - x.d30).slice(0, MAX)
 
 // 4. Labels for everything the pages show.
 const P = (e, p) => ids(e, p);
+// Names in priority order: directors and lead cast first, then the rest, so a short time budget never loses the important ones.
 const refs = new Set();
-for (const t of keep) { const e = ent[t.id]; for (const p of ["P136", "P57", "P58", "P161", "P495", "P364", "P272", "P750", "P449", "P144", "P155", "P156", "P179", "P86", "P166", "P1411", "P162", "P344", "P725", "P4969", "P5028"]) for (const q of P(e, p).slice(0, p === "P161" ? 18 : 10)) refs.add(q); for (const c of claim(e, "P444")) { const q = c.qualifiers?.P447?.[0]?.datavalue?.value?.id; if (q) refs.add(q); } }
-await loadEntities([...refs], "labels%7Csitelinks");
+const pass = (props, n) => { for (const t of keep) { const e = ent[t.id]; for (const p of props) for (const q of P(e, p).slice(0, n)) refs.add(q); } };
+pass(["P57", "P58", "P136", "P449"], 4); pass(["P161"], 8); pass(["P272", "P750", "P495", "P364", "P155", "P156", "P179", "P144"], 3); pass(["P161"], 18); pass(["P86", "P162"], 3); pass(["P166"], 12);
+for (const t of keep) for (const c of claim(ent[t.id], "P444")) { const q = c.qualifiers?.P447?.[0]?.datavalue?.value?.id; if (q) refs.add(q); }
+const labelsFrom = Date.now();
+await loadEntities([...refs].filter(q => !ent[q]?.labels), "labels%7Csitelinks", 15e3);
+console.log("titles: names fetched for", [...refs].filter(q => ent[q]?.labels?.en).length, "of", refs.size, "in", Math.round((Date.now() - labelsFrom) / 1000), "s");
 const lab = (q) => ent[q]?.labels?.en?.value || null;
 // "The Odyssey (2026 film)" -> "The Odyssey"; the year and type are shown separately.
 const cleanName = (n) => n.replace(/\s*\((\d{4} )?([A-Za-z]+ )?(film|movie|TV series|television series|miniseries|series|TV program)\)$/i, "").trim();
@@ -168,5 +179,5 @@ for (const t of out.slice(0, 40)) {
 }
 // Unique slugs.
 const seen = {}; for (const t of out) { if (seen[t.slug]) t.slug += "-" + t.id.toLowerCase(); seen[t.slug] = 1; }
-await writeFile("data/titles.json", JSON.stringify({ v: 2, updated: new Date().toISOString(), titles: out }) + "\n");
+await writeFile("data/titles.json", JSON.stringify({ v: 3, updated: new Date().toISOString(), titles: out }) + "\n");
 console.log(`titles: ${out.length} kept (movies ${out.filter(t => t.kind === "movie").length}, series ${out.filter(t => t.kind === "tv").length}), ${detailed} summaries, ${newsDone} headline searches, ${Math.round((Date.now() - start) / 1000)} s`);

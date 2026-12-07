@@ -46,9 +46,9 @@ jobs:
         continue-on-error: true
         timeout-minutes: 8
       - name: Movies and TV series (every 3 hours, size adapts to Cloudflare's file limit)
-        run: node scripts/fetch-titles.mjs 150 7
+        run: node scripts/fetch-titles.mjs 150 9
         continue-on-error: true
-        timeout-minutes: 9
+        timeout-minutes: 12
       - name: Film, TV and music credits (a time-boxed batch per refresh)
         if: steps.due.outputs.people == 'true'
         run: node scripts/fetch-works.mjs 6
