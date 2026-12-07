@@ -1,8 +1,58 @@
 {
- "at": "2026-12-07T11:45:27.346Z",
+ "at": "2026-12-07T12:56:56.045Z",
  "checked": [
   {
+   "name": "Luuk_de_Jong",
+   "added": true,
+   "note": "Sport"
+  },
+  {
    "name": "Thapelo_Maseko",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Stefanos_Tsitsipas",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Adrienne_Maloof",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Vogue_Williams",
+   "added": true,
+   "note": "Media"
+  },
+  {
+   "name": "Eileen_Gleeson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Justin_Hartley",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Ayesha_Curry",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Larry_Bird",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Najmul_Hossain_Shanto",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Lungi_Ngidi",
    "added": true,
    "note": "Sport"
   },
@@ -28,11 +78,6 @@
   },
   {
    "name": "Marcelo_Allende",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Luuk_de_Jong",
    "added": true,
    "note": "Sport"
   },
@@ -493,13 +538,13 @@
   },
   {
    "name": "Carson_Schwesinger",
-   "added": false,
-   "note": "no page-view data"
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "Ja'Marr_Chase",
-   "added": false,
-   "note": "no page-view data"
+   "added": true,
+   "note": "Sport"
   },
   {
    "name": "CJ_West",
@@ -748,18 +793,18 @@
   },
   {
    "name": "Mike_Evans_(wide_receiver)",
-   "added": true,
-   "note": "Sport"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Stephen_Mulhern",
-   "added": true,
-   "note": "Media"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Rasikh_Salam",
-   "added": true,
-   "note": "Sport"
+   "added": false,
+   "note": "no page-view data"
   },
   {
    "name": "Connor_Murphy",
@@ -857,26 +902,6 @@
    "note": "Sport"
   },
   {
-   "name": "Nikita_Kucherov",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Shaik_Rasheed",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Robbie_Avila",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jim_Caviezel",
-   "added": false,
-   "note": "already in the monthly list"
-  },
-  {
    "name": "Contenders Documentary",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -903,6 +928,11 @@
   },
   {
    "name": "Hunger Games",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Updating Live",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -982,11 +1012,6 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Updating Live",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
    "name": "Wrong Universe",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -1038,11 +1063,6 @@
   },
   {
    "name": "Full Winners",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Award Winners",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1217,11 +1237,6 @@
    "note": "Film"
   },
   {
-   "name": "Kim Kardashian",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Brock Purdy",
    "added": true,
    "note": "Sport"
@@ -1252,14 +1267,14 @@
    "note": "Film"
   },
   {
+   "name": "Julia Roberts",
+   "added": true,
+   "note": "Film"
+  },
+  {
    "name": "Al Jardine",
    "added": true,
    "note": "Music"
-  },
-  {
-   "name": "Rihanna",
-   "added": true,
-   "note": "Film"
   },
   {
    "name": "Carlos Alcaraz",
@@ -1272,22 +1287,12 @@
    "note": "Music"
   },
   {
-   "name": "Idris Elba",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "David Fincher",
    "added": true,
    "note": "Film"
   },
   {
    "name": "Taylor Sheridan",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Michael Caine",
    "added": true,
    "note": "Film"
   },
@@ -1310,6 +1315,16 @@
    "name": "Rio Ngumoha",
    "added": true,
    "note": "Sport"
+  },
+  {
+   "name": "Jahmyr Gibbs",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Sebastian Stan",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Curry Barker",
@@ -1357,11 +1372,6 @@
    "note": "Film"
   },
   {
-   "name": "Nicole Scherzinger",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Samuel L. Jackson",
    "added": true,
    "note": "Film"
@@ -1405,11 +1415,6 @@
    "name": "Billie Jean King",
    "added": true,
    "note": "Sport"
-  },
-  {
-   "name": "Guitarricadelafuente",
-   "added": false,
-   "note": "no page-view data"
   },
   {
    "name": "Peter Gabriel",
@@ -1465,6 +1470,11 @@
    "name": "Roger Waters",
    "added": true,
    "note": "Music"
+  },
+  {
+   "name": "Ruby Rose",
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Jennifer Hudson",
@@ -1603,18 +1613,13 @@
   },
   {
    "name": "Tim Cunningham",
-   "added": true,
-   "note": "Film"
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Jahmyr Gibbs",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Sebastian Stan",
-   "added": true,
-   "note": "Film"
+   "name": "Guitarricadelafuente",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
   },
   {
    "name": "Justin Bieber",
@@ -1643,6 +1648,11 @@
   },
   {
    "name": "Alan Jackson",
+   "added": true,
+   "note": "Music"
+  },
+  {
+   "name": "Bernie Taupin",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   }
