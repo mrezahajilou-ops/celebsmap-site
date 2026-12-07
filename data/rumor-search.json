@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T12:31:31.952Z",
+ "at": "2026-12-07T12:44:43.414Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,14 +19,14 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "error": "Error: HTTP 429"
+   "found": 5
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 4
+   "found": 2
   }
  ],
- "fromTrustedOutlets": 7,
+ "fromTrustedOutlets": 10,
  "fromPersonSearches": 45,
  "keptOnRadar": 40,
  "sample": [
@@ -34,9 +34,9 @@
   "MARCA | Carlos Alcaraz, caught holding hands with Brooks Nader in Miami: the images that rekindle the romance rumors",
   "Just Jared | Brooks Nader & Carlos Alcaraz Spark Dating Rumors Again After Reported Sighting Together in Miami",
   "MARCA | Taylor Swift fuels baby rumors again as fans read into her latest fashion choice",
+  "The Independent | Paedophile who abused boys at David Jason’s home says ‘sorry’ to actor",
   "Page Six | Taylor Swift sends fans into meltdown with surprise appearance amid pregnancy speculation",
-  "BBC | Strictly Come Dancing 2026 celebrity contestants confirmed",
-  "Sky Sports | Transfer Centre LIVE! Football transfer news, updates and rumours",
-  "Yahoo Sports | Dwayne Johnson sparks WWE retirement rumors with an emotional gesture at Survivor Series"
+  "The Times of India | When Dharmendra tried to stop Meena Kumari from drinking alcohol when she was having a troubled marriage,",
+  "Us Weekly | Inside Pink and Carey Hart’s Split: What Led to the Couple Calling It Quits After 20 Years of Marriage"
  ]
 }
