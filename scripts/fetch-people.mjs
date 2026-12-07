@@ -30,12 +30,13 @@ console.log("names seen in recent headlines, to check:", extraTitles.length, ext
 // backfill and the "always" list (each adds a page and photos); people in today's news are still added.
 const { execSync } = await import("node:child_process");
 let fileCount = 0; try { fileCount = +execSync("git ls-files | wc -l").toString().trim(); } catch (e) {}
-const full = fileCount > 18000;
+const full = fileCount > 18000, stop = fileCount > 19300;
 if (full) console.log(`file budget: ${fileCount} files, near Cloudflare's 20,000 limit - no backfill this round`);
 // data/always.json: household names the site should have a profile for even when they are not in the news.
 const always = JSON.parse(await readFile("data/always.json", "utf8").catch(() => "[]")), knownWiki = new Set(old.people.map(p => p.wiki));
 const refresh = [...(full ? [] : always.filter(t => !knownWiki.has(t)).slice(0, 60)), ...old.people.filter(p => p.stale).sort((a, b) => String(a.seen || "").localeCompare(String(b.seen || ""))).slice(0, 150).map(p => p.wiki)];
-const data = await collectPeople(getJson, { refresh, limit: 300, extraTitles, days: full ? 3 : 10, extraLimit: full ? 200 : 600, backfill: full ? 0 : 150, known: new Set(old.people.map(p => p.wiki)), log: console.log });
+if (stop) console.log("file budget: above 19,300 files - no new people this round, only refreshes");
+const data = await collectPeople(getJson, { refresh, limit: stop ? 120 : 300, extraTitles: stop ? [] : extraTitles, days: stop ? 1 : full ? 3 : 10, extraLimit: stop ? 0 : full ? 200 : 600, backfill: full ? 0 : 150, known: new Set(old.people.map(p => p.wiki)), log: console.log });
 if (data.people.length < 80) { console.log("too few people, keeping the previous file"); process.exit(0); }
 
 // Copy each accepted photo (640 px wide) into img/. A failed download simply leaves the designed initials card.

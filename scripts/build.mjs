@@ -44,6 +44,21 @@ const liveNow = liveEvents.filter(e => Date.now() - Date.parse(e.last) < 12 * 36
 const subjOf = (name, t) => { const n = name.toLowerCase(); return t.toLowerCase().split(/\s[:|\u2013\u2014-]\s|:\s/).some(seg => seg.replace(/^(sir|dame|dr) /, "").startsWith(n)) ? 1 : 0; };
 const gfmt = (n) => n >= 1e6 ? (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + "M+" : n >= 1e3 ? Math.round(n / 1e3) + "K+" : n + "+";
 const ago = (d) => { const m = Math.max(1, Math.round((Date.now() - Date.parse(d)) / 6e4)); return m < 60 ? m + " min ago" : m < 1440 ? Math.round(m / 60) + " h ago" : Math.round(m / 1440) + " d ago"; };
+// Movies and series (scripts/fetch-titles.mjs).
+const titlesData = JSON.parse(await readFile("data/titles.json", "utf8").catch(() => '{"titles":[]}'));
+const cleanGenre = (g) => { const x = g.replace(/\s+(film|films|television series|tv series|series|television program|anime|music)$/i, "").trim(); return x ? x[0].toUpperCase() + x.slice(1) : g; };
+const TITLES = titlesData.titles.filter(t => t.name && t.slug).map(t => ({ ...t, genres: [...new Set((t.genres || []).map(cleanGenre))] }));
+const tUrl = (t) => `/title/${t.slug}/`;
+const titleByName = {}; for (const t of TITLES) { titleByName[t.name.toLowerCase()] ||= t; titleByName[t.name.toLowerCase().replace(/\s*\(.*\)$/, "")] ||= t; }
+const titlesOf = {}; for (const t of TITLES) for (const c of [...t.cast, ...t.directors]) if (c.s) { const l = (titlesOf[c.s] ||= []); if (!l.includes(t)) l.push(t); }
+// Listed companies behind films and series, for the Stock Analiz box on title pages.
+const TICKERS = [[/warner|hbo|new line|dc studios|dc entertainment/i, "WBD", "Warner Bros. Discovery"], [/disney|marvel|pixar|lucasfilm|20th century|searchlight|hulu|\bfx\b/i, "DIS", "Disney"], [/universal|focus features|dreamworks|illumination|peacock|nbc/i, "CMCSA", "Comcast"], [/netflix/i, "NFLX", "Netflix"], [/amazon|\bmgm\b|prime video/i, "AMZN", "Amazon"], [/apple/i, "AAPL", "Apple"], [/sony|columbia pictures|tristar|crunchyroll/i, "SONY", "Sony"], [/lionsgate|lions gate/i, "LION", "Lionsgate"]];
+const tickersOf = (t) => { const out = []; for (const n of [...t.studio, ...t.dist, ...t.network]) for (const [re, tk, co] of TICKERS) if (re.test(n) && !out.some(o => o[0] === tk)) out.push([tk, co, n]); return out.slice(0, 3); };
+const GENRE_HUE = (g) => { let h = 0; for (const c of String(g || "film")) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
+const tYear = (t) => t.kind === "tv" ? ((t.start || t.date || "").slice(0, 4) + (t.end ? "–" + t.end.slice(0, 4) : (t.start || t.date) ? "–" : "")) : (t.date || "").slice(0, 4);
+const tCard = (t, i) => { const h = GENRE_HUE(t.genres[0]); const faces = t.cast.filter(c => c.s && bySlugAll[c.s]?.photo).slice(0, 3).map(c => bySlugAll[c.s]); return `<a class="tcard" href="${tUrl(t)}" style="--h:${h}">${i != null ? `<span class="trank">${i + 1}</span>` : ""}<span class="tposter"><b>${esc(t.name.replace(/\s*\(.*\)$/, ""))}</b><small>${esc([t.kind === "tv" ? "Series" : "Film", tYear(t)].filter(Boolean).join(" · "))}</small>${faces.length ? `<span class="tfaces">${faces.map(p => face(p, "sm")).join("")}</span>` : ""}</span><span class="tmeta"><small>${esc(t.genres.slice(0, 2).join(" · ") || (t.kind === "tv" ? "Series" : "Film"))}</small><i>${num(t.d30)} searches in 30 days</i></span></a>`; };
+const money2 = (v) => v >= 1e9 ? `$${(v / 1e9).toFixed(2).replace(/0$/, "")} billion` : `$${Math.round(v / 1e6)} million`;
+
 // Stock Analiz: the sister site, promoted across CelebsMap.
 const SA = "https://stockanaliz.com";
 const saBox = (lead) => `<aside class="sabox"><div><b>${lead || "Following the money?"}</b><p>Stock Analiz is our free site for US stocks: a five-part score, fair value, ten years of financials and what the super investors are buying.</p></div><a class="sabtn" href="${SA}/" rel="noopener">Open Stock Analiz →</a></aside>`;
@@ -116,7 +131,7 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\
 <body>
 <header class="top"><div class="wrap bar">
 <a class="logo" href="/">CELEBS<span>MAP</span></a>
-<nav><a href="/live/" class="navlive">Live</a><a href="/stories/">Stories</a><a href="/trending/">Trending</a><a href="/news/">News</a><a href="/rumors/">Rumor Radar</a><a href="/rankings/">Rankings</a><a href="/birthdays/">Birthdays</a><a href="/map/">Map</a><a href="/star-of-the-month/">Star of the Month</a></nav>
+<nav><a href="/live/" class="navlive">Live</a><a href="/stories/">Stories</a><a href="/movies/">Movies &amp; TV</a><a href="/trending/">Trending</a><a href="/news/">News</a><a href="/rumors/">Rumor Radar</a><a href="/rankings/">Rankings</a><a href="/birthdays/">Birthdays</a><a href="/map/">Map</a><a href="/star-of-the-month/">Star of the Month</a></nav>
 <div class="search"><label class="sr" for="q">Search a celebrity</label><input id="q" type="search" placeholder="Search a celebrity" autocomplete="off"><div id="qres" class="qres" hidden></div></div>
 </div></header>
 <a class="sabar" href="https://stockanaliz.com/" rel="noopener"><span><b>Stock Analiz</b> · free scores, fair value and 10 years of financials for every US stock</span><em>Open →</em></a>
@@ -124,7 +139,7 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\
 ${body}
 </main>
 <footer class="foot"><div class="wrap">
-<span>© CelebsMap</span><a href="/live/">Live now</a><a href="/people/">All celebrities A–Z</a><a href="/birthdays/">Birthdays</a><a href="/remembered/">Remembered</a><a href="/archive/">Archive</a><a href="/compare/">Compare</a><a href="/photo-credits/">Photo credits &amp; licences</a><a href="/how-it-works/">How rankings work</a><a href="/report/">Report a photo or a story</a><a href="/privacy/">Privacy</a><a href="/impressum/">Imprint</a>
+<span>© CelebsMap</span><a href="/live/">Live now</a><a href="/movies/">Movies</a><a href="/tv/">TV series</a><a href="/actors/">Actors</a><a href="/people/">All celebrities A–Z</a><a href="/birthdays/">Birthdays</a><a href="/remembered/">Remembered</a><a href="/archive/">Archive</a><a href="/compare/">Compare</a><a href="/photo-credits/">Photo credits &amp; licences</a><a href="/how-it-works/">How rankings work</a><a href="/report/">Report a photo or a story</a><a href="/privacy/">Privacy</a><a href="/impressum/">Imprint</a>
 <p class="sister">Also from us: <a href="${SA}/" rel="noopener"><b>Stock Analiz</b></a> — free US stock analysis, scores and fair value.</p>
 <p>Page-view data: Wikimedia Foundation. Facts: Wikidata (CC0). Headlines link to the outlets that published them. Updated ${niceDate(people.updated.slice(0, 10))}.</p>
 </div></footer>
@@ -338,10 +353,11 @@ ${s.length > 2 ? `<section><div class="shead"><h2>Attention over the last 12 mon
 ${qa.length ? `<div class="qa"><h2>Quick answers about ${esc(p.name)}</h2>${qa.map(([q, a]) => `<h3>${esc(q)}</h3><p>${a}</p>`).join("")}</div>` : ""}
 <div data-live-person="${p.slug}" data-name="${esc(p.name)}"><h2>Latest news</h2>${myNews.length ? `<ul class="nlist">${myNews.map(newsRow).join("")}</ul>` : `<p class="empty">No headlines about ${esc(p.name)} in the last three weeks.</p>`}</div>
 <div data-live-prumors><h2>Rumors and reports</h2>${myRumors.length ? `<div class="rgrid one">${myRumors.map(rumorCard).join("")}</div>` : `<p class="empty">Nothing on the radar for ${esc(p.name)} right now.</p>`}</div>
-${cr.length ? `<div><h2>${p.cat === "Music" ? "Releases" : "Film and TV credits"}</h2><ul class="credits">${cr.map(w => `<li><b>${esc(w[0])}</b><small>${[w[2], w[1]].filter(Boolean).join(" · ")}</small></li>`).join("")}</ul><p class="hint">A selection from Wikidata, not a complete list.</p></div>` : p.works.length ? `<div><h2>Known for</h2><div class="tags">${p.works.map(w => `<span>${esc(w)}</span>`).join("")}</div></div>` : ""}
+${cr.length ? `<div><h2>${p.cat === "Music" ? "Releases" : "Film and TV credits"}</h2><ul class="credits">${cr.map(w => `<li>${titleByName[w[0].toLowerCase()] ? `<a href="${tUrl(titleByName[w[0].toLowerCase()])}"><b>${esc(w[0])}</b></a>` : `<b>${esc(w[0])}</b>`}<small>${[w[2], w[1]].filter(Boolean).join(" · ")}</small></li>`).join("")}</ul><p class="hint">A selection from Wikidata, not a complete list.</p></div>` : p.works.length ? `<div><h2>Known for</h2><div class="tags">${p.works.map(w => `<span>${esc(w)}</span>`).join("")}</div></div>` : ""}
 </div>
 <aside><h2>Timeline</h2><ol class="tl">${tl.map(t => `<li${t.hot ? ' class="hot"' : ""}><b>${t.y}</b><span>${esc(t.t)}</span><small>${esc(t.n)}</small></li>`).join("")}</ol></aside>
 </section>
+${titlesOf[p.slug]?.length ? `<section><div class="shead"><h2>${esc(p.name)} in films and series people are searching</h2><a class="more" href="/movies/">All movies &amp; TV →</a></div><div class="tgrid">${titlesOf[p.slug].slice().sort((a, b) => b.d30 - a.d30).slice(0, 6).map(t => tCard(t)).join("")}</div></section>` : ""}
 ${rel.length ? `<section><div class="shead"><h2>Connected to ${esc(p.name)}</h2></div><div class="pgrid">${rel.slice(0, 12).map(r => rcard(r[0], r[1])).join("")}</div></section>` : ""}
 ${twins.length ? `<section><div class="shead"><h2>Born on the same day</h2><a class="more" href="/birthdays/${MONTHS[+p.born.slice(5, 7) - 1].toLowerCase()}/#d${+p.born.slice(8)}">All ${+p.born.slice(8)} ${MONTHS[+p.born.slice(5, 7) - 1]} birthdays →</a></div><div class="pgrid">${twins.map(q => rcard(q, `born ${q.born.slice(0, 4)}${q.died ? `, died ${q.died.slice(0, 4)}` : ""}`)).join("")}</div></section>` : ""}
 ${related.length ? `<section><div class="shead"><h2>People also looked up</h2><a class="more" href="/${CAT[p.cat].path}/">All ${CAT[p.cat].label.toLowerCase()} →</a></div><div class="pgrid">${related.map(card).join("")}</div></section>` : ""}`
@@ -595,10 +611,109 @@ const onDay = (md) => dated.filter(p => p.born.slice(5) === md).sort(byViews);
   }
 }
 
+// ---------- Movies, TV and actors ----------
+{
+  const movies = TITLES.filter(t => t.kind === "movie").sort((a, b) => b.d30 - a.d30), shows = TITLES.filter(t => t.kind === "tv").sort((a, b) => b.d30 - a.d30);
+  const daysTo = (d) => d ? Math.round((Date.parse(d) - Date.parse(todayISO)) / 864e5) : null;
+  const row = (t, sub) => `<a class="row" href="${tUrl(t)}"><span class="who"><b>${esc(t.name)}</b><small>${esc(sub)}</small></span></a>`;
+  const genreLists = (list) => { const g = {}; for (const t of list) for (const x of t.genres.slice(0, 2)) (g[x] ||= []).push(t); return Object.entries(g).filter(([, v]) => v.length >= 3).sort((a, b) => b[1].length - a[1].length).slice(0, 8); };
+  const hub = async (path, kind, list, title, desc, h1, intro) => {
+    const soon = list.filter(t => { const k = daysTo(kind === "tv" ? (t.start || t.date) : t.date); return k != null && k > -60 && k < 150; }).sort((a, b) => ((kind === "tv" ? (a.start || a.date) : a.date) || "").localeCompare((kind === "tv" ? (b.start || b.date) : b.date) || ""));
+    const big = list.filter(t => t.boxOffice).sort((a, b) => b.boxOffice - a.boxOffice).slice(0, 10);
+    const gl = genreLists(list);
+    await simple(path, title, desc, h1, intro,
+      `${list.length ? `<div class="tgrid">${list.slice(0, 12).map((t, i) => tCard(t, i)).join("")}</div>` : `<p class="empty">The list is being built and fills in with the next update.</p>`}
+${soon.length ? `<h2 style="margin-top:38px">${kind === "tv" ? "New and returning" : "In cinemas now and coming soon"}</h2><div class="cols">${soon.map(t => { const d = kind === "tv" ? (t.start || t.date) : t.date, k = daysTo(d); return row(t, `${k > 0 ? "Out " + niceDate(d) + ` · in ${k} day${k === 1 ? "" : "s"}` : "Released " + niceDate(d)}${t.genres[0] ? " · " + t.genres[0] : ""}`); }).join("")}</div>` : ""}
+${big.length >= 3 ? `<h2 style="margin-top:38px">Biggest box office on this list</h2><div class="cols">${big.map(t => row(t, `${money2(t.boxOffice)} worldwide${t.budget ? ` · budget ${money2(t.budget)}` : ""}`)).join("")}</div>` : ""}
+${gl.length ? `<h2 style="margin-top:38px">By genre</h2><p class="monthnav">${gl.map(([g]) => `<a class="chip" href="#g-${slugOf(g)}">${esc(g)}</a>`).join("")}</p>${gl.map(([g, v]) => `<h3 id="g-${slugOf(g)}" class="gh">${esc(g[0].toUpperCase() + g.slice(1))}</h3><div class="cols">${v.slice(0, 12).map(t => row(t, `${tYear(t)} · ${num(t.d30)} searches in 30 days`)).join("")}</div>`).join("")}` : ""}
+${list.length > 12 ? `<h2 style="margin-top:38px">More ${kind === "tv" ? "series" : "films"} people are searching</h2><div class="cols">${list.slice(12).map(t => row(t, `${tYear(t)}${t.genres[0] ? " · " + t.genres[0] : ""} · ${num(t.d30)} searches`)).join("")}</div>` : ""}
+<p class="hint" style="margin-top:28px">${kind === "tv" ? `<a href="/movies/">Movies →</a>` : `<a href="/tv/">TV series →</a>`} · <a href="/actors/">Actors →</a></p>
+${saBox("The studios behind the screen are on the stock market.")}`, { mod: (titlesData.updated || todayISO).slice(0, 10), ld: { "@context": "https://schema.org", "@graph": [{ "@type": "ItemList", itemListElement: list.slice(0, 20).map((t, i) => ({ "@type": "ListItem", position: i + 1, url: SITE + tUrl(t), name: t.name })) }, crumbs(["Home", "/"], [h1, path])] } });
+  };
+  await hub("/movies/", "movie", movies, "Movies people are searching right now: trending films, release dates and box office", `The films people are looking up most this month${movies.length ? `: ${movies.slice(0, 3).map(t => t.name).join(", ")}` : ""}. Release dates, cast, box office and why each one is trending.`, "Movies", "The films people are looking up most in the last 30 days, with release dates, cast, box office and the news behind each one. Updated every few hours.");
+  await hub("/tv/", "tv", shows, "TV series people are searching right now: trending shows, cast and seasons", `The series people are looking up most this month${shows.length ? `: ${shows.slice(0, 3).map(t => t.name).join(", ")}` : ""}. Cast, seasons, networks and why each one is trending.`, "TV series", "The series people are looking up most in the last 30 days, with cast, seasons, network and the news behind each one. Updated every few hours.");
+
+  const plink = (d) => d.s && bySlugAll[d.s] ? `<a href="${url(bySlugAll[d.s])}">${esc(d.n)}</a>` : esc(d.n);
+  for (const t of TITLES) {
+    const isTv = t.kind === "tv", nm = t.name.replace(/\s*\((film|TV series|miniseries|\d{4} film)\)$/i, ""), yr = tYear(t), path = tUrl(t);
+    const castP = t.cast.map(c => ({ ...c, p: c.s ? bySlugAll[c.s] : null }));
+    const sameDir = TITLES.filter(o => o !== t && o.directors.some(d => t.directors.some(x => x.id === d.id))).slice(0, 6);
+    const franchise = [t.follows, t.next, t.series].filter(Boolean).map(r => ({ ...r, t: TITLES.find(o => o.id === r.id) }));
+    const alsoCast = TITLES.filter(o => o !== t && o.cast.some(c => t.cast.slice(0, 8).some(x => x.id === c.id))).sort((a, b) => b.d30 - a.d30).slice(0, 6);
+    const tk = tickersOf(t), days = t.days || [], wk = days.length ? days.reduce((a, b) => a + b, 0) / days.length : 0, last = days.slice(-1)[0] || 0, hotNow = wk && last > wk * 1.8 && last >= 5000;
+    const dLabel = isTv ? (t.start || t.date) : t.date, k = daysTo(dLabel), hm = (m) => `${Math.floor(m / 60) ? Math.floor(m / 60) + " h " : ""}${m % 60} min`;
+    const facts = [
+      dLabel ? [isTv ? "First aired" : (k > 0 ? "Release date" : "Released"), niceDate(dLabel) + (k > 0 ? ` <small>in ${k} days</small>` : "")] : null,
+      isTv && t.end ? ["Ended", niceDate(t.end)] : null,
+      t.mins ? ["Runtime", hm(t.mins)] : null,
+      t.seasons ? ["Seasons", t.seasons] : null, t.episodes ? ["Episodes", t.episodes] : null,
+      t.genres.length ? ["Genre", esc(t.genres.join(", "))] : null,
+      t.directors.length ? [isTv ? "Directed by" : "Director", t.directors.map(plink).join(", ")] : null,
+      t.writers.length ? ["Writers", t.writers.map(plink).join(", ")] : null,
+      t.network.length ? ["Network", esc(t.network.join(", "))] : null,
+      t.studio.length ? ["Studio", esc(t.studio.join(", "))] : null,
+      t.dist.length ? ["Distributor", esc(t.dist.join(", "))] : null,
+      t.country.length ? ["Country", esc(t.country.join(", "))] : null,
+      t.lang.length ? ["Language", esc(t.lang.join(", "))] : null,
+      t.budget ? ["Budget", money2(t.budget)] : null,
+      t.boxOffice ? ["Box office", money2(t.boxOffice) + (t.budget ? ` <small>${(t.boxOffice / t.budget).toFixed(1)}× its budget</small>` : "")] : null,
+      t.basedOn ? ["Based on", esc(t.basedOn.n)] : null
+    ].filter(Boolean);
+    const lead = t.extract ? esc(t.extract) : esc(`${nm} is ${/^[aeiou]/i.test(t.desc || "") ? "an" : "a"} ${t.desc || (isTv ? "television series" : "film")}.`);
+    const qa = [
+      dLabel ? [isTv ? `When did ${nm} start?` : k > 0 ? `When does ${nm} come out?` : `When did ${nm} come out?`, isTv ? `${esc(nm)} first aired on ${niceDate(dLabel)}${t.network[0] ? ` on ${esc(t.network[0])}` : ""}.${t.seasons ? ` It has ${t.seasons} season${t.seasons === 1 ? "" : "s"}${t.episodes ? ` and ${t.episodes} episodes` : ""} so far.` : ""}` : k > 0 ? `${esc(nm)} is set for release on ${niceDate(dLabel)}, ${k} days from now.` : `${esc(nm)} was released on ${niceDate(dLabel)}.`] : null,
+      t.cast.length ? [`Who is in the cast of ${nm}?`, `The cast includes ${t.cast.slice(0, 6).map(plink).join(", ")}${t.cast.length > 6 ? " and others" : ""}.`] : null,
+      t.directors.length ? [`Who directed ${nm}?`, `${esc(nm)} was directed by ${t.directors.map(plink).join(" and ")}.`] : null,
+      t.mins ? [`How long is ${nm}?`, `${esc(nm)} runs ${t.mins} minutes (${hm(t.mins)}).`] : null,
+      t.boxOffice ? [`How much did ${nm} make?`, `${esc(nm)} has grossed about ${money2(t.boxOffice)} worldwide${t.budget ? ` against a reported budget of ${money2(t.budget)}` : ""}, according to Wikidata.`] : null,
+      franchise.length ? [`Is there a sequel to ${nm}?`, [t.follows ? `It follows ${t.follows.t ? `<a href="${tUrl(t.follows.t)}">${esc(t.follows.n)}</a>` : esc(t.follows.n)}.` : "", t.next ? `It is followed by ${t.next.t ? `<a href="${tUrl(t.next.t)}">${esc(t.next.n)}</a>` : esc(t.next.n)}.` : "", t.series ? `It is part of ${esc(t.series.n)}.` : ""].filter(Boolean).join(" ")] : null
+    ].filter(Boolean);
+    const s12 = t.series12 || [], mx = Math.max(1, ...s12.map(x => x[1])), pk = s12.reduce((a, b) => (b[1] > (a?.[1] || 0) ? b : a), null);
+    await emit(path, page({
+      path, type: "video.movie", title: `${nm}${yr ? ` (${yr})` : ""}: cast, ${isTv ? "seasons" : k > 0 ? "release date" : t.boxOffice ? "box office" : "runtime"} and latest news | CelebsMap`,
+      desc: `${nm}${yr ? ` (${yr})` : ""}${t.genres[0] ? `, ${t.genres.slice(0, 2).join(" and ")} ${isTv ? "series" : "film"}` : ""}${t.directors[0] ? ` by ${t.directors[0].n}` : ""}${t.cast.length ? `, with ${t.cast.slice(0, 3).map(c => c.n).join(", ")}` : ""}. ${isTv ? "Seasons, network" : "Release date, runtime, box office"}, full cast and the latest news.`.slice(0, 300),
+      img: castP.find(c => c.p?.photo)?.p.photo.src,
+      ld: { "@context": "https://schema.org", "@graph": [{ "@type": isTv ? "TVSeries" : "Movie", name: nm, url: SITE + path, description: t.extract ? t.extract.slice(0, 300) : t.desc || undefined, datePublished: isTv ? undefined : t.date || undefined, startDate: isTv ? (t.start || t.date || undefined) : undefined, endDate: isTv ? t.end || undefined : undefined, genre: t.genres.length ? t.genres : undefined, duration: t.mins ? `PT${Math.floor(t.mins / 60)}H${t.mins % 60}M` : undefined, numberOfSeasons: t.seasons || undefined, numberOfEpisodes: t.episodes || undefined, director: t.directors.map(d => ({ "@type": "Person", name: d.n })), actor: t.cast.slice(0, 10).map(c => ({ "@type": "Person", name: c.n, url: c.s && bySlugAll[c.s] ? SITE + url(bySlugAll[c.s]) : undefined })), sameAs: [`https://www.wikidata.org/wiki/${t.id}`, `https://en.wikipedia.org/wiki/${t.wiki}`, t.imdb ? `https://www.imdb.com/title/${t.imdb}/` : null].filter(Boolean) }, crumbs(["Home", "/"], [isTv ? "TV series" : "Movies", isTv ? "/tv/" : "/movies/"], [nm, path])] },
+      body: `<p class="crumb"><a href="/">Home</a> › <a href="${isTv ? "/tv/" : "/movies/"}">${isTv ? "TV series" : "Movies"}</a> › ${esc(nm)}</p>
+<section class="thero" style="--h:${GENRE_HUE(t.genres[0])}"><div class="tbig"><span class="tkind">${isTv ? "TV series" : "Film"}</span><h1>${esc(nm)}</h1><p class="tline">${esc([yr, t.mins ? hm(t.mins) : null, t.seasons ? `${t.seasons} season${t.seasons === 1 ? "" : "s"}` : null, t.genres.slice(0, 3).join(" · ")].filter(Boolean).join("  ·  "))}</p>
+<div class="badges">${hotNow ? `<span class="badge hot">Trending: ${num(last)} searches yesterday</span>` : ""}<span class="badge">${num(t.d30)} searches in 30 days</span>${k > 0 ? `<span class="badge">Out in ${k} day${k === 1 ? "" : "s"}</span>` : ""}${t.scores.map(sc => `<span class="badge">${esc(sc.by)} ${esc(sc.v)}</span>`).join("")}</div>
+${castP.some(c => c.p?.photo) ? `<div class="tcastrow">${castP.filter(c => c.p?.photo).slice(0, 6).map(c => `<a href="${url(c.p)}" title="${esc(c.n)}">${face(c.p, "md")}</a>`).join("")}</div>` : ""}</div>
+<div class="tside"><dl class="facts">${facts.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("")}</dl>
+<div class="rate" data-id="${t.id}"><div class="score"><b data-avg>–</b><small data-n>No ratings yet</small></div><div class="stars" role="group" aria-label="Rate ${esc(nm)}">${[1, 2, 3, 4, 5].map(n => `<button type="button" data-star="${n}" aria-label="Rate ${n} out of 5"><svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg></button>`).join("")}</div><small data-msg>Your rating: tap a star</small></div></div></section>
+<section class="pcols"><div class="col-main">
+<div class="prose"><h2>What it is about</h2><p>${lead}</p>${t.extract ? `<p class="hint">Overview from <a href="https://en.wikipedia.org/wiki/${esc(t.wiki)}" rel="noopener" target="_blank">Wikipedia</a> (CC BY-SA).</p>` : ""}</div>
+${t.news.length ? `<h2>Latest news</h2><ul class="nlist">${t.news.map(it => `<li class="nrow">${ext(it, "nt")}${esc(it.t)}</a><span class="meta">${esc(it.s)} · ${when(it.d)}</span></li>`).join("")}</ul>` : ""}
+${castP.length ? `<h2>Cast</h2><div class="castgrid">${castP.map(c => c.p ? `<a class="castc" href="${url(c.p)}">${face(c.p, "md")}<b>${esc(c.n)}</b><small>${c.p.day ? `${num(c.p.day)} searches yesterday` : esc(c.p.occ[0] || "")}</small></a>` : `<span class="castc"><span class="face md mono lmono">${esc(c.n.split(" ").map(w => w[0]).slice(0, 2).join(""))}</span><b>${esc(c.n)}</b><small>Cast</small></span>`).join("")}</div>` : ""}
+${t.producers.length || t.music.length ? `<h2>Crew</h2><dl class="facts">${t.producers.length ? `<div><dt>Producers</dt><dd>${t.producers.map(plink).join(", ")}</dd></div>` : ""}${t.music.length ? `<div><dt>Music</dt><dd>${t.music.map(plink).join(", ")}</dd></div>` : ""}</dl>` : ""}
+${t.awards.length || t.noms ? `<h2>Awards</h2><p class="hint">${t.wins ? `${t.wins} award${t.wins === 1 ? "" : "s"} won` : ""}${t.wins && t.noms ? " and " : ""}${t.noms ? `${t.noms} nomination${t.noms === 1 ? "" : "s"}` : ""} on record in Wikidata.</p>${t.awards.length ? `<div class="tags">${t.awards.map(a => `<span>${esc(a)}</span>`).join("")}</div>` : ""}` : ""}
+${s12.length > 2 ? `<h2>Attention over the last 12 months</h2><div class="chartbox"><div class="chart">${s12.map(x => `<div class="cbar${x === pk ? " peak" : ""}"><span class="bv">${num(x[1])}</span><i style="height:${Math.max(3, Math.round(x[1] / mx * 150))}px"></i><span class="bm">${MONTHS[+x[0].slice(5, 7) - 1].slice(0, 3)}</span></div>`).join("")}</div></div><p class="hint">Monthly Wikipedia page views.</p>` : ""}
+${qa.length ? `<div class="qa"><h2>Quick answers about ${esc(nm)}</h2>${qa.map(([q, a]) => `<h3>${esc(q)}</h3><p>${a}</p>`).join("")}</div>` : ""}
+${tk.length ? `<aside class="sabox"><div><b>The money behind ${esc(nm)}</b><p>${tk.map(([x, co, via]) => `${esc(co)} (<a href="${SA}/stock/#${x}" rel="noopener">${x}</a>)${via.toLowerCase().includes(co.toLowerCase().split(" ")[0]) ? "" : `, through ${esc(via)}`}`).join("; ")}. Scores, fair value and ten years of financials, free on Stock Analiz.</p></div><a class="sabtn" href="${SA}/stock/#${tk[0][0]}" rel="noopener">See ${tk[0][0]} →</a></aside>` : saBox()}
+</div><aside class="col-side">
+${franchise.length ? `<div><h2>Franchise</h2><div class="cols one">${franchise.map(r => r.t ? `<a class="row" href="${tUrl(r.t)}"><span class="who"><b>${esc(r.n)}</b><small>${tYear(r.t)}</small></span></a>` : `<span class="row"><span class="who"><b>${esc(r.n)}</b></span></span>`).join("")}</div></div>` : ""}
+${sameDir.length ? `<div><h2>More from ${esc(t.directors[0].n)}</h2><div class="cols one">${sameDir.map(o => `<a class="row" href="${tUrl(o)}"><span class="who"><b>${esc(o.name)}</b><small>${tYear(o)}</small></span></a>`).join("")}</div></div>` : ""}
+${alsoCast.length ? `<div><h2>Same faces, other titles</h2><div class="cols one">${alsoCast.map(o => `<a class="row" href="${tUrl(o)}"><span class="who"><b>${esc(o.name)}</b><small>${tYear(o)} · ${esc(o.cast.filter(c => t.cast.some(x => x.id === c.id)).slice(0, 2).map(c => c.n).join(", "))}</small></span></a>`).join("")}</div></div>` : ""}
+<div><h2>Links</h2><p class="plinks"><a class="plink" href="https://en.wikipedia.org/wiki/${esc(t.wiki)}" rel="noopener" target="_blank">Wikipedia</a>${t.imdb ? `<a class="plink" href="https://www.imdb.com/title/${esc(t.imdb)}/" rel="noopener nofollow" target="_blank">IMDb</a>` : ""}<a class="plink" href="https://www.wikidata.org/wiki/${t.id}" rel="noopener" target="_blank">Wikidata</a></p></div>
+<div><h2>Also trending</h2><div class="cols one">${(isTv ? shows : movies).filter(o => o !== t).slice(0, 6).map(o => `<a class="row" href="${tUrl(o)}"><span class="who"><b>${esc(o.name)}</b><small>${num(o.d30)} searches in 30 days</small></span></a>`).join("")}</div></div>
+</aside></section>`
+    }), (titlesData.updated || todayISO).slice(0, 10));
+  }
+
+  // Actors hub.
+  const actors = current.filter(p => p.cat === "Film"), rising = actors.filter(p => p.spike >= 3 && p.day >= 5000).sort((a, b) => b.spike - a.spike).slice(0, 12);
+  const inTitles = Object.entries(titlesOf).map(([sl, ts]) => [bySlugAll[sl], ts]).filter(([p]) => p && p.cat === "Film").sort((a, b) => b[1].reduce((s, t) => s + t.d30, 0) - a[1].reduce((s, t) => s + t.d30, 0)).slice(0, 24);
+  await simple("/actors/", "Actors people are searching right now: the most searched and fastest rising", `The most searched actors this month${actors.length ? `: ${actors.slice(0, 3).map(p => p.name).join(", ")}` : ""}, the fastest rising names, and the actors in the most searched films and series.`, "Actors", "The actors people are looking up most, who is rising fastest today, and who is in the films and series everyone is searching.",
+    `<div class="pgrid">${actors.slice(0, 12).map(card).join("")}</div>
+${rising.length ? `<h2 style="margin-top:38px">Rising today</h2><div class="cols">${rising.map(p => prow(p, `${num(p.day)} searches yesterday · ${p.spike >= 10 ? Math.round(p.spike) : p.spike}× usual`)).join("")}</div>` : ""}
+${inTitles.length ? `<h2 style="margin-top:38px">In the films and series people are searching</h2><div class="cols">${inTitles.map(([p, ts]) => prow(p, ts.slice(0, 2).map(t => t.name).join(", "))).join("")}</div>` : ""}
+<h2 style="margin-top:38px">More actors</h2><div class="cols">${actors.slice(12, 72).map(p => prow(p, `${occOf(p)}${p.country ? " · " + p.country : ""}`)).join("")}</div>
+<p class="hint" style="margin-top:22px"><a href="/movies/">Movies →</a> · <a href="/tv/">TV series →</a> · <a href="/film/">All film &amp; TV people →</a></p>`, { mod: people.updated });
+}
+
 // ---------- Data files, sitemap ----------
 await writeFile("data/search.json", JSON.stringify(P.map(p => [p.name, p.slug, CAT[p.cat].label])));
 await writeFile("data/faces.json", JSON.stringify(Object.fromEntries(P.map(p => [p.slug, [p.name, p.cat, initials(p.name), p.photo?.src || "", p.photo?.src || ""]]))));
-await writeFile("data/ids.json", JSON.stringify(P.map(p => p.id)));
+await writeFile("data/ids.json", JSON.stringify([...P.map(p => p.id), ...TITLES.map(t => t.id)]));
 await writeFile("data/places.json", JSON.stringify(current.filter(p => p.ll).map(p => [p.name, p.slug, p.ll[0], p.ll[1], p.cat, p.place])));
 const indexable = out.filter(p => !["/privacy/", "/impressum/", "/share/"].includes(p));
 // Honest dates: a page's lastmod is the day its content last changed, not the day of the build.
