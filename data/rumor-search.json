@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T15:48:01.810Z",
+ "at": "2026-12-07T16:01:03.731Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -11,7 +11,7 @@
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
-   "found": 1
+   "found": 0
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
@@ -26,17 +26,17 @@
    "found": 0
   }
  ],
- "fromTrustedOutlets": 11,
+ "fromTrustedOutlets": 10,
  "fromPersonSearches": 13,
  "keptOnRadar": 37,
  "sample": [
-  "The Times of India | Kamal Haasan’s ‘Uttama Villain’ issue resurfaces after 10 years; Lingusamy reportedly files complaint aga",
   "Yahoo | Carlos Alcaraz’ dating rumors run rampant after he is seen with familiar face in Miami",
   "MARCA | Carlos Alcaraz, caught holding hands with Brooks Nader in Miami: the images that rekindle the romance rumors",
   "E! News | Pamela Anderson Reveals Where She Stands With Liam Neeson After Brief Romance",
   "MARCA | Patrick Mahomes' brother, Jackson, shares a surprise update on his relationship with influencer Shyanne Blankenship",
   "Just Jared | Brooks Nader & Carlos Alcaraz Spark Dating Rumors Again After Reported Sighting Together in Miami",
   "MARCA | Taylor Swift fuels baby rumors again as fans read into her latest fashion choice",
-  "The Independent | Paedophile who abused boys at David Jason’s home says ‘sorry’ to actor"
+  "The Independent | Paedophile who abused boys at David Jason’s home says ‘sorry’ to actor",
+  "The Times of India | When Dharmendra tried to stop Meena Kumari from drinking alcohol when she was having a troubled marriage,"
  ]
 }
