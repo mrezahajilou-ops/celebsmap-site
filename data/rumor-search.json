@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T03:08:10.296Z",
+ "at": "2026-12-07T03:21:05.603Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -7,7 +7,7 @@
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
-   "found": 1
+   "error": "Error: HTTP 429"
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
@@ -23,20 +23,20 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 2
+   "found": 3
   }
  ],
  "fromTrustedOutlets": 14,
  "fromPersonSearches": 46,
  "keptOnRadar": 35,
  "sample": [
-  "Radio Times | The best concerts and tours coming to the UK in 2026 and 2027 – and how to get tickets",
   "Yahoo | Carlos Alcaraz’ dating rumors run rampant after he is seen with familiar face in Miami",
   "MARCA | Carlos Alcaraz, caught holding hands with Brooks Nader in Miami: the images that rekindle the romance rumors",
   "Complex | Kendall Jenner Denies Lewis Hamilton Romance Rumors on 'The Kardashians’",
-  "The Times of India | Kendall Jenner addresses Lewis Hamilton dating rumors years later as his relationship with Kim Kardashian",
+  "MARCA | Patrick Mahomes' brother, Jackson, shares a surprise update on his relationship with influencer Shyanne Blankenship",
   "Just Jared | Brooks Nader & Carlos Alcaraz Spark Dating Rumors Again After Reported Sighting Together in Miami",
   "Just Jared | Ella Langley Debuts New Shorter Hairstyle After Cutting Her Signature Long Hair",
-  "MARCA | Taylor Swift fuels baby rumors again as fans read into her latest fashion choice"
+  "MARCA | Taylor Swift fuels baby rumors again as fans read into her latest fashion choice",
+  "The Independent | Paedophile who abused boys at David Jason’s home says ‘sorry’ to actor"
  ]
 }
