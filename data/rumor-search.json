@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T07:13:49.990Z",
+ "at": "2026-12-07T07:27:09.731Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,14 +19,14 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 5
+   "error": "Error: HTTP 429"
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 3
+   "error": "Error: HTTP 429"
   }
  ],
- "fromTrustedOutlets": 13,
+ "fromTrustedOutlets": 5,
  "fromPersonSearches": 47,
  "keptOnRadar": 44,
  "sample": [
@@ -35,8 +35,8 @@
   "MARCA | Carlos Alcaraz, caught holding hands with Brooks Nader in Miami: the images that rekindle the romance rumors",
   "MARCA | Patrick Mahomes' brother, Jackson, shares a surprise update on his relationship with influencer Shyanne Blankenship",
   "Just Jared | Brooks Nader & Carlos Alcaraz Spark Dating Rumors Again After Reported Sighting Together in Miami",
-  "MARCA | Taylor Swift fuels baby rumors again as fans read into her latest fashion choice",
-  "The Independent | Paedophile who abused boys at David Jason’s home says ‘sorry’ to actor",
-  "The Times of India | When Dharmendra tried to stop Meena Kumari from drinking alcohol when she was having a troubled marriage,"
+  "Yahoo Sports | Dwayne Johnson sparks WWE retirement rumors with an emotional gesture at Survivor Series",
+  "Parade Magazine | Dwayne Johnson Sparks Retirement Rumors After Leaving 2 Personal Items in WWE Ring During Emotional Return",
+  "The Independent | Denis Villeneuve declines to confirm if he backed Robert Pattinson for James Bond"
  ]
 }
