@@ -1,6 +1,36 @@
 {
- "at": "2026-12-06T23:59:30.156Z",
+ "at": "2026-12-07T01:10:02.976Z",
  "checked": [
+  {
+   "name": "Ricky_Ponting",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Jaylen_Warren",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Roman_Wilson",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Woody_Marks",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Tank_Dell",
+   "added": true,
+   "note": "Sport"
+  },
+  {
+   "name": "Andrew_Van_Ginkel",
+   "added": true,
+   "note": "Sport"
+  },
   {
    "name": "Paul_Simon",
    "added": true,
@@ -772,51 +802,6 @@
    "note": "Film"
   },
   {
-   "name": "Tayven_Jackson",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Ravindra_Jadeja",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Jennifer_Garner",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Lee_Corso",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Mandy_Moore",
-   "added": true,
-   "note": "Music"
-  },
-  {
-   "name": "Malaika_Arora",
-   "added": true,
-   "note": "Film"
-  },
-  {
-   "name": "Kobe_Bryant",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Spencer_Carbery",
-   "added": true,
-   "note": "Sport"
-  },
-  {
-   "name": "Hailey_Bieber",
-   "added": true,
-   "note": "Media"
-  },
-  {
    "name": "Contenders International",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
@@ -828,6 +813,11 @@
   },
   {
    "name": "Hunger Games",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Possible Love",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -857,7 +847,7 @@
    "note": "not a tracked kind of person, or no article by that name"
   },
   {
-   "name": "Updating Live",
+   "name": "Winners List",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -873,11 +863,6 @@
   },
   {
    "name": "Independent Film",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Winners List",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -908,6 +893,41 @@
   },
   {
    "name": "Saturday Sessions",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Starring Olivia De",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Starring Olivia",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Olivia De",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Xavier Samuel",
+   "added": true,
+   "note": "Film"
+  },
+  {
+   "name": "Critics Association",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Full Winners List",
+   "added": false,
+   "note": "not a tracked kind of person, or no article by that name"
+  },
+  {
+   "name": "Full Winners",
    "added": false,
    "note": "not a tracked kind of person, or no article by that name"
   },
@@ -1287,11 +1307,6 @@
    "note": "Film"
   },
   {
-   "name": "Chadwick Boseman",
-   "added": true,
-   "note": "Film"
-  },
-  {
    "name": "Sienna Spiro",
    "added": true,
    "note": "Music"
@@ -1427,11 +1442,6 @@
    "note": "Music"
   },
   {
-   "name": "Bad Bunny",
-   "added": true,
-   "note": "Music"
-  },
-  {
    "name": "Jennie (singer)",
    "added": true,
    "note": "Music"
@@ -1477,19 +1487,9 @@
    "note": "Music"
   },
   {
-   "name": "Chip Kelly",
-   "added": true,
-   "note": "Sport"
-  },
-  {
    "name": "Ruth Madeley",
    "added": true,
    "note": "Film"
-  },
-  {
-   "name": "Brooklyn Beckham",
-   "added": true,
-   "note": "Media"
   },
   {
    "name": "Billie Holiday",
@@ -1578,18 +1578,13 @@
   },
   {
    "name": "La Monte Young",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
-  },
-  {
-   "name": "Phil Lord",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Music"
   },
   {
    "name": "Tim Cunningham",
-   "added": false,
-   "note": "not a tracked kind of person, or no article by that name"
+   "added": true,
+   "note": "Film"
   },
   {
    "name": "Chris Hemsworth",
