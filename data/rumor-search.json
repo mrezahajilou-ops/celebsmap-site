@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T04:57:43.134Z",
+ "at": "2026-12-08T05:13:07.622Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,15 +19,15 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 8
+   "found": 7
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
    "found": 2
   }
  ],
- "fromTrustedOutlets": 16,
- "fromPersonSearches": 9,
+ "fromTrustedOutlets": 15,
+ "fromPersonSearches": 8,
  "keptOnRadar": 36,
  "sample": [
   "Yahoo Finance | The New York Times plans to buy film review site Letterboxd for $330 million",
