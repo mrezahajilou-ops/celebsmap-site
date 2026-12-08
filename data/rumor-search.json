@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T04:05:11.290Z",
+ "at": "2026-12-08T04:18:13.970Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,16 +19,16 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 5
+   "found": 4
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
    "found": 2
   }
  ],
- "fromTrustedOutlets": 12,
- "fromPersonSearches": 8,
- "keptOnRadar": 35,
+ "fromTrustedOutlets": 11,
+ "fromPersonSearches": 9,
+ "keptOnRadar": 36,
  "sample": [
   "Yahoo Finance | The New York Times plans to buy film review site Letterboxd for $330 million",
   "People.com | Carlos Alcaraz Spotted Cozying Up to Brooks Nader at Art Basel as Romance Rumors Kick Up Again",
