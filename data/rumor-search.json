@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T03:49:13.668Z",
+ "at": "2026-12-08T04:05:11.290Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -15,28 +15,28 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 5
+   "found": 4
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 6
+   "found": 5
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
    "found": 2
   }
  ],
- "fromTrustedOutlets": 14,
- "fromPersonSearches": 13,
+ "fromTrustedOutlets": 12,
+ "fromPersonSearches": 8,
  "keptOnRadar": 35,
  "sample": [
   "Yahoo Finance | The New York Times plans to buy film review site Letterboxd for $330 million",
   "People.com | Carlos Alcaraz Spotted Cozying Up to Brooks Nader at Art Basel as Romance Rumors Kick Up Again",
   "MARCA | Carlos Alcaraz, caught holding hands with Brooks Nader in Miami: the images that rekindle the romance rumors",
   "Parade Magazine | Ella Langley Debunks Tucker Wemore Dating Rumors With Two-Word Answer",
-  "E! News | Emma Watson Confirms New Romance With Steamy Makeout Session",
   "MARCA | Hips don't lie in Battle Royale: Shakira joins Fortnite with a 'Whenever, Wherever'-inspired character",
   "MARCA | Taylor Swift fuels baby rumors again as fans read into her latest fashion choice",
-  "The Independent | Paedophile who abused boys at David Jason’s home says ‘sorry’ to actor"
+  "The Independent | Paedophile who abused boys at David Jason’s home says ‘sorry’ to actor",
+  "E! News | Dolly Parton’s Sister Slams Claim She’s “Living Off” Multi-Million Dollar Fortune"
  ]
 }
