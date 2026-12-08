@@ -100,7 +100,9 @@ console.log(`photos: ${got} downloaded, ${kept} unchanged, ${failed} failed`);
 
 // Split off the refreshed earlier people before the day and month snapshots are taken: they are not part of today's lists.
 const seen = data.updated.slice(0, 10), tried = new Set(refresh);
-const refreshed = data.people.filter(p => p._r).map(p => { delete p._r; return { ...p, stale: true, rank: null, trend: null, day: null, spike: null, seen }; });
+const curSlugs = new Set(data.people.filter(p => !p._r).map(p => p.slug));
+// A refreshed earlier person who is also in today's list stays only in today's list (it was stored twice before 8 Dec 2026).
+const refreshed = data.people.filter(p => p._r && !curSlugs.has(p.slug)).map(p => { delete p._r; return { ...p, stale: true, rank: null, trend: null, day: null, spike: null, seen }; });
 data.people = data.people.filter(p => !p._r);
 for (const p of data.people) p.seen = seen;
 // People who dropped out of this month's list keep their page (marked stale) so links never break.
@@ -117,7 +119,8 @@ if (data.day) {
 await mkdir("data/months", { recursive: true });
 await writeFile(`data/months/${data.month}.json`, JSON.stringify({ month: data.month, top: data.people.slice(0, 100).map(p => ({ slug: p.slug, name: p.name, cat: p.cat, views: p.views, trend: p.trend, died: p.died || null })) }) + "\n");
 const now = new Set([...data.people, ...refreshed].map(p => p.slug));
-const stale = [...refreshed, ...old.people.filter(p => !now.has(p.slug)).map(p => ({ ...p, stale: true, rank: null, trend: null, day: null, spike: null, seen: tried.has(p.wiki) ? seen : p.seen || null }))].slice(0, 6000);
+const oldOnce = [...new Map(old.people.map(p => [p.slug, p])).values()];
+const stale = [...refreshed, ...oldOnce.filter(p => !now.has(p.slug)).map(p => ({ ...p, stale: true, rank: null, trend: null, day: null, spike: null, seen: tried.has(p.wiki) ? seen : p.seen || null }))].slice(0, 6000);
 data.people.push(...stale);
 await writeFile("data/people.json", JSON.stringify(data) + "\n");
 console.log("wrote data/people.json:", data.people.length - stale.length, "current +", stale.length, "earlier");
