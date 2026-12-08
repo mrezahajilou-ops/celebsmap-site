@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T19:02:59.519Z",
+ "at": "2026-12-08T02:57:10.079Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -15,28 +15,28 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 5
+   "found": 4
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 6
+   "found": 5
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 1
+   "found": 2
   }
  ],
- "fromTrustedOutlets": 13,
- "fromPersonSearches": 12,
- "keptOnRadar": 34,
+ "fromTrustedOutlets": 12,
+ "fromPersonSearches": 13,
+ "keptOnRadar": 35,
  "sample": [
   "Yahoo Finance | The New York Times plans to buy film review site Letterboxd for $330 million",
-  "Yahoo | Carlos Alcaraz’ dating rumors run rampant after he is seen with familiar face in Miami",
+  "People.com | Carlos Alcaraz Spotted Cozying Up to Brooks Nader at Art Basel as Romance Rumors Kick Up Again",
   "MARCA | Carlos Alcaraz, caught holding hands with Brooks Nader in Miami: the images that rekindle the romance rumors",
-  "E! News | Pamela Anderson Reveals Where She Stands With Liam Neeson After Brief Romance",
-  "Yahoo News Canada | Carlos Alcaraz Spotted Cozying Up to Brooks Nader at Art Basel as Romance Rumors Kick Up Again",
-  "Just Jared | Brooks Nader & Carlos Alcaraz Spark Dating Rumors Again After Reported Sighting Together in Miami",
-  "E! News | Dolly Parton’s Sister Slams Claim She’s “Living Off” Multi-Million Dollar Fortune",
-  "MARCA | Taylor Swift fuels baby rumors again as fans read into her latest fashion choice"
+  "Parade Magazine | Ella Langley Debunks Tucker Wemore Dating Rumors With Two-Word Answer",
+  "MARCA | Hips don't lie in Battle Royale: Shakira joins Fortnite with a 'Whenever, Wherever'-inspired character",
+  "MARCA | Taylor Swift fuels baby rumors again as fans read into her latest fashion choice",
+  "The Independent | Paedophile who abused boys at David Jason’s home says ‘sorry’ to actor",
+  "E! News | Dolly Parton’s Sister Slams Claim She’s “Living Off” Multi-Million Dollar Fortune"
  ]
 }
