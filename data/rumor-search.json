@@ -1,9 +1,9 @@
 {
- "at": "2026-12-08T10:29:22.540Z",
+ "at": "2026-12-08T10:42:33.926Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 4
+   "found": 3
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
@@ -19,24 +19,24 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 8
+   "found": 9
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 1
+   "found": 2
   }
  ],
- "fromTrustedOutlets": 16,
+ "fromTrustedOutlets": 17,
  "fromPersonSearches": 8,
  "keptOnRadar": 30,
  "sample": [
   "Yahoo Finance | New York Times says Letterboxd will remain free after splurging $330 million for the film site",
-  "Yahoo Finance | NYT to acquire film social platform Letterboxd for $330M",
   "Yahoo Finance | The New York Times plans to buy film review site Letterboxd for $330 million",
   "Yahoo Finance | New York Times to buy film-fan platform Letterboxd for $330 million",
   "People.com | Carlos Alcaraz Spotted Cozying Up to Brooks Nader at Art Basel as Romance Rumors Kick Up Again",
   "MARCA | Carlos Alcaraz, caught holding hands with Brooks Nader in Miami: the images that rekindle the romance rumors",
   "Parade Magazine | Ella Langley Debunks Tucker Wemore Dating Rumors With Two-Word Answer",
+  "The Independent | Only Fools and Horses: David Jason breaks silence on Nicholas Lyndhurst ‘feud’",
   "The Times of India | When Prabhas dismissed rumours of buying a house in Los Angeles with Anushka Shetty; 'Spirit' actor expla"
  ]
 }
