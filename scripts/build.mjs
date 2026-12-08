@@ -86,6 +86,9 @@ const countryPages = new Set(Object.keys(countryAll).filter(c => countryAll[c].l
 const slugOf = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const todayISO = new Date().toISOString().slice(0, 10);
 const ageAt = (born, at) => born.length === 10 && at && at.length === 10 ? +at.slice(0, 4) - +born.slice(0, 4) - (at.slice(5) < born.slice(5) ? 1 : 0) : null;
+// Title test (8 Dec 2026, data/title_test.json): for the 200 most-shown stars the title answers the age search directly
+const TT = new Set(JSON.parse(await readFile("data/title_test.json", "utf8")).slugs);
+const ttTitle = (p, age, bits) => { let t = `${p.name} Age: ${age} (Born ${niceDate(p.born)})`; const ex = bits.filter(b => b !== "age").map(b => b.replace(/\b\w/g, c => c.toUpperCase())); for (let k = ex.length; k > 0; k--) { const c = `${t}, ${ex.slice(0, k).join(" & ")}`; if (c.length <= 64) return c; } return t; };
 const ageOf = (p) => { const a = p.died ? ageAt(p.born, p.died) : ageAt(p.born, todayISO); return a != null && a >= 0 && a <= (p.died ? 125 : 105) ? a : null; };
 const ZOD = [["Capricorn", "01-19"], ["Aquarius", "02-18"], ["Pisces", "03-20"], ["Aries", "04-19"], ["Taurus", "05-20"], ["Gemini", "06-20"], ["Cancer", "07-22"], ["Leo", "08-22"], ["Virgo", "09-22"], ["Libra", "10-22"], ["Scorpio", "11-21"], ["Sagittarius", "12-21"], ["Capricorn", "12-31"]];
 const zodiac = (p) => p.born.length === 10 ? ZOD.find(z => p.born.slice(5) <= z[1])[0] : null;
@@ -324,7 +327,7 @@ for (const p of P) {
   tl.sort((a, b) => b.y.localeCompare(a.y));
   await emit(url(p), page({
     path: url(p), img: p.photo?.srcOg || p.photo?.src, imgW: p.photo?.srcOg ? p.photo.ogW : p.photo?.w, imgH: p.photo?.srcOg ? p.photo.ogH : p.photo?.h, type: "profile",
-    title: `${p.name}: ${titleBits.length ? titleBits.join(", ") + ", " : ""}latest news and rumors | CelebsMap`,
+    title: TT.has(p.slug) && age != null && !p.died && p.born.length === 10 ? ttTitle(p, age, titleBits) : `${p.name}: ${titleBits.length ? titleBits.join(", ") + ", " : ""}latest news and rumors | CelebsMap`,
     desc: `${p.name}${p.desc ? ` (${p.desc.replace(/ \((born )?\d{4}.*?\)$/, "")})` : ""}${age != null ? (p.died ? ` died aged ${age}` : ` is ${age} years old`) : ""}${p.born.length === 10 ? `, born ${niceDate(p.born)}` : ""}${p.place ? ` in ${p.place}` : ""}. ${p.height ? "Height, " : ""}${p.spouse || p.partner ? "family, " : ""}latest news, rumors with sources${p.stale ? " and timeline" : `, timeline and search rank #${p.rank}`}.`.replace(/\. ([a-z])/, (m, c) => ". " + c.toUpperCase()),
     ld: { "@context": "https://schema.org", "@graph": [{ "@type": "Person", "@id": SITE + url(p) + "#person", name: p.name, alternateName: p.birthName && p.birthName !== p.name ? p.birthName : undefined, url: SITE + url(p), image: p.photo ? SITE + (p.photo.srcOg || p.photo.src) : undefined, description: p.desc || undefined, birthDate: p.born, deathDate: p.died || undefined, birthPlace: p.place ? { "@type": "Place", name: p.place } : undefined, nationality: p.country ? { "@type": "Country", name: p.country } : undefined, height: p.height ? { "@type": "QuantitativeValue", value: p.height, unitCode: "CMT" } : undefined, spouse: curSp[0] ? { "@type": "Person", name: curSp[0].name } : undefined, jobTitle: occs[0], memberOf: p.team ? { "@type": "SportsTeam", name: p.team[0] } : undefined, sameAs: [`https://www.wikidata.org/wiki/${p.id}`, `https://en.wikipedia.org/wiki/${p.wiki}`, ...links.map(l => l[1])] }, crumbs(["Home", "/"], [CAT[p.cat].label, `/${CAT[p.cat].path}/`], [p.name, url(p)])] },
     body: `
