@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T21:20:06.903Z",
+ "at": "2026-12-09T21:33:21.789Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -23,11 +23,11 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 4
+   "found": 5
   }
  ],
- "fromTrustedOutlets": 17,
- "fromPersonSearches": 4,
+ "fromTrustedOutlets": 18,
+ "fromPersonSearches": 3,
  "keptOnRadar": 15,
  "sample": [
   "Us Weekly | ‘Storage Wars’ Producers in Talks for Possible Cast Shake-Up After Darrell Sheets’",
