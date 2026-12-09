@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T15:54:50.744Z",
+ "at": "2026-12-09T16:07:44.397Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -15,11 +15,11 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 6
+   "found": 7
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 5
+   "found": 4
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
@@ -28,15 +28,15 @@
  ],
  "fromTrustedOutlets": 19,
  "fromPersonSearches": 3,
- "keptOnRadar": 19,
+ "keptOnRadar": 17,
  "sample": [
   "Yahoo Finance | New York Times says Letterboxd will remain free after splurging $330 million for the film site",
   "Us Weekly | ‘Storage Wars’ Producers in Talks for Possible Cast Shake-Up After Darrell Sheets’",
   "Yahoo Finance | NYT to acquire film social platform Letterboxd for $330M",
   "Page Six | Ella Langley gives relationship update months after fueling romance rumors with Tucker Wetmore",
   "People.com | Alix Earle Addresses Zack Bia Dating Rumors After Multiple Appearances Together",
-  "Yahoo | Alix Earle’s Dating Rumors With Zack Bia Get a Surprising Update — Source",
+  "Yahoo | Alix Earle Opens Up About Her Dating Life Amid Zack Bia Romance Rumors",
   "USA Today | Brooks Nader and Carlos Alcaraz stir up rumors after reported Art Basel photos",
-  "Yahoo | Popular singer files for divorce months after dismissing split rumors as ‘fake news’"
+  "Yahoo | Alix Earle’s Dating Rumors With Zack Bia Get a Surprising Update — Source"
  ]
 }
