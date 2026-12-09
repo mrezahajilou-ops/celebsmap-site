@@ -120,7 +120,7 @@ await mkdir("data/months", { recursive: true });
 await writeFile(`data/months/${data.month}.json`, JSON.stringify({ month: data.month, top: data.people.slice(0, 100).map(p => ({ slug: p.slug, name: p.name, cat: p.cat, views: p.views, trend: p.trend, died: p.died || null })) }) + "\n");
 const now = new Set([...data.people, ...refreshed].map(p => p.slug));
 const oldOnce = [...new Map(old.people.map(p => [p.slug, p])).values()];
-const stale = [...refreshed, ...oldOnce.filter(p => !now.has(p.slug)).map(p => ({ ...p, stale: true, rank: null, trend: null, day: null, spike: null, seen: tried.has(p.wiki) ? seen : p.seen || null }))].slice(0, 6000);
+const stale = [...refreshed, ...oldOnce.filter(p => !now.has(p.slug)).map(p => ({ ...p, stale: true, rank: null, trend: null, day: null, spike: null, seen: tried.has(p.wiki) ? seen : p.seen || null }))]; // no cap: a cap silently dropped 490 profile pages from the sitemap on 7-8 Dec 2026
 data.people.push(...stale);
 await writeFile("data/people.json", JSON.stringify(data) + "\n");
 console.log("wrote data/people.json:", data.people.length - stale.length, "current +", stale.length, "earlier");

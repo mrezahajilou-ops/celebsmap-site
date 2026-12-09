@@ -12,6 +12,8 @@ const NOINDEX_OK = new Set(["/privacy/", "/impressum/", "/share/", "/status/", "
 
 const sitemap = await read("sitemap.xml");
 const urls = [...sitemap.matchAll(/<loc>https:\/\/celebsmap\.com([^<]*)<\/loc>/g)].map(m => m[1]);
+// Each page counts once. Until 9 Dec 2026 the sitemap listed 2,774 profiles twice, which inflated the peak and hid a real loss.
+const dupes = urls.length - new Set(urls).size; if (dupes) fail.push(`sitemap lists ${dupes} pages twice`);
 const stars = (await readdir("star").catch(() => [])).length;
 const home = await read("index.html");
 
@@ -21,7 +23,7 @@ if (!sitemap.startsWith("<?xml") || !sitemap.trim().endsWith("</urlset>")) fail.
 for (const f of ["feed.xml", "news-sitemap.xml", "ads.txt", "data/search.json"]) if (!(await read(f)).length) fail.push(`${f} is missing`);
 
 // Never lose a group of pages: compare with the highest counts seen so far.
-const peakUrls = Math.max(health.peakUrls || 0, 0), peakStars = Math.max(health.peakStars || 0, 0);
+const peakUrls = Math.max(health.peakUniqueUrls || 5675, 0), peakStars = Math.max(health.peakStars || 0, 0);
 if (peakUrls && urls.length < peakUrls * 0.95) fail.push(`sitemap has ${urls.length} pages, more than 5% below the peak of ${peakUrls}`);
 if (peakStars && stars < peakStars * 0.95) fail.push(`${stars} profile pages, more than 5% below the peak of ${peakStars}`);
 
@@ -58,7 +60,7 @@ console.log(JSON.stringify(report, null, 1));
 if (fail.length) { console.error("CHECK FAILED - nothing will be published:\n- " + fail.join("\n- ")); process.exit(1); }
 
 const history = [...(health.history || []), { at: now, urls: urls.length, stars, tracked: report.tracked }].slice(-60);
-await writeFile("data/health.json", JSON.stringify({ ...report, peakUrls: Math.max(peakUrls, urls.length), peakStars: Math.max(peakStars, stars), history }, null, 1) + "\n");
+await writeFile("data/health.json", JSON.stringify({ ...report, peakUrls: Math.max(health.peakUrls || 0, urls.length), peakUniqueUrls: Math.max(peakUrls, new Set(urls).size), peakStars: Math.max(peakStars, stars), history }, null, 1) + "\n");
 
 // A plain status page for the owner (not indexed, not in the sitemap).
 const row = (k, v) => `<tr><td>${k}</td><td><b>${v}</b></td></tr>`;

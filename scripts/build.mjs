@@ -82,8 +82,11 @@ const groupMap = {}, teamMap = {}, mdMap = {};
 for (const p of P) { for (const g of p.groups || []) (groupMap[g] ||= []).push(p); if (p.team && !p.died) (teamMap[p.team[0]] ||= []).push(p); if (p.born.length === 10) (mdMap[p.born.slice(5)] ||= []).push(p); }
 const money = (v) => v >= 1e9 ? `$${(v / 1e9).toFixed(v >= 1e10 ? 0 : 1).replace(/\.0$/, "")} billion` : `$${Math.round(v / 1e6)} million`;
 const countryAll = {}; for (const p of P) if (p.country) (countryAll[p.country] ||= []).push(p);
-const countryPages = new Set(Object.keys(countryAll).filter(c => countryAll[c].length >= 6));
 const slugOf = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+// Hub pages that were ever published stay published (as long as they still have at least one name), so a dip in counts never removes a page from Google.
+const prevSitemap = await readFile("sitemap.xml", "utf8").catch(() => "");
+const hadPage = (path) => prevSitemap.includes(`https://celebsmap.com${path}<`);
+const countryPages = new Set(Object.keys(countryAll).filter(c => countryAll[c].length >= 6 || hadPage(`/from/${slugOf(c)}/`)));
 const todayISO = new Date().toISOString().slice(0, 10);
 const ageAt = (born, at) => born.length === 10 && at && at.length === 10 ? +at.slice(0, 4) - +born.slice(0, 4) - (at.slice(5) < born.slice(5) ? 1 : 0) : null;
 // Title test (8 Dec 2026, data/title_test.json): for the 200 most-shown stars the title answers the age search directly
@@ -584,7 +587,7 @@ const onDay = (md) => dated.filter(p => p.born.slice(5) === md).sort(byViews);
 {
   const gone = P.filter(p => p.died && p.died.length >= 4), byYear = {};
   for (const p of gone) (byYear[p.died.slice(0, 4)] ||= []).push(p);
-  const yearsWith = Object.keys(byYear).filter(y => byYear[y].length >= 3).sort().reverse();
+  const yearsWith = Object.keys(byYear).filter(y => byYear[y].length >= 3 || hadPage(`/remembered/${y}/`)).sort().reverse();
   const lostText = (p) => { const a = ageOf(p); return `${occOf(p)} · died ${niceDate(p.died)}${a != null ? `, aged ${a}` : ""}`; };
   const recent = gone.filter(p => p.died.length === 10).sort((x, y) => y.died.localeCompare(x.died)).slice(0, 30);
   await simple("/remembered/", "Remembered: celebrities who died, year by year", `Actors, musicians, athletes and presenters who have died, most recent first${recent[0] ? `: ${recent.slice(0, 3).map(p => p.name).join(", ")}` : ""}. With dates, ages and a profile for each.`, "Remembered", "The people on CelebsMap who are no longer with us, most recent first. Dates come from Wikidata.",
@@ -727,6 +730,12 @@ await writeFile("data/faces.json", JSON.stringify(Object.fromEntries(P.map(p => 
 await writeFile("data/ids.json", JSON.stringify([...P.map(p => p.id), ...TITLES.map(t => t.id)]));
 await writeFile("data/places.json", JSON.stringify(current.filter(p => p.ll).map(p => [p.name, p.slug, p.ll[0], p.ll[1], p.cat, p.place])));
 const indexable = out.filter(p => !["/privacy/", "/impressum/", "/share/"].includes(p));
+// A page that was in the sitemap and still exists on the site stays in the sitemap, even if this build did not rewrite it
+// (a film that left the top list, an older "why" page). The sitemap never shrinks while the pages are there.
+{ const seenNow = new Set(indexable), { access } = await import("node:fs/promises");
+  for (const m of prevSitemap.matchAll(/<loc>https:\/\/celebsmap\.com(\/[^<]*)<\/loc>/g)) { const pth = m[1];
+    if (seenNow.has(pth) || ["/privacy/", "/impressum/", "/share/", "/status/"].includes(pth)) continue;
+    try { await access("." + pth + "index.html"); indexable.push(pth); seenNow.add(pth); } catch {} } }
 // Honest dates: a page's lastmod is the day its content last changed, not the day of the build.
 for (const pth of ["/", "/trending/", "/news/", "/rumors/"]) lastmod[pth] = todayISO;
 for (const pth of ["/rankings/", "/film/", "/music/", "/sport/", "/media/", "/map/", "/star-of-the-month/", "/archive/"]) lastmod[pth] ||= people.updated.slice(0, 10);
