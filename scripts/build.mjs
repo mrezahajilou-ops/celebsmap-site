@@ -13,6 +13,7 @@ const hall = JSON.parse(await readFile("data/hall.json", "utf8").catch(() => "{}
 // Percentages against a near-zero base are noise, not news: drop them.
 for (const p of people.people) { if (!(p.prev >= 20000)) p.trend = null; else if (p.trend > 999) p.trend = 999; if (!(p.views >= 30000)) p.spike = null; else if (p.spike >= 10) p.spike = Math.round(p.spike); }
 for (const p of people.people) p.occ = (p.occ || []).filter((o, i, a) => !a.some((q, j) => j !== i && q !== o && new RegExp(`(^|[^a-z])${o.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^a-z]|$)`, "i").test(q)));
+{ const seen = new Set(); people.people = people.people.filter(p => !seen.has(p.slug) && seen.add(p.slug)); }
 const P = people.people, current = P.filter(p => !p.stale), bySlug = Object.fromEntries(P.map(p => [p.slug, p]));
 if (!current.length) { console.log("no people data yet, nothing to build"); process.exit(0); }
 // Lead with the occupation the one-line description uses ("American actor" -> film actor before baseball player).
@@ -752,7 +753,7 @@ await writeFile("data/search.json", JSON.stringify(P.map(p => [p.name, p.slug, C
 await writeFile("data/faces.json", JSON.stringify(Object.fromEntries(P.map(p => [p.slug, [p.name, p.cat, initials(p.name), p.photo?.src || "", p.photo?.src || ""]]))));
 await writeFile("data/ids.json", JSON.stringify([...P.map(p => p.id), ...TITLES.map(t => t.id)]));
 await writeFile("data/places.json", JSON.stringify(current.filter(p => p.ll).map(p => [p.name, p.slug, p.ll[0], p.ll[1], p.cat, p.place])));
-const indexable = out.filter(p => !["/privacy/", "/impressum/", "/share/"].includes(p));
+const indexable = [...new Set(out)].filter(p => !["/privacy/", "/impressum/", "/share/"].includes(p));
 // A page that was in the sitemap and still exists on the site stays in the sitemap, even if this build did not rewrite it
 // (a film that left the top list, an older "why" page). The sitemap never shrinks while the pages are there.
 { const seenNow = new Set(indexable), { access } = await import("node:fs/promises");

@@ -122,5 +122,8 @@ const now = new Set([...data.people, ...refreshed].map(p => p.slug));
 const oldOnce = [...new Map(old.people.map(p => [p.slug, p])).values()];
 const stale = [...refreshed, ...oldOnce.filter(p => !now.has(p.slug)).map(p => ({ ...p, stale: true, rank: null, trend: null, day: null, spike: null, seen: tried.has(p.wiki) ? seen : p.seen || null }))]; // no cap: a cap silently dropped 490 profile pages from the sitemap on 7-8 Dec 2026
 data.people.push(...stale);
+{ // Every person once: today's entry first, then a refreshed one, then the oldest kept copy.
+  const seenSlug = new Set(), before = data.people.length; data.people = data.people.filter(p => !seenSlug.has(p.slug) && seenSlug.add(p.slug));
+  if (before !== data.people.length) console.log("people: dropped", before - data.people.length, "repeated entries"); }
 await writeFile("data/people.json", JSON.stringify(data) + "\n");
 console.log("wrote data/people.json:", data.people.length - stale.length, "current +", stale.length, "earlier");
