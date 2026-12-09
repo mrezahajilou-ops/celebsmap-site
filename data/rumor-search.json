@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T16:36:18.925Z",
+ "at": "2026-12-09T16:49:05.343Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -15,20 +15,20 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 8
+   "found": 7
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 6
+   "found": 5
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 4
+   "found": 6
   }
  ],
  "fromTrustedOutlets": 21,
  "fromPersonSearches": 3,
- "keptOnRadar": 16,
+ "keptOnRadar": 14,
  "sample": [
   "Us Weekly | ‘Storage Wars’ Producers in Talks for Possible Cast Shake-Up After Darrell Sheets’",
   "Yahoo Finance | New York Times says Letterboxd will remain free after splurging $330 million for the film site",
@@ -36,7 +36,7 @@
   "Page Six | Ella Langley gives relationship update months after fueling romance rumors with Tucker Wetmore",
   "Cosmopolitan | Alix Earle “Officially” Says She’s “Not” Dating Zack Bia—But Their Rumored Timeline Is a Lot",
   "People.com | Alix Earle Addresses Zack Bia Dating Rumors After Multiple Appearances Together",
-  "Yahoo | Alix Earle Opens Up About Her Dating Life Amid Zack Bia Romance Rumors",
-  "USA Today | Brooks Nader and Carlos Alcaraz stir up rumors after reported Art Basel photos"
+  "USA Today | Brooks Nader and Carlos Alcaraz stir up rumors after reported Art Basel photos",
+  "Yahoo | Alix Earle’s Dating Rumors With Zack Bia Get a Surprising Update — Source"
  ]
 }
