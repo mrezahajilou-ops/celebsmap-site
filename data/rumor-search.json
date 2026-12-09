@@ -1,9 +1,9 @@
 {
- "at": "2026-12-09T17:30:51.445Z",
+ "at": "2026-12-09T17:43:46.788Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 2
+   "found": 1
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
@@ -26,17 +26,17 @@
    "found": 6
   }
  ],
- "fromTrustedOutlets": 21,
+ "fromTrustedOutlets": 20,
  "fromPersonSearches": 4,
  "keptOnRadar": 15,
  "sample": [
   "Us Weekly | ‘Storage Wars’ Producers in Talks for Possible Cast Shake-Up After Darrell Sheets’",
-  "Yahoo Finance | NYT to acquire film social platform Letterboxd for $330M",
   "Yahoo | Ella Langley Confirms Relationship Status Amid Tucker Wetmore Romance Rumors",
   "Page Six | Ella Langley gives relationship update months after fueling romance rumors with Tucker Wetmore",
   "Cosmopolitan | Alix Earle “Officially” Says She’s “Not” Dating Zack Bia—But Their Rumored Timeline Is a Lot",
   "People.com | Alix Earle Addresses Zack Bia Dating Rumors After Multiple Appearances Together",
   "USA Today | Brooks Nader and Carlos Alcaraz stir up rumors after reported Art Basel photos",
+  "Yahoo | Alix Earle Opens Up About Her Dating Life Amid Zack Bia Romance Rumors",
   "Yahoo | Alix Earle’s Dating Rumors With Zack Bia Get a Surprising Update — Source"
  ]
 }
