@@ -13,7 +13,7 @@ const hall = JSON.parse(await readFile("data/hall.json", "utf8").catch(() => "{}
 // Percentages against a near-zero base are noise, not news: drop them.
 for (const p of people.people) { if (!(p.prev >= 20000)) p.trend = null; else if (p.trend > 999) p.trend = 999; if (!(p.views >= 30000)) p.spike = null; else if (p.spike >= 10) p.spike = Math.round(p.spike); }
 for (const p of people.people) p.occ = (p.occ || []).filter((o, i, a) => !a.some((q, j) => j !== i && q !== o && new RegExp(`(^|[^a-z])${o.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^a-z]|$)`, "i").test(q)));
-{ const seen = new Set(); people.people = people.people.filter(p => !seen.has(p.slug) && seen.add(p.slug)); }
+{ const seen = new Set(); people.people = people.people.filter(p => !seen.has(p.slug) && seen.add(p.slug)); for (const p of people.people) if (!p.stale && p.rank == null) p.stale = true; }
 const P = people.people, current = P.filter(p => !p.stale), bySlug = Object.fromEntries(P.map(p => [p.slug, p]));
 if (!current.length) { console.log("no people data yet, nothing to build"); process.exit(0); }
 // Lead with the occupation the one-line description uses ("American actor" -> film actor before baseball player).

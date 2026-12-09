@@ -102,7 +102,8 @@ console.log(`photos: ${got} downloaded, ${kept} unchanged, ${failed} failed`);
 const seen = data.updated.slice(0, 10), tried = new Set(refresh);
 const curSlugs = new Set(data.people.filter(p => !p._r).map(p => p.slug));
 // A refreshed earlier person who is also in today's list stays only in today's list (it was stored twice before 8 Dec 2026).
-const refreshed = data.people.filter(p => p._r && !curSlugs.has(p.slug)).map(p => { delete p._r; return { ...p, stale: true, rank: null, trend: null, day: null, spike: null, seen }; });
+// Copy, never edit in place: deleting _r on the original left every refreshed person in today's list a second time, with no rank.
+const refreshed = data.people.filter(p => p._r && !curSlugs.has(p.slug)).map(({ _r, ...p }) => ({ ...p, stale: true, rank: null, trend: null, day: null, spike: null, seen }));
 data.people = data.people.filter(p => !p._r);
 for (const p of data.people) p.seen = seen;
 // People who dropped out of this month's list keep their page (marked stale) so links never break.
