@@ -61,6 +61,19 @@ const money2 = (v) => v >= 1e9 ? `$${(v / 1e9).toFixed(2).replace(/0$/, "")} bil
 
 // Stock Analiz: the sister site, promoted across CelebsMap.
 const SA = "https://stockanaliz.com";
+// The companies around a person, for a Stock Analiz box on every profile. Facts about the business only, no advice.
+const CO = { NFLX: "Netflix", DIS: "Disney", WBD: "Warner Bros. Discovery", CMCSA: "Comcast (Universal, NBC)", SPOT: "Spotify", LYV: "Live Nation", WMG: "Warner Music Group", NKE: "Nike", MANU: "Manchester United", TKO: "TKO Group (UFC, WWE)", FOXA: "Fox", META: "Meta (Instagram)", GOOGL: "Alphabet (YouTube)", AAPL: "Apple", AMZN: "Amazon", SONY: "Sony", LION: "Lionsgate", IMAX: "IMAX" };
+const WHY = { NFLX: "streams more films and series than anyone", DIS: "owns Marvel, Pixar, Lucasfilm and ESPN", WBD: "owns Warner Bros., HBO and DC", "CMCSA": "owns Universal Pictures and NBC", SPOT: "pays out much of what music earns from streaming", LYV: "runs Ticketmaster and the biggest tours", WMG: "is one of the three big record labels", NKE: "signs more top athletes than any other brand", MANU: "is a football club listed on the New York Stock Exchange", TKO: "owns the UFC and WWE", FOXA: "shows the NFL every Sunday", META: "owns Instagram, where stars reach their fans", GOOGL: "owns YouTube", AAPL: "runs Apple TV and Apple Music", AMZN: "runs Prime Video and owns MGM", SONY: "owns Columbia Pictures and Sony Music", LION: "makes The Hunger Games and John Wick", IMAX: "runs the biggest screens in cinema" };
+const moneyTickers = (p) => {
+  const occ = (p.occ || []).join(" ");
+  if (p.cat === "Music") return ["SPOT", "LYV", "WMG"];
+  if (p.cat === "Sport") return /wrestler|mixed martial|boxer/.test(occ) ? ["TKO", "NKE"] : /association football/.test(occ) ? ["NKE", "MANU"] : /American football/.test(occ) ? ["FOXA", "DIS", "NKE"] : ["NKE", "DIS"];
+  if (p.cat === "Media") return ["META", "GOOGL"];
+  const fromTitles = []; for (const t of titlesOf[p.slug] || []) for (const [tk] of tickersOf(t)) if (!fromTitles.includes(tk)) fromTitles.push(tk);
+  return [...fromTitles, "NFLX", "DIS", "WBD"].filter((x, i, a) => a.indexOf(x) === i).slice(0, 3);
+};
+const moneyBox = (p) => { const tk = moneyTickers(p).filter(x => CO[x]);
+  return `<aside class="sabox"><div><b>The business around ${esc(p.name)}</b><p>${tk.map(x => `<a href="${SA}/stock/#${x}" rel="noopener">${esc(CO[x].replace(/ \(.*\)/, ""))} (${x})</a> ${WHY[x]}`).join(". ")}. Scores, fair value and ten years of financials for each, free on Stock Analiz.</p></div><a class="sabtn" href="${SA}/stock/#${tk[0]}" rel="noopener">See ${tk[0]} →</a></aside>`; };
 const saBox = (lead) => `<aside class="sabox"><div><b>${lead || "Following the money?"}</b><p>Stock Analiz is our free site for US stocks: a five-part score, fair value, ten years of financials and what the super investors are buying.</p></div><a class="sabtn" href="${SA}/" rel="noopener">Open Stock Analiz →</a></aside>`;
 // Net worth estimates with a named source (data/worth.json) replace the older Wikidata figure.
 const worthData = JSON.parse(await readFile("data/worth.json", "utf8").catch(() => "{}"));
@@ -145,7 +158,7 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\
 ${body}
 </main>
 <footer class="foot"><div class="wrap">
-<span>© CelebsMap</span><a href="/live/">Live now</a><a href="/movies/">Movies</a><a href="/tv/">TV series</a><a href="/actors/">Actors</a><a href="/people/">All celebrities A–Z</a><a href="/birthdays/">Birthdays</a><a href="/remembered/">Remembered</a><a href="/archive/">Archive</a><a href="/compare/">Compare</a><a href="/photo-credits/">Photo credits &amp; licences</a><a href="/how-it-works/">How rankings work</a><a href="/report/">Report a photo or a story</a><a href="/privacy/">Privacy</a><a href="/impressum/">Imprint</a>
+<span>© CelebsMap</span><a href="/live/">Live now</a><a href="/movies/">Movies</a><a href="/tv/">TV series</a><a href="/actors/">Actors</a><a href="/stocks-behind-the-stars/">Stocks behind the stars</a><a href="/people/">All celebrities A–Z</a><a href="/birthdays/">Birthdays</a><a href="/remembered/">Remembered</a><a href="/archive/">Archive</a><a href="/compare/">Compare</a><a href="/photo-credits/">Photo credits &amp; licences</a><a href="/how-it-works/">How rankings work</a><a href="/report/">Report a photo or a story</a><a href="/privacy/">Privacy</a><a href="/impressum/">Imprint</a>
 <p class="sister">Also from us: <a href="${SA}/" rel="noopener"><b>Stock Analiz</b></a> — free US stock analysis, scores and fair value.</p>
 <p>Page-view data: Wikimedia Foundation. Facts: Wikidata (CC0). Headlines link to the outlets that published them. Updated ${niceDate(people.updated.slice(0, 10))}.</p>
 </div></footer>
@@ -254,7 +267,7 @@ ${trending.length ? `<section><div class="shead"><div><h2>Trending today</h2><p 
 
 ${risers.length ? `<section><div class="shead"><div><h2>Fastest rising</h2><p class="hint">Biggest jump in searches from the month before.</p></div><a class="more" href="/rankings/">Full ranking →</a></div><div class="pgrid">${risers.map(p => `<a class="pcard" href="${url(p)}">${face(p, "md")}<b>${esc(p.name)}</b><small>${trend(p).replace(/<[^>]+>/g, "")} · ${num(p.views)} views</small></a>`).join("")}</div></section>` : ""}
 
-<section>${saBox("Celebrities get rich. So can investors.")}</section>
+<section><div class="shead"><h2>Stocks behind the stars</h2><a class="more" href="/stocks-behind-the-stars/">All companies →</a></div><p class="stkchips">${["NFLX", "DIS", "WBD", "CMCSA", "SPOT", "LYV", "TKO", "NKE", "SONY", "LION", "IMAX", "META"].map(x => `<a class="chip" href="${SA}/stock/#${x}" rel="noopener"><b>${x}</b> ${esc(CO[x].replace(/ \(.*\)/, ""))}</a>`).join("")}</p>${saBox("Celebrities get rich. So can investors.")}</section>
 ${birthdays.length ? `<section><div class="shead"><div><h2>Birthdays this week</h2><p class="hint">Stars with a birthday in the next seven days.</p></div><a class="more" href="/birthdays/">All birthdays →</a></div><div class="pgrid">${birthdays.map(bdayCard).join("")}</div></section>` : ""}
 
 <section class="two">
@@ -357,6 +370,7 @@ ${s.length > 2 ? `<section><div class="shead"><h2>Attention over the last 12 mon
 <div class="col-main">
 <div><h2>About</h2>${about.map(t => `<p>${esc(t)}</p>`).join("")}<p class="hint">More: <a href="https://en.wikipedia.org/wiki/${esc(p.wiki)}" rel="noopener" target="_blank">Wikipedia article</a></p></div>
 ${qa.length ? `<div class="qa"><h2>Quick answers about ${esc(p.name)}</h2>${qa.map(([q, a]) => `<h3>${esc(q)}</h3><p>${a}</p>`).join("")}</div>` : ""}
+${moneyBox(p)}
 <div data-live-person="${p.slug}" data-name="${esc(p.name)}"><h2>Latest news</h2>${myNews.length ? `<ul class="nlist">${myNews.map(newsRow).join("")}</ul>` : `<p class="empty">No headlines about ${esc(p.name)} in the last three weeks.</p>`}</div>
 <div data-live-prumors><h2>Rumors and reports</h2>${myRumors.length ? `<div class="rgrid one">${myRumors.map(rumorCard).join("")}</div>` : `<p class="empty">Nothing on the radar for ${esc(p.name)} right now.</p>`}</div>
 ${cr.length ? `<div><h2>${p.cat === "Music" ? "Releases" : "Film and TV credits"}</h2><ul class="credits">${cr.map(w => `<li>${titleByName[w[0].toLowerCase()] ? `<a href="${tUrl(titleByName[w[0].toLowerCase()])}"><b>${esc(w[0])}</b></a>` : `<b>${esc(w[0])}</b>`}<small>${[w[2], w[1]].filter(Boolean).join(" · ")}</small></li>`).join("")}</ul><p class="hint">A selection from Wikidata, not a complete list.</p></div>` : p.works.length ? `<div><h2>Known for</h2><div class="tags">${p.works.map(w => `<span>${esc(w)}</span>`).join("")}</div></div>` : ""}
@@ -716,6 +730,15 @@ ${alsoCast.length ? `<div><h2>Same faces, other titles</h2><div class="cols one"
   // On the actors page a person is described by what people know them from right now, not by a first-listed job such as "model".
   const actLine = (p) => { const t = (titlesOf[p.slug] || [])[0]; return t ? `${t.name} (${tYear(t)})` : (p.occ.find(o => /actor|actress/.test(o)) || occOf(p)); };
   const acard = (p) => `<a class="pcard" href="${url(p)}">${face(p, "md")}<b>${esc(p.name)}</b><small>${esc(actLine(p))}${p.rank ? ` · #${p.rank}` : ""}</small></a>`;
+  // Stocks behind the stars: each listed company, what it owns, and the titles and people on CelebsMap tied to it.
+  { const order = ["NFLX", "DIS", "WBD", "CMCSA", "AMZN", "AAPL", "SONY", "LION", "IMAX", "SPOT", "LYV", "WMG", "TKO", "NKE", "MANU", "FOXA", "META", "GOOGL"];
+    const ts = {}; for (const t of TITLES) for (const [tk] of tickersOf(t)) (ts[tk] ||= []).push(t);
+    const ps = {}; for (const p of current) for (const tk of moneyTickers(p)) (ps[tk] ||= []).push(p);
+    const block = (x) => { const tl = (ts[x] || []).sort((a, b) => b.d30 - a.d30).slice(0, 6), pl = (ps[x] || []).slice(0, 8);
+      return `<div class="stkrow"><h2><a href="${SA}/stock/#${x}" rel="noopener">${esc(CO[x])} <span class="chip">${x}</span></a></h2><p>${esc(CO[x].replace(/ \(.*\)/, ""))} ${WHY[x]}.</p>${tl.length ? `<p class="hint">On CelebsMap: ${tl.map(t => `<a href="${tUrl(t)}">${esc(t.name)}</a>`).join(", ")}</p>` : ""}${pl.length ? `<p class="hint">Stars in its world: ${pl.map(p => `<a href="${url(p)}">${esc(p.name)}</a>`).join(", ")}</p>` : ""}<p><a class="sabtn" href="${SA}/stock/#${x}" rel="noopener">Score, fair value and financials for ${x} →</a></p></div>`; };
+    await simple("/stocks-behind-the-stars/", "Stocks behind the stars: the listed companies behind films, music and sport", `The companies on the stock market behind the celebrities people search: ${order.slice(0, 6).join(", ")} and more, with the films, series and stars tied to each.`, "Stocks behind the stars", "Fame runs on companies you can look up on the stock market: the studios and streamers behind the films, the labels and ticket sellers behind the tours, the brands behind the athletes. Each one links to its free analysis on Stock Analiz, our sister site. This page is information, not investment advice.",
+      `<div class="stklist">${order.filter(x => CO[x]).map(block).join("")}</div>${saBox("Every US stock, scored for free")}`, { mod: people.updated });
+  }
   await simple("/actors/", "Actors people are searching right now: the most searched and fastest rising", `The most searched actors this month${actors.length ? `: ${actors.slice(0, 3).map(p => p.name).join(", ")}` : ""}, the fastest rising names, and the actors in the most searched films and series.`, "Actors", "The actors people are looking up most, who is rising fastest today, and who is in the films and series everyone is searching.",
     `<div class="pgrid">${actors.slice(0, 12).map(acard).join("")}</div>
 ${rising.length ? `<h2 style="margin-top:38px">Rising today</h2><div class="cols">${rising.map(p => prow(p, `${num(p.day)} searches yesterday · ${p.spike >= 10 ? Math.round(p.spike) : p.spike}× usual`)).join("")}</div>` : ""}
