@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T17:32:19.407Z",
+ "at": "2026-12-10T17:45:31.519Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -7,7 +7,7 @@
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
-   "error": "Error: HTTP 429"
+   "found": 0
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
@@ -15,28 +15,28 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "error": "Error: HTTP 429"
+   "found": 11
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "error": "Error: HTTP 429"
+   "found": 1
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
    "found": 6
   }
  ],
- "fromTrustedOutlets": 9,
+ "fromTrustedOutlets": 21,
  "fromPersonSearches": 7,
- "keptOnRadar": 12,
+ "keptOnRadar": 13,
  "sample": [
   "Yahoo Sports | Cal football reportedly in talks to play future UCLA game in Australia",
   "Yahoo Finance | Exclusive-Mediawan in talks with 'Hunger Games' maker Lionsgate over possible merger, sources say",
   "Us Weekly | ‘Storage Wars’ Producers in Talks for Possible Cast Shake-Up After Darrell Sheets’",
-  "ABC News - Breaking News, Latest News and Videos | Pink announces end of marriage to Carey Hart after 20 years",
-  "Yahoo | Guy Fieri’s Son Hunter Fieri Really Ate With Wife's Birthday Tribute",
-  "Digital Spy | HBO boss responds to The White Lotus \"all-star season\" rumours with huge update",
-  "Yahoo News UK | Kings’ Darius Acuff Jr. and Gamecocks star Jordan Lee spark romance rumours",
-  "Sky Sports | Transfer Centre LIVE! Football transfer news, updates and rumours"
+  "Complex | Brock Bowers Shuts Down Sophie Cunningham Dating Rumors: 'It Was Pretty Funny'",
+  "Yahoo Sports | Already-Engaged Brock Bowers Sets Record Straight on Sophie Cunningham Dating Rumors",
+  "Cosmopolitan | Alix Earle “Officially” Says She’s “Not” Dating Zack Bia—But Their Rumored Timeline Is a Lot",
+  "Parade Magazine | Kelly Clarkson and Riley Green Spark Romance Rumors With Flirty ‘The Voice’ Moment",
+  "Page Six | Ella Langley gives relationship update months after fueling romance rumors with Tucker Wetmore"
  ]
 }
