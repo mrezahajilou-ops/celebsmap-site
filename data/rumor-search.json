@@ -1,40 +1,42 @@
 {
- "at": "2026-12-10T20:04:34.653Z",
+ "at": "2026-12-10T20:17:32.773Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "error": "Error: HTTP 503"
+   "found": 6
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
-   "error": "Error: HTTP 503"
+   "found": 0
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
-   "error": "Error: HTTP 503"
+   "found": 0
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "error": "Error: HTTP 503"
+   "found": 12
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "error": "Error: HTTP 503"
+   "found": 1
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "error": "Error: HTTP 503"
+   "found": 8
   }
  ],
- "fromTrustedOutlets": 0,
+ "fromTrustedOutlets": 27,
  "fromPersonSearches": 6,
  "keptOnRadar": 10,
  "sample": [
-  "Yahoo | Rocky Balboa Could Return! Sylvester Stallone Drops Major Franchise Bombshell!",
-  "ELLE | Ella Langley Shared a Candid Update on Her Relationship Status Amid Tucker Wetmore Rumors",
-  "Cosmopolitan | Bad News: TMZ Claims Ella Langley and Tucker Wetmore’s Rumored Romance Is Over",
-  "Page Six | Ella Langley gives relationship update months after fueling romance rumors with Tucker Wetmore",
-  "The Times of India | Bruce Willis' communication abilities reportedly deteriorate as family rallies around actor ahead of Chri",
-  "Billboard | Teary-Eyed Miley Cyrus Recalls Final Phone Call With Dolly Parton"
+  "Deadline | Mediawan & Lionsgate In Talks Over Possible Merger",
+  "Yahoo Sports | Cal football reportedly in talks to play future UCLA game in Australia",
+  "Yahoo Finance | Exclusive-Mediawan in talks with 'Hunger Games' maker Lionsgate over possible merger, sources say",
+  "Us Weekly | ‘Storage Wars’ Producers in Talks for Possible Cast Shake-Up After Darrell Sheets’",
+  "Yahoo Finance | Auterion raises $150 million to make military drone software",
+  "Yahoo Finance | Letterboxd’s future in focus after $330M NYT deal",
+  "Complex | Brock Bowers Shuts Down Sophie Cunningham Dating Rumors: 'It Was Pretty Funny'",
+  "The Times of India | Brock Bowers faces Sophie Cunningham dating rumors after Las Vegas photo, but his fiancée changes the nar"
  ]
 }
