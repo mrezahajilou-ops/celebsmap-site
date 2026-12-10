@@ -1,9 +1,9 @@
 {
- "at": "2026-12-10T02:36:14.313Z",
+ "at": "2026-12-10T02:49:14.848Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "error": "Error: HTTP 429"
+   "found": 2
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
@@ -15,7 +15,7 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 9
+   "found": 10
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
@@ -23,20 +23,20 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 5
+   "found": 4
   }
  ],
- "fromTrustedOutlets": 17,
+ "fromTrustedOutlets": 19,
  "fromPersonSearches": 5,
  "keptOnRadar": 16,
  "sample": [
-  "Yahoo | Bears’ Caleb Williams Sparks Dating Rumors With London Model",
+  "Yahoo Sports | Cal football reportedly in talks to play future UCLA game in Australia",
+  "Us Weekly | ‘Storage Wars’ Producers in Talks for Possible Cast Shake-Up After Darrell Sheets’",
   "Cosmopolitan | Alix Earle “Officially” Says She’s “Not” Dating Zack Bia—But Their Rumored Timeline Is a Lot",
+  "Yahoo | Ella Langley Confirms Relationship Status Amid Tucker Wetmore Romance Rumors",
   "Page Six | Ella Langley gives relationship update months after fueling romance rumors with Tucker Wetmore",
   "People.com | Alix Earle Addresses Zack Bia Dating Rumors After Multiple Appearances Together",
-  "USA Today | Brooks Nader and Carlos Alcaraz stir up rumors after reported Art Basel photos",
   "Us Weekly | The Truth About Sophie Cunningham and Brock Bowers Dating Rumors After They Were Spotted in Vegas",
-  "Yahoo | Alix Earle’s Dating Rumors With Zack Bia Get a Surprising Update — Source",
-  "Yahoo | Popular singer files for divorce months after dismissing split rumors as ‘fake news’"
+  "USA Today | Brooks Nader and Carlos Alcaraz stir up rumors after reported Art Basel photos"
  ]
 }
