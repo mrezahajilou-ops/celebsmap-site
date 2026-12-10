@@ -1,9 +1,9 @@
 {
- "at": "2026-12-10T20:47:07.026Z",
+ "at": "2026-12-10T21:00:21.265Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 6
+   "found": 5
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
@@ -15,7 +15,7 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 13
+   "found": 12
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
@@ -26,17 +26,17 @@
    "found": 7
   }
  ],
- "fromTrustedOutlets": 26,
- "fromPersonSearches": 9,
+ "fromTrustedOutlets": 24,
+ "fromPersonSearches": 8,
  "keptOnRadar": 12,
  "sample": [
-  "Deadline | Mediawan & Lionsgate In Talks Over Possible Merger",
   "Yahoo Sports | Cal football reportedly in talks to play future UCLA game in Australia",
   "Yahoo Finance | Exclusive-Mediawan in talks with 'Hunger Games' maker Lionsgate over possible merger, sources say",
   "Us Weekly | ‘Storage Wars’ Producers in Talks for Possible Cast Shake-Up After Darrell Sheets’",
   "Yahoo Finance | Auterion raises $150 million to make military drone software",
   "Yahoo Finance | Letterboxd’s future in focus after $330M NYT deal",
   "Complex | Brock Bowers Shuts Down Sophie Cunningham Dating Rumors: 'It Was Pretty Funny'",
-  "The Times of India | Brock Bowers faces Sophie Cunningham dating rumors after Las Vegas photo, but his fiancée changes the nar"
+  "The Times of India | Brock Bowers faces Sophie Cunningham dating rumors after Las Vegas photo, but his fiancée changes the nar",
+  "Yahoo Sports | Already-Engaged Brock Bowers Sets Record Straight on Sophie Cunningham Dating Rumors"
  ]
 }
