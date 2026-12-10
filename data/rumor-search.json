@@ -1,9 +1,9 @@
 {
- "at": "2026-12-10T22:34:11.334Z",
+ "at": "2026-12-10T22:47:19.928Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 5
+   "found": 4
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
@@ -26,17 +26,17 @@
    "found": 5
   }
  ],
- "fromTrustedOutlets": 24,
+ "fromTrustedOutlets": 23,
  "fromPersonSearches": 6,
  "keptOnRadar": 13,
  "sample": [
-  "Deadline | Mediawan & Lionsgate In Talks Over Possible Merger",
-  "Yahoo Sports | Cal football reportedly in talks to play future UCLA game in Australia",
   "Yahoo Finance | Exclusive-Mediawan in talks with 'Hunger Games' maker Lionsgate over possible merger, sources say",
+  "Yahoo Sports | Cal football reportedly in talks to play future UCLA game in Australia",
   "Yahoo Finance | Auterion raises $150 million to make military drone software",
   "Yahoo Finance | Letterboxd’s future in focus after $330M NYT deal",
   "MARCA | “I go out with someone new every day”: Sophie Cunningham debunks dating rumors with Brock Bowers after their viral photos of them having dinner in Las Vegas",
   "Complex | Brock Bowers Shuts Down Sophie Cunningham Dating Rumors: 'It Was Pretty Funny'",
-  "The Times of India | Brock Bowers faces Sophie Cunningham dating rumors after Las Vegas photo, but his fiancée changes the nar"
+  "The Times of India | Brock Bowers faces Sophie Cunningham dating rumors after Las Vegas photo, but his fiancée changes the nar",
+  "Yahoo News Singapore | Ahem, Nathan Fielder Was Just Spotted With Author Emma Cline After Months of Romance Rumors"
  ]
 }
