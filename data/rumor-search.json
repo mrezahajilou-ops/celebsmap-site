@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T07:31:53.732Z",
+ "at": "2026-12-10T07:44:52.963Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,14 +19,14 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 2
+   "found": 3
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
    "found": 5
   }
  ],
- "fromTrustedOutlets": 20,
+ "fromTrustedOutlets": 21,
  "fromPersonSearches": 6,
  "keptOnRadar": 16,
  "sample": [
@@ -34,8 +34,8 @@
   "Us Weekly | ‘Storage Wars’ Producers in Talks for Possible Cast Shake-Up After Darrell Sheets’",
   "Yahoo Sports | Already-Engaged Brock Bowers Sets Record Straight on Sophie Cunningham Dating Rumors",
   "Cosmopolitan | Alix Earle “Officially” Says She’s “Not” Dating Zack Bia—But Their Rumored Timeline Is a Lot",
-  "Page Six | Ella Langley gives relationship update months after fueling romance rumors with Tucker Wetmore",
   "People.com | Alix Earle Addresses Zack Bia Dating Rumors After Multiple Appearances Together",
+  "Page Six | Ella Langley gives relationship update months after fueling romance rumors with Tucker Wetmore",
   "Yahoo | Alix Earle Shuts Down Zack Bia Dating Rumors With a Blunt Response",
   "Yahoo | Alix Earle’s Dating Rumors With Zack Bia Get a Surprising Update — Source"
  ]
