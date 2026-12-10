@@ -1,9 +1,9 @@
 {
- "at": "2026-12-10T18:11:52.985Z",
+ "at": "2026-12-10T18:28:18.491Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 3
+   "found": 4
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
@@ -26,17 +26,17 @@
    "found": 7
   }
  ],
- "fromTrustedOutlets": 22,
+ "fromTrustedOutlets": 23,
  "fromPersonSearches": 7,
  "keptOnRadar": 10,
  "sample": [
   "Yahoo Sports | Cal football reportedly in talks to play future UCLA game in Australia",
   "Yahoo Finance | Exclusive-Mediawan in talks with 'Hunger Games' maker Lionsgate over possible merger, sources say",
   "Us Weekly | ‘Storage Wars’ Producers in Talks for Possible Cast Shake-Up After Darrell Sheets’",
+  "Yahoo Finance | Auterion raises $150 million to make military drone software",
   "Complex | Brock Bowers Shuts Down Sophie Cunningham Dating Rumors: 'It Was Pretty Funny'",
+  "The Times of India | Brock Bowers faces Sophie Cunningham dating rumors after Las Vegas photo, but his fiancée changes the nar",
   "Yahoo Sports | Already-Engaged Brock Bowers Sets Record Straight on Sophie Cunningham Dating Rumors",
-  "Cosmopolitan | Alix Earle “Officially” Says She’s “Not” Dating Zack Bia—But Their Rumored Timeline Is a Lot",
-  "Parade Magazine | Kelly Clarkson and Riley Green Spark Romance Rumors With Flirty ‘The Voice’ Moment",
-  "Page Six | Ella Langley gives relationship update months after fueling romance rumors with Tucker Wetmore"
+  "Cosmopolitan | Alix Earle “Officially” Says She’s “Not” Dating Zack Bia—But Their Rumored Timeline Is a Lot"
  ]
 }
