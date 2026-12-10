@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T16:23:31.653Z",
+ "at": "2026-12-10T16:36:32.167Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -7,7 +7,7 @@
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
-   "error": "Error: HTTP 429"
+   "found": 0
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
@@ -15,7 +15,7 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 12
+   "found": 10
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
@@ -26,8 +26,8 @@
    "found": 6
   }
  ],
- "fromTrustedOutlets": 22,
- "fromPersonSearches": 6,
+ "fromTrustedOutlets": 20,
+ "fromPersonSearches": 7,
  "keptOnRadar": 13,
  "sample": [
   "Yahoo Sports | Cal football reportedly in talks to play future UCLA game in Australia",
@@ -36,7 +36,7 @@
   "Complex | Brock Bowers Shuts Down Sophie Cunningham Dating Rumors: 'It Was Pretty Funny'",
   "Yahoo Sports | Already-Engaged Brock Bowers Sets Record Straight on Sophie Cunningham Dating Rumors",
   "Cosmopolitan | Alix Earle “Officially” Says She’s “Not” Dating Zack Bia—But Their Rumored Timeline Is a Lot",
-  "People.com | Alix Earle Addresses Zack Bia Dating Rumors After Multiple Appearances Together",
-  "Page Six | Ella Langley gives relationship update months after fueling romance rumors with Tucker Wetmore"
+  "Page Six | Ella Langley gives relationship update months after fueling romance rumors with Tucker Wetmore",
+  "Us Weekly | Kendall Jenner Addresses Rumors She Dated Justin Bieber and Lewis Hamilton in the Past"
  ]
 }
