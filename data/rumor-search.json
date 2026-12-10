@@ -1,9 +1,9 @@
 {
- "at": "2026-12-10T19:08:20.563Z",
+ "at": "2026-12-10T19:21:16.159Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 5
+   "found": 4
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
@@ -15,7 +15,7 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 13
+   "found": 12
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
@@ -26,7 +26,7 @@
    "found": 8
   }
  ],
- "fromTrustedOutlets": 27,
+ "fromTrustedOutlets": 25,
  "fromPersonSearches": 6,
  "keptOnRadar": 10,
  "sample": [
@@ -34,9 +34,9 @@
   "Yahoo Finance | Exclusive-Mediawan in talks with 'Hunger Games' maker Lionsgate over possible merger, sources say",
   "Us Weekly | ‘Storage Wars’ Producers in Talks for Possible Cast Shake-Up After Darrell Sheets’",
   "Yahoo Finance | Auterion raises $150 million to make military drone software",
-  "Yahoo Finance | Letterboxd’s future in focus after $330M NYT deal",
   "Complex | Brock Bowers Shuts Down Sophie Cunningham Dating Rumors: 'It Was Pretty Funny'",
   "The Times of India | Brock Bowers faces Sophie Cunningham dating rumors after Las Vegas photo, but his fiancée changes the nar",
-  "Yahoo Sports | Already-Engaged Brock Bowers Sets Record Straight on Sophie Cunningham Dating Rumors"
+  "Yahoo Sports | Already-Engaged Brock Bowers Sets Record Straight on Sophie Cunningham Dating Rumors",
+  "Cosmopolitan | Alix Earle “Officially” Says She’s “Not” Dating Zack Bia—But Their Rumored Timeline Is a Lot"
  ]
 }
