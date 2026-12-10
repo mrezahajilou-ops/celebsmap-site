@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T00:32:40.286Z",
+ "at": "2026-12-10T00:45:33.552Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -19,11 +19,11 @@
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 2
+   "found": 3
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 4
+   "found": 3
   }
  ],
  "fromTrustedOutlets": 17,
@@ -33,9 +33,9 @@
   "Yahoo Sports | Cal football reportedly in talks to play future UCLA game in Australia",
   "Us Weekly | ‘Storage Wars’ Producers in Talks for Possible Cast Shake-Up After Darrell Sheets’",
   "Cosmopolitan | Alix Earle “Officially” Says She’s “Not” Dating Zack Bia—But Their Rumored Timeline Is a Lot",
-  "Yahoo | Ella Langley Confirms Relationship Status Amid Tucker Wetmore Romance Rumors",
   "Page Six | Ella Langley gives relationship update months after fueling romance rumors with Tucker Wetmore",
   "People.com | Alix Earle Addresses Zack Bia Dating Rumors After Multiple Appearances Together",
+  "Yahoo | Alix Earle’s Dating Rumors With Zack Bia Get a Surprising Update — Source",
   "Us Weekly | The Truth About Sophie Cunningham and Brock Bowers Dating Rumors After They Were Spotted in Vegas",
   "USA Today | Brooks Nader and Carlos Alcaraz stir up rumors after reported Art Basel photos"
  ]
