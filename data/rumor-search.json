@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T11:36:23.375Z",
+ "at": "2026-12-10T11:49:32.482Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -7,7 +7,7 @@
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
-   "error": "Error: HTTP 429"
+   "found": 0
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
@@ -23,11 +23,11 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 5
+   "found": 6
   }
  ],
- "fromTrustedOutlets": 19,
- "fromPersonSearches": 6,
+ "fromTrustedOutlets": 20,
+ "fromPersonSearches": 5,
  "keptOnRadar": 12,
  "sample": [
   "Yahoo Sports | Cal football reportedly in talks to play future UCLA game in Australia",
