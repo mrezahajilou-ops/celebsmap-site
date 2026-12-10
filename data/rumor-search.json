@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T18:41:54.629Z",
+ "at": "2026-12-10T18:55:10.186Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -23,12 +23,12 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 7
+   "found": 8
   }
  ],
- "fromTrustedOutlets": 24,
- "fromPersonSearches": 6,
- "keptOnRadar": 10,
+ "fromTrustedOutlets": 25,
+ "fromPersonSearches": 7,
+ "keptOnRadar": 11,
  "sample": [
   "Yahoo Sports | Cal football reportedly in talks to play future UCLA game in Australia",
   "Yahoo Finance | Exclusive-Mediawan in talks with 'Hunger Games' maker Lionsgate over possible merger, sources say",
