@@ -83,6 +83,11 @@ for (const [sl, w] of Object.entries(worthData)) if (bySlugAll[sl]) bySlugAll[sl
 const stories = [];
 for (const f of (await readdir("data/articles").catch(() => [])).filter(f => f.endsWith(".json"))) { try { stories.push(JSON.parse(await readFile("data/articles/" + f, "utf8"))); } catch (e) { console.log("story skipped:", f); } }
 stories.sort((a, b) => b.date.localeCompare(a.date));
+// Hand-written profiles (data/bios/<slug>.json, from 15 Dec 2026): who the person is, in a few paragraphs, written from the
+// sources listed in the file. Google's December 2026 spam update pushed the template-built star pages down; the pages people
+// searched most get real writing first.
+const BIOS = {};
+for (const f of (await readdir("data/bios").catch(() => [])).filter(f => f.endsWith(".json"))) { try { const b = JSON.parse(await readFile("data/bios/" + f, "utf8")); if (b.text?.length) BIOS[f.slice(0, -5)] = b; } catch (e) { console.log("bio skipped:", f); } }
 const storyUrl = (a) => `/stories/${a.slug}/`;
 const liveCard = (e) => { const p = bySlugAll[e.key], h = e.heads.filter(x => !SENS_LIVE.test(x.t)).slice(-1)[0] || e.heads.slice(-1)[0]; return `<a class="lcard" href="${e.url}">${p?.photo ? face(p, "md") : `<span class="face md mono lmono">${esc(e.name.split(" ").map(w => w[0]).slice(0, 2).join(""))}</span>`}<span><small>${e.type === "title" ? esc(e.kind || "title") : esc(p ? CAT[p.cat]?.label || "" : CAT[e.cat]?.label || "")}${e.g ? ` · ${gfmt(e.g)} searches` : ""} · ${ago(e.first)}</small><b>${esc(e.name)}</b>${h ? `<i>${esc(h.t)} <em>${esc(h.s)}</em></i>` : ""}</span></a>`; };
 const netStory = {}; for (const a of stories) if (a.tag === "Net worth" && a.people.length && a.slug.startsWith(a.people[0])) netStory[a.people[0]] = storyUrl(a);
@@ -369,6 +374,7 @@ ${s.length > 2 ? `<section><div class="shead"><h2>Attention over the last 12 mon
 <div class="chartbox"><div class="chart">${s.map(x => `<div class="cbar${x === peak ? " peak" : ""}"><span class="bv">${num(x[1])}</span><i style="height:${Math.max(3, Math.round(x[1] / max * 150))}px"></i><span class="bm">${MONTHS[+x[0].slice(5, 7) - 1].slice(0, 3)}</span></div>`).join("")}</div></div></section>` : ""}
 <section class="pcols">
 <div class="col-main">
+${BIOS[p.slug] ? `<div class="bio"><h2>${p.died ? "Who was" : "Who is"} ${esc(p.name)}?</h2>${BIOS[p.slug].text.map(t => `<p>${esc(t)}</p>`).join("")}<p class="hint">Written by CelebsMap’s AI editor from ${(BIOS[p.slug].sources || []).map(([n, u]) => u ? `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(n)}</a>` : esc(n)).join(", ")}, in our own words${BIOS[p.slug].checked ? ` · checked ${niceDate(BIOS[p.slug].checked)}` : ""}. Spotted a mistake? <a href="/report/">Tell us</a>.</p></div>` : ""}
 <div><h2>About</h2>${about.map(t => `<p>${esc(t)}</p>`).join("")}<p class="hint">More: <a href="https://en.wikipedia.org/wiki/${esc(p.wiki)}" rel="noopener" target="_blank">Wikipedia article</a></p></div>
 ${qa.length ? `<div class="qa"><h2>Quick answers about ${esc(p.name)}</h2>${qa.map(([q, a]) => `<h3>${esc(q)}</h3><p>${a}</p>`).join("")}</div>` : ""}
 ${moneyBox(p)}
