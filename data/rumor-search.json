@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T11:25:07.421Z",
+ "at": "2026-12-15T11:38:04.774Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -7,7 +7,7 @@
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
-   "found": 3
+   "found": 4
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
@@ -26,17 +26,17 @@
    "found": 2
   }
  ],
- "fromTrustedOutlets": 18,
+ "fromTrustedOutlets": 19,
  "fromPersonSearches": 5,
  "keptOnRadar": 26,
  "sample": [
   "The Times of India | Israel PM Eisenkot planning to meet Trump at Florida's Mar-a-Lago next week: Report",
   "The Times of India | Top News Audio Briefing - 14 Dec 2026, 12 AM",
   "Entertainment Weekly | Joey Fatone addresses rumored *NSYNC rift with Justin Timberlake amid his docuseries",
+  "NME | Watch Mick Jagger play Jesus’ grandma with Robert De Niro on ‘SNL’",
   "Yahoo | Taylor Swift Celebrates Birthday With Unexpected Guest Years After Rumored Feud While Travis Kelce Is Away",
   "Rolling Stone Australia | Jim Adkins on the Green Day–Blink-182 'Feud' Rumours",
   "E! News | Megan Fox Reveals She's 2 Years Celibate While Addressing Michele Morrone Dating Rumors",
-  "People.com | Megan Fox Reveals She’s Been Celibate for 2 Years as She Shuts Down Michele Morrone Dating Rumors",
-  "Yahoo | Rylee Arnold sparks dating rumors with NHL star weeks after Walker Lyons split"
+  "People.com | Megan Fox Reveals She’s Been Celibate for 2 Years as She Shuts Down Michele Morrone Dating Rumors"
  ]
 }
