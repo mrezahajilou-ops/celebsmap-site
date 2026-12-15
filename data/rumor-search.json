@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T12:16:57.196Z",
+ "at": "2026-12-15T12:32:25.710Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -15,7 +15,7 @@
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 8
+   "found": 9
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
@@ -26,9 +26,9 @@
    "found": 2
   }
  ],
- "fromTrustedOutlets": 18,
- "fromPersonSearches": 5,
- "keptOnRadar": 26,
+ "fromTrustedOutlets": 19,
+ "fromPersonSearches": 6,
+ "keptOnRadar": 27,
  "sample": [
   "The Times of India | Israel PM Eisenkot planning to meet Trump at Florida's Mar-a-Lago next week: Report",
   "The Times of India | Top News Audio Briefing - 14 Dec 2026, 12 AM",
