@@ -88,6 +88,7 @@ stories.sort((a, b) => b.date.localeCompare(a.date));
 // searched most get real writing first.
 const BIOS = {};
 for (const f of (await readdir("data/bios").catch(() => [])).filter(f => f.endsWith(".json"))) { try { const b = JSON.parse(await readFile("data/bios/" + f, "utf8")); if (b.text?.length) BIOS[f.slice(0, -5)] = b; } catch (e) { console.log("bio skipped:", f); } }
+const bioBlock = (name, died, b) => `<div class="bio"><h2>${died ? "Who was" : "Who is"} ${esc(name)}?</h2>${b.text.map(t => `<p>${esc(t)}</p>`).join("")}<p class="hint">Written by CelebsMap’s AI editor from ${(b.sources || []).map(([n, u]) => u ? `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(n)}</a>` : esc(n)).join(", ")}, in our own words${b.checked ? ` · checked ${niceDate(b.checked)}` : ""}. Spotted a mistake? <a href="/report/">Tell us</a>.</p></div>`;
 const storyUrl = (a) => `/stories/${a.slug}/`;
 const liveCard = (e) => { const p = bySlugAll[e.key], h = e.heads.filter(x => !SENS_LIVE.test(x.t)).slice(-1)[0] || e.heads.slice(-1)[0]; return `<a class="lcard" href="${e.url}">${p?.photo ? face(p, "md") : `<span class="face md mono lmono">${esc(e.name.split(" ").map(w => w[0]).slice(0, 2).join(""))}</span>`}<span><small>${e.type === "title" ? esc(e.kind || "title") : esc(p ? CAT[p.cat]?.label || "" : CAT[e.cat]?.label || "")}${e.g ? ` · ${gfmt(e.g)} searches` : ""} · ${ago(e.first)}</small><b>${esc(e.name)}</b>${h ? `<i>${esc(h.t)} <em>${esc(h.s)}</em></i>` : ""}</span></a>`; };
 const netStory = {}; for (const a of stories) if (a.tag === "Net worth" && a.people.length && a.slug.startsWith(a.people[0])) netStory[a.people[0]] = storyUrl(a);
@@ -374,7 +375,7 @@ ${s.length > 2 ? `<section><div class="shead"><h2>Attention over the last 12 mon
 <div class="chartbox"><div class="chart">${s.map(x => `<div class="cbar${x === peak ? " peak" : ""}"><span class="bv">${num(x[1])}</span><i style="height:${Math.max(3, Math.round(x[1] / max * 150))}px"></i><span class="bm">${MONTHS[+x[0].slice(5, 7) - 1].slice(0, 3)}</span></div>`).join("")}</div></div></section>` : ""}
 <section class="pcols">
 <div class="col-main">
-${BIOS[p.slug] ? `<div class="bio"><h2>${p.died ? "Who was" : "Who is"} ${esc(p.name)}?</h2>${BIOS[p.slug].text.map(t => `<p>${esc(t)}</p>`).join("")}<p class="hint">Written by CelebsMap’s AI editor from ${(BIOS[p.slug].sources || []).map(([n, u]) => u ? `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(n)}</a>` : esc(n)).join(", ")}, in our own words${BIOS[p.slug].checked ? ` · checked ${niceDate(BIOS[p.slug].checked)}` : ""}. Spotted a mistake? <a href="/report/">Tell us</a>.</p></div>` : ""}
+${BIOS[p.slug] ? bioBlock(p.name, p.died, BIOS[p.slug]) : ""}
 <div><h2>About</h2>${about.map(t => `<p>${esc(t)}</p>`).join("")}<p class="hint">More: <a href="https://en.wikipedia.org/wiki/${esc(p.wiki)}" rel="noopener" target="_blank">Wikipedia article</a></p></div>
 ${qa.length ? `<div class="qa"><h2>Quick answers about ${esc(p.name)}</h2>${qa.map(([q, a]) => `<h3>${esc(q)}</h3><p>${a}</p>`).join("")}</div>` : ""}
 ${moneyBox(p)}
@@ -778,6 +779,24 @@ await writeFile("news-sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<ur
 await writeFile("feed.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>CelebsMap: why they are trending</title><link>${SITE}/</link><atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml"/><description>Short explainers for the most searched celebrities of each day.</description><language>en</language>\n${explainers.slice(0, 30).map(e => `<item><title>${x(e.t)}</title><link>${SITE}${e.u}</link><guid isPermaLink="true">${SITE}${e.u}</guid><pubDate>${new Date(e.pub).toUTCString()}</pubDate><description>${x(e.d)}</description></item>`).join("\n")}\n</channel></rss>\n`);
 await writeFile("robots.txt", LIVE ? `User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: ${SITE}/sitemap.xml\nSitemap: ${SITE}/news-sitemap.xml\n` : "User-agent: *\nDisallow: /\n");
 await writeFile("404.html", page({ path: "/404", title: "Page not found | CelebsMap", desc: "Page not found.", noindex: true, body: `<section><h1 class="h1">Page not found</h1><p class="hint wide">That page does not exist. Try the search box or go back to the <a href="/">homepage</a>.</p></section>` }));
+// Profiles for stars whose page is kept from an earlier month (not in this month's people list, so not rebuilt above):
+// put the profile into the kept page, replacing an older copy of it.
+{
+  const unesc = (x) => x.replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#39;/g, "'").replace(/&amp;/g, "&");
+  let patched = 0;
+  for (const [slug, b] of Object.entries(BIOS)) {
+    if (bySlugAll[slug]) continue;
+    const f = `star/${slug}/index.html`;
+    let h; try { h = await readFile(f, "utf8"); } catch (e) { continue; }
+    const nm = unesc(((h.match(/<h1>([^<]+)/) || [])[1] || "").trim());
+    if (!nm || !h.includes("<div><h2>About</h2>")) continue;
+    h = h.replace(/<div class="bio">[\s\S]*?<\/div>\n?(?=<div><h2>About<\/h2>)/, "");
+    h = h.replace("<div><h2>About</h2>", bioBlock(nm, /<dt>Died<\/dt>/.test(h), b) + "\n<div><h2>About</h2>");
+    await writeFile(f, h);
+    patched++;
+  }
+  console.log("profiles added to kept star pages:", patched);
+}
 console.log("built", out.length, "pages;", current.length, "current people,", P.filter(p => p.photo).length, "with photo,", items.length, "headlines");
 
 // Speed: AdSense loader written into the HTML files (see scripts/ads-tag.mjs)
