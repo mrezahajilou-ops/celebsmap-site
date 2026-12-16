@@ -87,6 +87,9 @@ stories.sort((a, b) => b.date.localeCompare(a.date));
 // sources listed in the file. Google's December 2026 spam update pushed the template-built star pages down; the pages people
 // searched most get real writing first.
 const BIOS = {};
+// The bios live in one file (data/bios.json, slug -> bio) so they do not add a file each to the deployment, which is capped
+// near Cloudflare's 20,000-file limit; a separate data/bios/<slug>.json added later still works and wins over the same slug.
+for (const [slug, b] of Object.entries(JSON.parse(await readFile("data/bios.json", "utf8").catch(() => "{}")))) if (b?.text?.length) BIOS[slug] = b;
 for (const f of (await readdir("data/bios").catch(() => [])).filter(f => f.endsWith(".json"))) { try { const b = JSON.parse(await readFile("data/bios/" + f, "utf8")); if (b.text?.length) BIOS[f.slice(0, -5)] = b; } catch (e) { console.log("bio skipped:", f); } }
 const bioBlock = (name, died, b) => `<div class="bio"><h2>${died ? "Who was" : "Who is"} ${esc(name)}?</h2>${b.text.map(t => `<p>${esc(t)}</p>`).join("")}<p class="hint">Written by CelebsMap’s AI editor from ${(b.sources || []).map(([n, u]) => u ? `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(n)}</a>` : esc(n)).join(", ")}, in our own words${b.checked ? ` · checked ${niceDate(b.checked)}` : ""}. Spotted a mistake? <a href="/report/">Tell us</a>.</p></div>`;
 const storyUrl = (a) => `/stories/${a.slug}/`;
