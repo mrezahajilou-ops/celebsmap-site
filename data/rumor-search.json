@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T08:54:24.307Z",
+ "at": "2026-12-16T09:10:10.786Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
@@ -23,20 +23,20 @@
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 3
+   "error": "Error: HTTP 429"
   }
  ],
- "fromTrustedOutlets": 28,
- "fromPersonSearches": 15,
- "keptOnRadar": 40,
+ "fromTrustedOutlets": 25,
+ "fromPersonSearches": 16,
+ "keptOnRadar": 41,
  "sample": [
   "The Independent | NSYNC member addresses rumored feud after Justin Timberlake documentary",
   "Entertainment Weekly | Joey Fatone addresses rumored *NSYNC rift with Justin Timberlake amid his docuseries",
   "Yahoo | Taylor Swift Celebrates Birthday With Unexpected Guest Years After Rumored Feud While Travis Kelce Is Away",
   "NME | Watch Mick Jagger play Jesus’ grandma with Robert De Niro on ‘SNL’",
   "Yahoo | Brock Bowers Denies Sophie Cunningham Dating Rumors",
-  "Cosmopolitan | Megan Moroney and Christian Pulisic Were Spotted Holding Hands in Milan Amid Dating Rumors",
   "Parade Magazine | Is Megan Moroney Dating American Soccer’s Biggest Star? New Photos Fuel Romance Rumors",
+  "Cosmopolitan | Megan Moroney and Christian Pulisic Were Spotted Holding Hands in Milan Amid Dating Rumors",
   "E! News | Megan Fox Reveals She's 2 Years Celibate While Addressing Michele Morrone Dating Rumors"
  ]
 }
