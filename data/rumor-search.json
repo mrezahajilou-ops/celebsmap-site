@@ -1,42 +1,42 @@
 {
- "at": "2026-12-16T08:27:55.627Z",
+ "at": "2026-12-16T08:41:00.695Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "error": "Error: HTTP 503"
+   "found": 0
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
-   "error": "Error: HTTP 503"
+   "found": 3
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
-   "error": "Error: HTTP 503"
+   "found": 0
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "error": "Error: HTTP 503"
+   "found": 18
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "error": "Error: HTTP 503"
+   "found": 3
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "error": "Error: HTTP 503"
+   "found": 3
   }
  ],
- "fromTrustedOutlets": 0,
+ "fromTrustedOutlets": 27,
  "fromPersonSearches": 15,
  "keptOnRadar": 40,
  "sample": [
-  "Radio Times | Avengers: Doomsday directors tease \"sensitive, complicated scene\" between Ian McKellen and late Patrick Stewart",
-  "Page Six | Zendaya coyly addresses rumors she’ll play Bond Girl opposite Robert Pattinson",
-  "Cosmopolitan | Jennifer Lawrence Had a Very Direct Response When Kim Kardashian Asked About Those Upper Bleph Rumors",
-  "Yahoo News New Zealand | Jennifer Lawrence Breaks Silence on Eye-Surgery Rumors",
-  "Page Six | Kim Kardashian grills Jennifer Lawrence about upper bleph rumors",
-  "USA Today | Jennifer Lawrence shuts down eye surgery rumors during PJ party with Kim Kardashian",
-  "Yahoo | Jennifer Lawrence Denies Upper Bleph Rumors in Video With Kim Kardashian",
-  "Variety | Russell Brand's Wife Denies Claim She's His Mouthpiece From Prison"
+  "The Independent | NSYNC member addresses rumored feud after Justin Timberlake documentary",
+  "Entertainment Weekly | Joey Fatone addresses rumored *NSYNC rift with Justin Timberlake amid his docuseries",
+  "Yahoo | Taylor Swift Celebrates Birthday With Unexpected Guest Years After Rumored Feud While Travis Kelce Is Away",
+  "Yahoo | Brock Bowers Denies Sophie Cunningham Dating Rumors",
+  "Parade Magazine | Is Megan Moroney Dating American Soccer’s Biggest Star? New Photos Fuel Romance Rumors",
+  "Cosmopolitan | Megan Moroney and Christian Pulisic Were Spotted Holding Hands in Milan Amid Dating Rumors",
+  "E! News | Megan Fox Reveals She's 2 Years Celibate While Addressing Michele Morrone Dating Rumors",
+  "The Times of India | NHL star Will Smith’s love life takes a new turn as Kai Trump enters the Rylee Arnold dating rumors"
  ]
 }
