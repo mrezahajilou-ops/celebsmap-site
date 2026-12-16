@@ -1,42 +1,42 @@
 {
- "at": "2026-12-16T08:13:55.096Z",
+ "at": "2026-12-16T08:27:55.627Z",
  "queries": [
   {
    "q": "reportedly \"in talks\" OR \"set to star\" OR \"eyed for\" film OR series",
-   "found": 0
+   "error": "Error: HTTP 503"
   },
   {
    "q": "rumored OR rumoured album OR tour OR single OR comeback singer OR band",
-   "found": 4
+   "error": "Error: HTTP 503"
   },
   {
    "q": "reportedly collaboration OR duet OR \"teams up\" OR \"team up\" singer OR actor",
-   "found": 0
+   "error": "Error: HTTP 503"
   },
   {
    "q": "\"dating rumors\" OR \"reportedly dating\" OR \"split rumors\" OR \"romance rumors\"",
-   "found": 18
+   "error": "Error: HTTP 503"
   },
   {
    "q": "denies rumors OR rumours actor OR actress OR singer OR star",
-   "found": 3
+   "error": "Error: HTTP 503"
   },
   {
    "q": "confirms rumors OR rumours actor OR actress OR singer OR star",
-   "found": 3
+   "error": "Error: HTTP 503"
   }
  ],
- "fromTrustedOutlets": 28,
+ "fromTrustedOutlets": 0,
  "fromPersonSearches": 15,
  "keptOnRadar": 40,
  "sample": [
-  "The Independent | NSYNC member addresses rumored feud after Justin Timberlake documentary",
-  "Entertainment Weekly | Joey Fatone addresses rumored *NSYNC rift with Justin Timberlake amid his docuseries",
-  "Yahoo | Taylor Swift Celebrates Birthday With Unexpected Guest Years After Rumored Feud While Travis Kelce Is Away",
-  "NME | Watch Mick Jagger play Jesus’ grandma with Robert De Niro on ‘SNL’",
-  "Yahoo | Brock Bowers Denies Sophie Cunningham Dating Rumors",
-  "Cosmopolitan | Megan Moroney and Christian Pulisic Were Spotted Holding Hands in Milan Amid Dating Rumors",
-  "Parade Magazine | Is Megan Moroney Dating American Soccer’s Biggest Star? New Photos Fuel Romance Rumors",
-  "E! News | Megan Fox Reveals She's 2 Years Celibate While Addressing Michele Morrone Dating Rumors"
+  "Radio Times | Avengers: Doomsday directors tease \"sensitive, complicated scene\" between Ian McKellen and late Patrick Stewart",
+  "Page Six | Zendaya coyly addresses rumors she’ll play Bond Girl opposite Robert Pattinson",
+  "Cosmopolitan | Jennifer Lawrence Had a Very Direct Response When Kim Kardashian Asked About Those Upper Bleph Rumors",
+  "Yahoo News New Zealand | Jennifer Lawrence Breaks Silence on Eye-Surgery Rumors",
+  "Page Six | Kim Kardashian grills Jennifer Lawrence about upper bleph rumors",
+  "USA Today | Jennifer Lawrence shuts down eye surgery rumors during PJ party with Kim Kardashian",
+  "Yahoo | Jennifer Lawrence Denies Upper Bleph Rumors in Video With Kim Kardashian",
+  "Variety | Russell Brand's Wife Denies Claim She's His Mouthpiece From Prison"
  ]
 }
